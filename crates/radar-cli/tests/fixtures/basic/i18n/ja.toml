@@ -16,6 +16,8 @@ pricing = "価格"
 platforms = "対応環境"
 works_with = "対応エージェント"
 stars = "スター"
+gain = "今週"
+trend = "スター推移"
 added = "追加日"
 updated = "更新"
 empty = "ツールはまだありません。"
@@ -66,3 +68,8 @@ lead = "{total} 件のフィクスチャ、{date} 更新。"
 [faq]
 heading = "よくある質問"
 see_all = "{n} 件を見る"
+
+[rising]
+heading = "今週の急上昇"
+range = "{from} → {to} に増えたスター"
+see_all = "すべて見る"

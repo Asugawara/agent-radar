@@ -5,6 +5,7 @@ use std::path::Path;
 
 use anyhow::{Context, Result, bail};
 use askama::Template;
+use radar_core::stars::StarHistory;
 use radar_core::{
     ALL_PLATFORMS, CATEGORY_FACET, Lang, Platform, Project, RepoMeta, SiteConfig, SiteData,
     SiteTool, WORKS_WITH_FACET, build_site_data, date_string, i18n_keys,
@@ -319,6 +320,14 @@ pub struct Row {
     pub updated: String,
     /// `YYYY-MM-DD`; empty when unknown.
     pub updated_title: String,
+    /// `+1,210` / `0` / `-3`; empty when the tool has no weekly gain.
+    pub gain: String,
+    /// Gain of 0 or less: shown muted.
+    pub gain_zero: bool,
+    /// Points of the 30-day sparkline; empty when there are fewer than 2 values.
+    pub spark: String,
+    /// Tooltip of the "This week" cell, e.g. `11/01 → 11/30 star trend`.
+    pub trend_title: String,
 }
 
 pub struct RemovedItem {
@@ -348,6 +357,10 @@ struct IndexPage<'a> {
     site_json: &'a str,
     lead: String,
     faq: Vec<FaqView>,
+    /// "Rising this week": the top 10 by weekly gain; empty hides the box.
+    rising: Vec<Row>,
+    /// `11/23 → 11/30` text of the box (the language's own date format).
+    rising_range: String,
     /// JSON-LD (`<` escaped), for the `head` block.
     ld_json: String,
 }
@@ -404,6 +417,7 @@ pub fn run(
     base_url: Option<&str>,
     enrich: Option<&Path>,
     favicons: Option<&Path>,
+    stars_history: Option<&Path>,
 ) -> Result<bool> {
     let sources = Sources::load(root)?;
     let (diags, project) = sources.validate();
@@ -435,6 +449,13 @@ pub fn run(
         .with_context(|| format!("parse {}", p.display()))?,
         None => BTreeMap::new(),
     };
+    let history: StarHistory = match stars_history {
+        Some(p) => serde_json::from_str(
+            &std::fs::read_to_string(p).with_context(|| format!("read {}", p.display()))?,
+        )
+        .with_context(|| format!("parse {}", p.display()))?,
+        None => StarHistory::default(),
+    };
     let generated_at = OffsetDateTime::now_utc().format(&Rfc3339)?;
     let generated_at = generated_at
         .split('.')
@@ -446,6 +467,7 @@ pub fn run(
         &project.taxonomy,
         &project.tools,
         &enrich_map,
+        &history,
         generated_at.clone(),
     );
     // Icons of `radar favicons` that exist on disk; copied after `out` is cleaned.
@@ -554,6 +576,19 @@ pub fn run(
         });
         let ld_json = serde_json::to_string(&ld)?.replace('<', "\\u003c");
 
+        let rising: Vec<Row> = radar_core::stars::rising(&data.tools)
+            .into_iter()
+            .map(|t| ctx.row(&page, t))
+            .collect();
+        let rising_range = data
+            .gain_window
+            .as_ref()
+            .map(|w| {
+                page.t("rising.range")
+                    .replace("{from}", &day_label(&w.from, lang))
+                    .replace("{to}", &day_label(&w.to, lang))
+            })
+            .unwrap_or_default();
         let html = IndexPage {
             page: &page,
             interactive: true,
@@ -565,6 +600,8 @@ pub fn run(
             site_json: &site_json,
             lead,
             faq,
+            rising,
+            rising_range,
             ld_json,
         }
         .render()?;
@@ -621,6 +658,24 @@ pub fn run(
 /// `YYYY-MM-DD` of a timestamp.
 fn date_part(s: &str) -> String {
     s.chars().take(10).collect()
+}
+
+/// `11/23` (ja) or `Nov 23` (en) for a `YYYY-MM-DD` day.
+fn day_label(day: &str, lang: &str) -> String {
+    let md = radar_core::stars::month_day(day);
+    if lang == "ja" {
+        return md;
+    }
+    const MONTHS: [&str; 12] = [
+        "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec",
+    ];
+    match md.split_once('/') {
+        Some((m, d)) => match (m.parse::<usize>(), d.parse::<u32>()) {
+            (Ok(m @ 1..=12), Ok(d)) => format!("{} {d}", MONTHS[m - 1]),
+            _ => md,
+        },
+        None => md,
+    }
 }
 
 /// The owner part of `owner/name`.
@@ -685,6 +740,22 @@ impl Ctx<'_> {
             .find(|t| t.id == id)
             .and_then(|t| t.icon.clone())
             .unwrap_or_default()
+    }
+
+    /// `11/01 → 11/30 star trend`: the days the sparkline covers; empty without a line.
+    fn trend_title(&self, page: &Page, t: &SiteTool) -> String {
+        let (Some(window), true) = (&self.data.gain_window, t.stars_trend.len() >= 2) else {
+            return String::new();
+        };
+        let Some(start) = radar_core::stars::trend_start(&window.to, t.stars_trend.len()) else {
+            return String::new();
+        };
+        format!(
+            "{} → {} {}",
+            radar_core::stars::month_day(&start),
+            radar_core::stars::month_day(&window.to),
+            page.t("table.trend")
+        )
     }
 
     fn row(&self, page: &Page, t: &SiteTool) -> Row {
@@ -769,6 +840,13 @@ impl Ctx<'_> {
                 })
                 .unwrap_or_default(),
             updated_title: t.pushed_at.as_deref().map(date_part).unwrap_or_default(),
+            gain: t
+                .stars_gain
+                .map(radar_core::stars::format_gain)
+                .unwrap_or_default(),
+            gain_zero: t.stars_gain.is_some_and(|g| g <= 0),
+            spark: radar_core::stars::sparkline_points(&t.stars_trend).unwrap_or_default(),
+            trend_title: self.trend_title(page, t),
         }
     }
 

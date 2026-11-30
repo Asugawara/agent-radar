@@ -3,6 +3,7 @@ use std::collections::BTreeMap;
 use serde::{Deserialize, Serialize};
 
 use crate::model::{Lang, Platform, Pricing, RawLang, Taxonomy, Tool};
+use crate::stars::{GainWindow, StarHistory};
 
 /// Metadata fetched from GitHub (`radar enrich`).
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
@@ -53,6 +54,13 @@ pub struct SiteTool {
     /// Path of the favicon below the site root (`/favicons/x.png`), if one was fetched.
     #[serde(default)]
     pub favicon: Option<String>,
+    /// Stars gained in `SiteData::gain_window` (a difference of two daily records; can be
+    /// negative). `None` when the tool has no record on one of the two days.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub stars_gain: Option<i64>,
+    /// Star counts of the last 30 days, oldest first (see `StarHistory::trend`).
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub stars_trend: Vec<u64>,
 }
 
 /// What is embedded in the page (`#site-data`) and written to `tools.json`.
@@ -63,6 +71,9 @@ pub struct SiteData {
     pub generated_at: String,
     pub facets: Vec<SiteFacet>,
     pub tools: Vec<SiteTool>,
+    /// The two days the weekly gain is measured between; `None` without star history.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub gain_window: Option<GainWindow>,
 }
 
 /// A tag's `short` text per language; a missing or empty language falls back to its `label`.
@@ -89,11 +100,13 @@ fn lookup<'a>(enrich: &'a BTreeMap<String, RepoMeta>, repo: &str) -> Option<&'a 
 }
 
 /// Build the data for the site from validated input. Visible tools are
-/// sorted by name; stars etc. come from `enrich` (empty map: all `None`).
+/// sorted by name; stars etc. come from `enrich` (empty map: all `None`); the weekly gain
+/// and the 30-day trend come from `history` (empty: no gains, no window).
 pub fn build_site_data(
     taxonomy: &Taxonomy,
     tools: &[Tool],
     enrich: &BTreeMap<String, RepoMeta>,
+    history: &StarHistory,
     generated_at: String,
 ) -> SiteData {
     let facets = taxonomy
@@ -120,6 +133,7 @@ pub fn build_site_data(
         })
         .collect();
 
+    let window = history.window();
     let mut out: Vec<SiteTool> = tools
         .iter()
         .filter(|t| !t.file.is_hidden())
@@ -142,6 +156,17 @@ pub fn build_site_data(
                 pushed_at: meta.map(|m| m.pushed_at.clone()),
                 archived: meta.is_some_and(|m| m.archived),
                 favicon: None,
+                stars_gain: f
+                    .repo
+                    .as_deref()
+                    .zip(window.as_ref())
+                    .and_then(|(r, w)| history.gain(r, w)),
+                stars_trend: f
+                    .repo
+                    .as_deref()
+                    .zip(window.as_ref())
+                    .map(|(r, w)| history.trend(r, &w.to))
+                    .unwrap_or_default(),
             }
         })
         .collect();
@@ -151,6 +176,7 @@ pub fn build_site_data(
         generated_at,
         facets,
         tools: out,
+        gain_window: window,
     }
 }
 
@@ -180,7 +206,13 @@ mod tests {
              label = { en = \"Codex\", ja = \"Codex 日本\" }\n",
         )
         .unwrap();
-        let data = build_site_data(&tax, &[], &BTreeMap::new(), "t".into());
+        let data = build_site_data(
+            &tax,
+            &[],
+            &BTreeMap::new(),
+            &StarHistory::default(),
+            "t".into(),
+        );
         let tags = &data.facets[0].tags;
         assert_eq!(tags[0].short.en, "Claude");
         assert_eq!(tags[0].short.ja, "Claude");

@@ -11,6 +11,8 @@ use crate::site::{SiteData, SiteTool};
 pub enum SortKey {
     Name,
     Stars,
+    /// Stars gained in the last week (`SiteTool::stars_gain`)
+    Gain,
     /// `pushed_at`
     Updated,
     Added,
@@ -21,6 +23,7 @@ impl SortKey {
         match self {
             SortKey::Name => "name",
             SortKey::Stars => "stars",
+            SortKey::Gain => "gain",
             SortKey::Updated => "updated",
             SortKey::Added => "added",
         }
@@ -30,6 +33,7 @@ impl SortKey {
         Some(match s {
             "name" => SortKey::Name,
             "stars" => SortKey::Stars,
+            "gain" => SortKey::Gain,
             "updated" => SortKey::Updated,
             "added" => SortKey::Added,
             _ => return None,
@@ -551,7 +555,7 @@ fn parse_platform(s: &str) -> Option<Platform> {
     ALL_PLATFORMS.into_iter().find(|p| p.as_str() == s)
 }
 
-/// Sort in place. Tools without a value for `stars` / `updated` always come
+/// Sort in place. Tools without a value for `stars` / `gain` / `updated` always come
 /// last, whichever the direction. Ties fall back to the name (A–Z).
 pub fn sort_tools(tools: &mut [&SiteTool], sort: Sort) {
     use std::cmp::Ordering;
@@ -564,6 +568,12 @@ pub fn sort_tools(tools: &mut [&SiteTool], sort: Sort) {
             }
             SortKey::Added => directed(a.added.cmp(&b.added), sort.desc),
             SortKey::Stars => match (a.stars, b.stars) {
+                (Some(x), Some(y)) => directed(x.cmp(&y), sort.desc),
+                (Some(_), None) => Ordering::Less,
+                (None, Some(_)) => Ordering::Greater,
+                (None, None) => Ordering::Equal,
+            },
+            SortKey::Gain => match (a.stars_gain, b.stars_gain) {
                 (Some(x), Some(y)) => directed(x.cmp(&y), sort.desc),
                 (Some(_), None) => Ordering::Less,
                 (None, Some(_)) => Ordering::Greater,
@@ -669,6 +679,8 @@ mod tests {
             pushed_at: pushed.map(String::from),
             archived: false,
             favicon: None,
+            stars_gain: None,
+            stars_trend: Vec::new(),
         }
     }
 
@@ -676,6 +688,7 @@ mod tests {
         use Platform::*;
         use Pricing::*;
         SiteData {
+            gain_window: None,
             generated_at: "2026-01-01T00:00:00Z".into(),
             facets: vec![
                 SiteFacet {
@@ -925,6 +938,37 @@ mod tests {
             ids(&query.apply(&d, "en", &BTreeSet::new())),
             ["Beta", "alpha", "delta", "gamma"]
         );
+    }
+
+    #[test]
+    fn sort_gain_missing_last_both_directions() {
+        let mut d = data();
+        for t in &mut d.tools {
+            t.stars_gain = match t.id.as_str() {
+                "alpha" => Some(5),
+                "Beta" => Some(-2),
+                "delta" => Some(5),
+                _ => None,
+            };
+        }
+        let down = Query::parse("sort=-gain", &d);
+        assert_eq!(
+            ids(&down.apply(&d, "en", &BTreeSet::new())),
+            ["alpha", "delta", "Beta", "gamma"]
+        );
+        let up = Query::parse("sort=gain", &d);
+        assert_eq!(
+            ids(&up.apply(&d, "en", &BTreeSet::new())),
+            ["Beta", "alpha", "delta", "gamma"]
+        );
+    }
+
+    #[test]
+    fn sort_gain_round_trips_through_the_address() {
+        let query = q("tag=cli&sort=-gain");
+        assert_eq!(query.sort.key, SortKey::Gain);
+        assert!(query.sort.desc);
+        assert_eq!(query.to_query_string(), "tag=cli&sort=-gain");
     }
 
     #[test]

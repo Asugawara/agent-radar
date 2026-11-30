@@ -21,6 +21,12 @@ if [ -f target/enrich.json ]; then
   enrich_args=(--enrich target/enrich.json)
 fi
 
+# Star history (stars.json of the bot-state branch): weekly gain, rising box, trend lines.
+stars_args=()
+if [ -n "${RADAR_STARS_HISTORY:-}" ] && [ -f "$RADAR_STARS_HISTORY" ]; then
+  stars_args=(--stars-history "$RADAR_STARS_HISTORY")
+fi
+
 # Favicons: fetched into target/favicons (cached, see --max-age-days); skip with
 # RADAR_SKIP_FAVICONS=1. Failures to fetch never fail the build.
 favicon_args=()
@@ -52,4 +58,4 @@ if command -v wasm-opt >/dev/null 2>&1; then
   fi
 fi
 
-cargo run -p radar-cli --release -- build --out "$out" ${enrich_args[@]+"${enrich_args[@]}"} ${favicon_args[@]+"${favicon_args[@]}"} "$@"
+cargo run -p radar-cli --release -- build --out "$out" ${enrich_args[@]+"${enrich_args[@]}"} ${favicon_args[@]+"${favicon_args[@]}"} ${stars_args[@]+"${stars_args[@]}"} "$@"

@@ -481,6 +481,60 @@ fn build_with_enrich_and_hidden() {
 }
 
 #[test]
+fn build_with_star_history_shows_gain_and_rising_box() {
+    let root = fixture("stars-view");
+    edit(&root.join("data/tools/alpha.toml"), |s| {
+        format!("{s}repo = \"o/alpha\"\n")
+    });
+    fs::write(
+        root.join("history.json"),
+        r#"{"o/alpha": {"2026-11-23": 100, "2026-11-28": 150, "2026-11-30": 1300}}"#,
+    )
+    .unwrap();
+    let out = root.join("out");
+    let o = radar(
+        &root,
+        &[
+            "build",
+            "--out",
+            out.to_str().unwrap(),
+            "--stars-history",
+            root.join("history.json").to_str().unwrap(),
+        ],
+    );
+    assert!(o.status.success(), "{}", stdout(&o));
+    let json: serde_json::Value =
+        serde_json::from_str(&fs::read_to_string(out.join("tools.json")).unwrap()).unwrap();
+    assert_eq!(json["tools"][0]["stars_gain"], 1200);
+    assert_eq!(json["gain_window"]["from"], "2026-11-23");
+    assert_eq!(json["gain_window"]["to"], "2026-11-30");
+    // beta has no repository: no gain.
+    assert!(json["tools"][1].get("stars_gain").is_none());
+    let en = fs::read_to_string(out.join("index.html")).unwrap();
+    assert!(en.contains("class=\"rising\""), "{en}");
+    assert!(
+        en.contains("+1,200") && en.contains("Nov 23 → Nov 30"),
+        "{en}"
+    );
+    assert!(en.contains("href=\"/agent-radar/?sort=-gain\"") || en.contains("?sort=-gain"));
+    let ja = fs::read_to_string(out.join("ja/index.html")).unwrap();
+    assert!(ja.contains("class=\"rising\"") && ja.contains("11/23 → 11/30"));
+}
+
+#[test]
+fn build_without_star_history_has_no_rising_box() {
+    let root = fixture("stars-view-none");
+    let out = root.join("out");
+    let o = radar(&root, &["build", "--out", out.to_str().unwrap()]);
+    assert!(o.status.success(), "{}", stdout(&o));
+    let en = fs::read_to_string(out.join("index.html")).unwrap();
+    assert!(!en.contains("class=\"rising\""));
+    let json: serde_json::Value =
+        serde_json::from_str(&fs::read_to_string(out.join("tools.json")).unwrap()).unwrap();
+    assert!(json.get("gain_window").is_none());
+}
+
+#[test]
 fn build_with_favicons_shows_image_or_initial() {
     let root = fixture("favicons");
     let icons = root.join("icons");
