@@ -71,5 +71,5 @@ see_all = "{n} 件を見る"
 
 [rising]
 heading = "今週の急上昇"
-range = "{from} → {to} に増えたスター"
+range = "{from} → {to}"
 see_all = "すべて見る"

@@ -15,7 +15,7 @@
 {% endif %}
 {% if !rising.is_empty() %}
 <section class="rising" aria-labelledby="rising-heading">
-<div class="rising-head"><h2 id="rising-heading">{{ page.t("rising.heading") }}</h2><span class="range">{{ rising_range }}</span><a class="all" href="{{ page.url("?sort=-gain") }}">{{ page.t("rising.see_all") }} →</a></div>
+<div class="rising-head"><h2 id="rising-heading" title="{{ rising_range }}">{{ page.t("rising.heading") }}</h2><a class="all" href="{{ page.url("?sort=-gain") }}">{{ page.t("rising.see_all") }} →</a></div>
 <ol class="rising-list">
 {% for r in rising %}<li><span class="fav">{{ page.fav(r)|safe }}</span><a class="nm" href="{{ r.url }}" target="_blank" rel="noopener">{{ r.name }}</a>{% if !r.spark.is_empty() %}<svg class="spark" viewBox="0 0 60 18" aria-hidden="true"><polyline points="{{ r.spark }}"/></svg>{% endif %}<span class="gain">{{ r.gain }}</span><span class="tot">{{ page.icon("star")|safe }}{{ r.stars }}</span></li>
 {% endfor %}</ol>
