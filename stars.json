@@ -1,0 +1,482 @@
+{
+  "a2ui-project/a2ui": {
+    "2026-11-30": 19065
+  },
+  "aaif-goose/goose": {
+    "2026-11-30": 57151
+  },
+  "addyosmani/agent-skills": {
+    "2026-11-30": 121449
+  },
+  "affaan-m/ecc": {
+    "2026-11-30": 313180
+  },
+  "ag-ui-protocol/ag-ui": {
+    "2026-11-30": 22200
+  },
+  "agent-field/codeaf": {
+    "2026-11-30": 849
+  },
+  "agent-substrate/substrate": {
+    "2026-11-30": 8606
+  },
+  "agentgateway/agentgateway": {
+    "2026-11-30": 6533
+  },
+  "agenticresourceregistry/agenticresourceregistry": {
+    "2026-11-30": 4163
+  },
+  "aggib/stroq": {
+    "2026-11-30": 257
+  },
+  "ahujasid/mcp-for-blender": {
+    "2026-11-30": 36366
+  },
+  "aider-ai/aider": {
+    "2026-11-30": 50321
+  },
+  "akitaonrails/ai-memory": {
+    "2026-11-30": 16611
+  },
+  "alexeyw/lot-map": {
+    "2026-11-30": 1216
+  },
+  "alishahryar1/free-claude-code": {
+    "2026-11-30": 74461
+  },
+  "andrewboldi/tmux-restore": {
+    "2026-11-30": 86
+  },
+  "andrewyng/openworker": {
+    "2026-11-30": 19696
+  },
+  "anomalyco/opencode": {
+    "2026-11-30": 230079
+  },
+  "anthropics/claude-agent-sdk-python": {
+    "2026-11-30": 8673
+  },
+  "anthropics/claude-code": {
+    "2026-11-30": 157557
+  },
+  "anthropics/claude-plugins-official": {
+    "2026-11-30": 48713
+  },
+  "anthropics/knowledge-work-plugins": {
+    "2026-11-30": 37377
+  },
+  "anthropics/sandbox-runtime": {
+    "2026-11-30": 7335
+  },
+  "anthropics/skills": {
+    "2026-11-30": 202473
+  },
+  "arize-ai/phoenix": {
+    "2026-11-30": 12485
+  },
+  "astrbotdevs/astrbot": {
+    "2026-11-30": 47749
+  },
+  "asymptote-labs/agent-beacon": {
+    "2026-11-30": 3636
+  },
+  "balanov/uncut": {
+    "2026-11-30": 102
+  },
+  "benjitaylor/skills": {
+    "2026-11-30": 4299
+  },
+  "berriai/litellm": {
+    "2026-11-30": 64158
+  },
+  "block/buzz": {
+    "2026-11-30": 37848
+  },
+  "bloopai/vibe-kanban": {
+    "2026-11-30": 28859
+  },
+  "browser-use/browser-use": {
+    "2026-11-30": 122375
+  },
+  "browserbase/stagehand": {
+    "2026-11-30": 26190
+  },
+  "byenzyme/enzyme": {
+    "2026-11-30": 163
+  },
+  "caru-ini/stack-diagram": {
+    "2026-11-30": 3003
+  },
+  "ccch1mneyyy/dsh-go": {
+    "2026-11-30": 34802
+  },
+  "chromedevtools/chrome-devtools-mcp": {
+    "2026-11-30": 59880
+  },
+  "citrolabs/ego-lite": {
+    "2026-11-30": 25000
+  },
+  "cline/cline": {
+    "2026-11-30": 71995
+  },
+  "cloudflare/security-audit-skill": {
+    "2026-11-30": 80241
+  },
+  "coverage-cat/consumer-agent-testing-tool": {
+    "2026-11-30": 16
+  },
+  "crewaiinc/crewai": {
+    "2026-11-30": 61376
+  },
+  "cursor/plugins": {
+    "2026-11-30": 20463
+  },
+  "daveebbelaar/bama": {
+    "2026-11-30": 2007
+  },
+  "davila7/claude-code-templates": {
+    "2026-11-30": 34381
+  },
+  "deepseek-ai/dsh-superagent-prototype": {
+    "2026-11-30": 24842
+  },
+  "developing-gamer/agent-sim": {
+    "2026-11-30": 646
+  },
+  "diygod/pinky": {
+    "2026-11-30": 2898
+  },
+  "docker/docker-agent": {
+    "2026-11-30": 4730
+  },
+  "donchitos/claude-code-game-studios": {
+    "2026-11-30": 41472
+  },
+  "e2b-dev/e2b": {
+    "2026-11-30": 15070
+  },
+  "elayadesign/ai-design-skills": {
+    "2026-11-30": 16950
+  },
+  "emanuele-em/kanzo": {
+    "2026-11-30": 1385
+  },
+  "garrytan/gbrain": {
+    "2026-11-30": 33743
+  },
+  "garrytan/gstack": {
+    "2026-11-30": 143056
+  },
+  "gastownhall/beads": {
+    "2026-11-30": 29246
+  },
+  "gaurav-gosain/tuios": {
+    "2026-11-30": 6860
+  },
+  "generalaction/emdash": {
+    "2026-11-30": 6317
+  },
+  "get-concord-ai/concord-mcp": {
+    "2026-11-30": 1691
+  },
+  "github/github-mcp-server": {
+    "2026-11-30": 34857
+  },
+  "github/spec-kit": {
+    "2026-11-30": 153000
+  },
+  "gojko/lights-on-software-factory": {
+    "2026-11-30": 117
+  },
+  "google-gemini/gemini-cli": {
+    "2026-11-30": 109403
+  },
+  "google-labs-code/stitch-skills": {
+    "2026-11-30": 14521
+  },
+  "google/elephant-goldfish-model": {
+    "2026-11-30": 24085
+  },
+  "google/skills": {
+    "2026-11-30": 25292
+  },
+  "googlechrome/modern-web-guidance": {
+    "2026-11-30": 27744
+  },
+  "graphify-labs/graphify": {
+    "2026-11-30": 155129
+  },
+  "harukikuri/spotnote": {
+    "2026-11-30": 28
+  },
+  "hatchet-dev/brickie": {
+    "2026-11-30": 142
+  },
+  "haydenschmitty/floorplan": {
+    "2026-11-30": 7306
+  },
+  "herdrdev/herdr": {
+    "2026-11-30": 53584
+  },
+  "herdrdev/herdr-app": {
+    "2026-11-30": 3686
+  },
+  "heydamir/unslop": {
+    "2026-11-30": 23706
+  },
+  "hkuds/cli-anything": {
+    "2026-11-30": 68424
+  },
+  "holgerleichsenring/specification-first-agentic-development": {
+    "2026-11-30": 40
+  },
+  "homeassistant-ai/ha-mcp": {
+    "2026-11-30": 8187
+  },
+  "ink-q/agy-fast": {
+    "2026-11-30": 2805
+  },
+  "jakubkrehel/skills": {
+    "2026-11-30": 13084
+  },
+  "jetbrains/thinkrail": {
+    "2026-11-30": 8502
+  },
+  "jimliu/open-artifact": {
+    "2026-11-30": 812
+  },
+  "kagent-dev/kagent": {
+    "2026-11-30": 4584
+  },
+  "kkkkhazix/agent-autoloop": {
+    "2026-11-30": 6872
+  },
+  "langchain-ai/langgraph": {
+    "2026-11-30": 45603
+  },
+  "langfuse/langfuse": {
+    "2026-11-30": 37993
+  },
+  "leepokai/codync": {
+    "2026-11-30": 2546
+  },
+  "leonxlnx/taste-skill": {
+    "2026-11-30": 123241
+  },
+  "letta-ai/letta": {
+    "2026-11-30": 25595
+  },
+  "lexmount/moli": {
+    "2026-11-30": 24682
+  },
+  "liguobao/ds-harness-remote": {
+    "2026-11-30": 4011
+  },
+  "mastra-ai/mastra": {
+    "2026-11-30": 29911
+  },
+  "mattpocock/skills": {
+    "2026-11-30": 335824
+  },
+  "max-sixty/worktrunk": {
+    "2026-11-30": 12840
+  },
+  "mem0ai/mem0": {
+    "2026-11-30": 69656
+  },
+  "mempalace/mempalace": {
+    "2026-11-30": 60761
+  },
+  "memvid/memvid": {
+    "2026-11-30": 17441
+  },
+  "michael-denyer/pstack-claude": {
+    "2026-11-30": 5027
+  },
+  "microsoft/agensh": {
+    "2026-11-30": 993
+  },
+  "microsoft/playwright-mcp": {
+    "2026-11-30": 40322
+  },
+  "minimax-ai/mcode-stack": {
+    "2026-11-30": 749
+  },
+  "mksglu/context-mode": {
+    "2026-11-30": 34609
+  },
+  "morganlinton/beautifulrust": {
+    "2026-11-30": 2182
+  },
+  "morluto/rea": {
+    "2026-11-30": 483805
+  },
+  "multica-ai/multica": {
+    "2026-11-30": 58432
+  },
+  "mvanhorn/last30days-skill": {
+    "2026-11-30": 77737
+  },
+  "mvschwarz/openrig": {
+    "2026-11-30": 9012
+  },
+  "nasiko-labs/nasiko": {
+    "2026-11-30": 11914
+  },
+  "nightly-labs/openbot": {
+    "2026-11-30": 12727
+  },
+  "nutlope/hallmark": {
+    "2026-11-30": 63181
+  },
+  "nvidia/openshell": {
+    "2026-11-30": 22053
+  },
+  "nvidia/skillspector": {
+    "2026-11-30": 28246
+  },
+  "obra/superpowers": {
+    "2026-11-30": 330147
+  },
+  "omnara-ai/omnara": {
+    "2026-11-30": 3461
+  },
+  "openai/codex": {
+    "2026-11-30": 136829
+  },
+  "openai/codex-security": {
+    "2026-11-30": 14490
+  },
+  "openai/openai-agents-python": {
+    "2026-11-30": 30940
+  },
+  "openhands/openhands": {
+    "2026-11-30": 94587
+  },
+  "opensandbox-group/opensandbox": {
+    "2026-11-30": 18019
+  },
+  "oraios/serena": {
+    "2026-11-30": 31833
+  },
+  "panniantong/agent-reach": {
+    "2026-11-30": 116013
+  },
+  "paperclipai/paperclip": {
+    "2026-11-30": 118285
+  },
+  "parcha-ai/agentrun": {
+    "2026-11-30": 1281
+  },
+  "paul-nameless/agweb": {
+    "2026-11-30": 304
+  },
+  "pbakaus/impeccable": {
+    "2026-11-30": 119149
+  },
+  "phpclaw-php/phpclaw-monorepo": {
+    "2026-11-30": 32
+  },
+  "pingdotgg/t3code": {
+    "2026-11-30": 84318
+  },
+  "portkey-ai/gateway": {
+    "2026-11-30": 13464
+  },
+  "qwenlm/qwen-code": {
+    "2026-11-30": 31046
+  },
+  "ranxianglei/billion-context": {
+    "2026-11-30": 8758
+  },
+  "rbartoli/agent-usage-guard": {
+    "2026-11-30": 103
+  },
+  "reticlehq/reticle": {
+    "2026-11-30": 1338
+  },
+  "runkids/skillshare": {
+    "2026-11-30": 3476
+  },
+  "ruvnet/ruflo": {
+    "2026-11-30": 82678
+  },
+  "smtg-ai/claude-squad": {
+    "2026-11-30": 8890
+  },
+  "songjianyang/xss-audit": {
+    "2026-11-30": 567
+  },
+  "stablyai/orca": {
+    "2026-11-30": 145983
+  },
+  "superdesigndev/treg": {
+    "2026-11-30": 9928
+  },
+  "superplanehq/superplane": {
+    "2026-11-30": 10247
+  },
+  "superradcompany/microsandbox": {
+    "2026-11-30": 9271
+  },
+  "sybil-solutions/skill-distill": {
+    "2026-11-30": 1071
+  },
+  "t3dotgg/tstack": {
+    "2026-11-30": 4462
+  },
+  "tals/corgi": {
+    "2026-11-30": 215
+  },
+  "tashfeenahmed/freellmapi": {
+    "2026-11-30": 60349
+  },
+  "tester-army/e2e": {
+    "2026-11-30": 14511
+  },
+  "the-pr-agent/pr-agent": {
+    "2026-11-30": 16763
+  },
+  "thedotmack/claude-mem": {
+    "2026-11-30": 120718
+  },
+  "tiann/hapi": {
+    "2026-11-30": 5472
+  },
+  "tobi/qmd": {
+    "2026-11-30": 31726
+  },
+  "tthanh2k6/turbo-browser-mcp": {
+    "2026-11-30": 155
+  },
+  "uji-labs/uji": {
+    "2026-11-30": 67
+  },
+  "upstash/context7": {
+    "2026-11-30": 65672
+  },
+  "vercel-labs/agent-browser": {
+    "2026-11-30": 54697
+  },
+  "vercel-labs/agent-desktop": {
+    "2026-11-30": 27448
+  },
+  "vercel-labs/skills": {
+    "2026-11-30": 41425
+  },
+  "withcoral/coral": {
+    "2026-11-30": 5031
+  },
+  "wshobson/agents": {
+    "2026-11-30": 43079
+  },
+  "xerj-org/xerj": {
+    "2026-11-30": 22813
+  },
+  "xingkongliang/skills-manager": {
+    "2026-11-30": 7855
+  },
+  "zichuanlan/agent-purge": {
+    "2026-11-30": 2245
+  }
+}
