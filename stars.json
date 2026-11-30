@@ -1,81 +1,81 @@
 {
   "a2ui-project/a2ui": {
-    "2026-11-30": 19065
+    "2026-11-30": 19069
   },
   "aaif-goose/goose": {
-    "2026-11-30": 57151
+    "2026-11-30": 57154
   },
   "addyosmani/agent-skills": {
-    "2026-11-30": 121449
+    "2026-11-30": 121458
   },
   "affaan-m/ecc": {
-    "2026-11-30": 313180
+    "2026-11-30": 313201
   },
   "ag-ui-protocol/ag-ui": {
-    "2026-11-30": 22200
+    "2026-11-30": 22206
   },
   "agent-field/codeaf": {
     "2026-11-30": 849
   },
   "agent-substrate/substrate": {
-    "2026-11-30": 8606
+    "2026-11-30": 8607
   },
   "agentgateway/agentgateway": {
-    "2026-11-30": 6533
+    "2026-11-30": 6534
   },
   "agenticresourceregistry/agenticresourceregistry": {
-    "2026-11-30": 4163
+    "2026-11-30": 4164
   },
   "aggib/stroq": {
     "2026-11-30": 257
   },
   "ahujasid/mcp-for-blender": {
-    "2026-11-30": 36366
+    "2026-11-30": 36371
   },
   "aider-ai/aider": {
     "2026-11-30": 50321
   },
   "akitaonrails/ai-memory": {
-    "2026-11-30": 16611
+    "2026-11-30": 16613
   },
   "alexeyw/lot-map": {
     "2026-11-30": 1216
   },
   "alishahryar1/free-claude-code": {
-    "2026-11-30": 74461
+    "2026-11-30": 74481
   },
   "andrewboldi/tmux-restore": {
     "2026-11-30": 86
   },
   "andrewyng/openworker": {
-    "2026-11-30": 19696
+    "2026-11-30": 19695
   },
   "anomalyco/opencode": {
-    "2026-11-30": 230079
+    "2026-11-30": 230088
   },
   "anthropics/claude-agent-sdk-python": {
     "2026-11-30": 8673
   },
   "anthropics/claude-code": {
-    "2026-11-30": 157557
+    "2026-11-30": 157558
   },
   "anthropics/claude-plugins-official": {
     "2026-11-30": 48713
   },
   "anthropics/knowledge-work-plugins": {
-    "2026-11-30": 37377
+    "2026-11-30": 37379
   },
   "anthropics/sandbox-runtime": {
-    "2026-11-30": 7335
+    "2026-11-30": 7336
   },
   "anthropics/skills": {
-    "2026-11-30": 202473
+    "2026-11-30": 202494
   },
   "arize-ai/phoenix": {
     "2026-11-30": 12485
   },
   "astrbotdevs/astrbot": {
-    "2026-11-30": 47749
+    "2026-11-30": 47750
   },
   "asymptote-labs/agent-beacon": {
     "2026-11-30": 3636
@@ -87,16 +87,16 @@
     "2026-11-30": 4299
   },
   "berriai/litellm": {
-    "2026-11-30": 64158
+    "2026-11-30": 64160
   },
   "block/buzz": {
-    "2026-11-30": 37848
+    "2026-11-30": 37849
   },
   "bloopai/vibe-kanban": {
-    "2026-11-30": 28859
+    "2026-11-30": 28860
   },
   "browser-use/browser-use": {
-    "2026-11-30": 122375
+    "2026-11-30": 122378
   },
   "browserbase/stagehand": {
     "2026-11-30": 26190
@@ -108,37 +108,37 @@
     "2026-11-30": 3003
   },
   "ccch1mneyyy/dsh-go": {
-    "2026-11-30": 34802
+    "2026-11-30": 34830
   },
   "chromedevtools/chrome-devtools-mcp": {
-    "2026-11-30": 59880
+    "2026-11-30": 59881
   },
   "citrolabs/ego-lite": {
-    "2026-11-30": 25000
+    "2026-11-30": 25011
   },
   "cline/cline": {
     "2026-11-30": 71995
   },
   "cloudflare/security-audit-skill": {
-    "2026-11-30": 80241
+    "2026-11-30": 80258
   },
   "coverage-cat/consumer-agent-testing-tool": {
     "2026-11-30": 16
   },
   "crewaiinc/crewai": {
-    "2026-11-30": 61376
+    "2026-11-30": 61377
   },
   "cursor/plugins": {
-    "2026-11-30": 20463
+    "2026-11-30": 20478
   },
   "daveebbelaar/bama": {
     "2026-11-30": 2007
   },
   "davila7/claude-code-templates": {
-    "2026-11-30": 34381
+    "2026-11-30": 34397
   },
   "deepseek-ai/dsh-superagent-prototype": {
-    "2026-11-30": 24842
+    "2026-11-30": 24848
   },
   "developing-gamer/agent-sim": {
     "2026-11-30": 646
@@ -150,22 +150,22 @@
     "2026-11-30": 4730
   },
   "donchitos/claude-code-game-studios": {
-    "2026-11-30": 41472
+    "2026-11-30": 41478
   },
   "e2b-dev/e2b": {
-    "2026-11-30": 15070
+    "2026-11-30": 15071
   },
   "elayadesign/ai-design-skills": {
-    "2026-11-30": 16950
+    "2026-11-30": 16953
   },
   "emanuele-em/kanzo": {
-    "2026-11-30": 1385
+    "2026-11-30": 1386
   },
   "garrytan/gbrain": {
-    "2026-11-30": 33743
+    "2026-11-30": 33744
   },
   "garrytan/gstack": {
-    "2026-11-30": 143056
+    "2026-11-30": 143064
   },
   "gastownhall/beads": {
     "2026-11-30": 29246
@@ -174,7 +174,7 @@
     "2026-11-30": 6860
   },
   "generalaction/emdash": {
-    "2026-11-30": 6317
+    "2026-11-30": 6318
   },
   "get-concord-ai/concord-mcp": {
     "2026-11-30": 1691
@@ -183,28 +183,28 @@
     "2026-11-30": 34857
   },
   "github/spec-kit": {
-    "2026-11-30": 153000
+    "2026-11-30": 153008
   },
   "gojko/lights-on-software-factory": {
     "2026-11-30": 117
   },
   "google-gemini/gemini-cli": {
-    "2026-11-30": 109403
+    "2026-11-30": 109405
   },
   "google-labs-code/stitch-skills": {
-    "2026-11-30": 14521
+    "2026-11-30": 14549
   },
   "google/elephant-goldfish-model": {
-    "2026-11-30": 24085
+    "2026-11-30": 24095
   },
   "google/skills": {
-    "2026-11-30": 25292
+    "2026-11-30": 25293
   },
   "googlechrome/modern-web-guidance": {
-    "2026-11-30": 27744
+    "2026-11-30": 27769
   },
   "graphify-labs/graphify": {
-    "2026-11-30": 155129
+    "2026-11-30": 155144
   },
   "harukikuri/spotnote": {
     "2026-11-30": 28
@@ -213,19 +213,19 @@
     "2026-11-30": 142
   },
   "haydenschmitty/floorplan": {
-    "2026-11-30": 7306
+    "2026-11-30": 7307
   },
   "herdrdev/herdr": {
-    "2026-11-30": 53584
+    "2026-11-30": 53588
   },
   "herdrdev/herdr-app": {
     "2026-11-30": 3686
   },
   "heydamir/unslop": {
-    "2026-11-30": 23706
+    "2026-11-30": 23724
   },
   "hkuds/cli-anything": {
-    "2026-11-30": 68424
+    "2026-11-30": 68447
   },
   "holgerleichsenring/specification-first-agentic-development": {
     "2026-11-30": 40
@@ -234,136 +234,145 @@
     "2026-11-30": 8187
   },
   "ink-q/agy-fast": {
-    "2026-11-30": 2805
+    "2026-11-30": 2815
+  },
+  "itsthecsguy/ratchet": {
+    "2026-11-30": 139
   },
   "jakubkrehel/skills": {
-    "2026-11-30": 13084
+    "2026-11-30": 13088
   },
   "jetbrains/thinkrail": {
     "2026-11-30": 8502
   },
   "jimliu/open-artifact": {
-    "2026-11-30": 812
+    "2026-11-30": 815
   },
   "kagent-dev/kagent": {
     "2026-11-30": 4584
   },
   "kkkkhazix/agent-autoloop": {
-    "2026-11-30": 6872
+    "2026-11-30": 6882
   },
   "langchain-ai/langgraph": {
-    "2026-11-30": 45603
+    "2026-11-30": 45607
   },
   "langfuse/langfuse": {
-    "2026-11-30": 37993
+    "2026-11-30": 37996
   },
   "leepokai/codync": {
     "2026-11-30": 2546
   },
   "leonxlnx/taste-skill": {
-    "2026-11-30": 123241
+    "2026-11-30": 123264
   },
   "letta-ai/letta": {
-    "2026-11-30": 25595
+    "2026-11-30": 25596
   },
   "lexmount/moli": {
-    "2026-11-30": 24682
+    "2026-11-30": 24689
   },
   "liguobao/ds-harness-remote": {
-    "2026-11-30": 4011
+    "2026-11-30": 4013
   },
   "mastra-ai/mastra": {
-    "2026-11-30": 29911
+    "2026-11-30": 29913
   },
   "mattpocock/skills": {
-    "2026-11-30": 335824
+    "2026-11-30": 335868
   },
   "max-sixty/worktrunk": {
-    "2026-11-30": 12840
+    "2026-11-30": 12844
   },
   "mem0ai/mem0": {
-    "2026-11-30": 69656
+    "2026-11-30": 69659
   },
   "mempalace/mempalace": {
-    "2026-11-30": 60761
+    "2026-11-30": 60762
   },
   "memvid/memvid": {
     "2026-11-30": 17441
   },
   "michael-denyer/pstack-claude": {
-    "2026-11-30": 5027
+    "2026-11-30": 5030
   },
   "microsoft/agensh": {
     "2026-11-30": 993
   },
   "microsoft/playwright-mcp": {
-    "2026-11-30": 40322
+    "2026-11-30": 40325
   },
   "minimax-ai/mcode-stack": {
     "2026-11-30": 749
   },
   "mksglu/context-mode": {
-    "2026-11-30": 34609
+    "2026-11-30": 34610
   },
   "morganlinton/beautifulrust": {
-    "2026-11-30": 2182
+    "2026-11-30": 2183
   },
   "morluto/rea": {
-    "2026-11-30": 483805
+    "2026-11-30": 483878
   },
   "multica-ai/multica": {
-    "2026-11-30": 58432
+    "2026-11-30": 58436
   },
   "mvanhorn/last30days-skill": {
-    "2026-11-30": 77737
+    "2026-11-30": 77766
   },
   "mvschwarz/openrig": {
     "2026-11-30": 9012
+  },
+  "n8n-io/nod": {
+    "2026-11-30": 5380
   },
   "nasiko-labs/nasiko": {
     "2026-11-30": 11914
   },
   "nightly-labs/openbot": {
-    "2026-11-30": 12727
+    "2026-11-30": 12734
   },
   "nutlope/hallmark": {
-    "2026-11-30": 63181
+    "2026-11-30": 63207
   },
   "nvidia/openshell": {
-    "2026-11-30": 22053
+    "2026-11-30": 22055
   },
   "nvidia/skillspector": {
-    "2026-11-30": 28246
+    "2026-11-30": 28250
   },
   "obra/superpowers": {
-    "2026-11-30": 330147
+    "2026-11-30": 330180
+  },
+  "obsidianmd/obsidian-skills": {
+    "2026-11-30": 55161
   },
   "omnara-ai/omnara": {
     "2026-11-30": 3461
   },
   "openai/codex": {
-    "2026-11-30": 136829
+    "2026-11-30": 136839
   },
   "openai/codex-security": {
     "2026-11-30": 14490
   },
   "openai/openai-agents-python": {
-    "2026-11-30": 30940
+    "2026-11-30": 30943
   },
   "openhands/openhands": {
-    "2026-11-30": 94587
+    "2026-11-30": 94590
   },
   "opensandbox-group/opensandbox": {
-    "2026-11-30": 18019
+    "2026-11-30": 18020
   },
   "oraios/serena": {
     "2026-11-30": 31833
   },
   "panniantong/agent-reach": {
-    "2026-11-30": 116013
+    "2026-11-30": 116025
   },
   "paperclipai/paperclip": {
-    "2026-11-30": 118285
+    "2026-11-30": 118296
   },
   "parcha-ai/agentrun": {
     "2026-11-30": 1281
@@ -372,22 +381,22 @@
     "2026-11-30": 304
   },
   "pbakaus/impeccable": {
-    "2026-11-30": 119149
+    "2026-11-30": 119176
   },
   "phpclaw-php/phpclaw-monorepo": {
     "2026-11-30": 32
   },
   "pingdotgg/t3code": {
-    "2026-11-30": 84318
+    "2026-11-30": 84360
   },
   "portkey-ai/gateway": {
-    "2026-11-30": 13464
+    "2026-11-30": 13466
   },
   "qwenlm/qwen-code": {
-    "2026-11-30": 31046
+    "2026-11-30": 31045
   },
   "ranxianglei/billion-context": {
-    "2026-11-30": 8758
+    "2026-11-30": 8760
   },
   "rbartoli/agent-usage-guard": {
     "2026-11-30": 103
@@ -396,22 +405,22 @@
     "2026-11-30": 1338
   },
   "runkids/skillshare": {
-    "2026-11-30": 3476
+    "2026-11-30": 3478
   },
   "ruvnet/ruflo": {
-    "2026-11-30": 82678
+    "2026-11-30": 82679
   },
   "smtg-ai/claude-squad": {
-    "2026-11-30": 8890
+    "2026-11-30": 8891
   },
   "songjianyang/xss-audit": {
     "2026-11-30": 567
   },
   "stablyai/orca": {
-    "2026-11-30": 145983
+    "2026-11-30": 146094
   },
   "superdesigndev/treg": {
-    "2026-11-30": 9928
+    "2026-11-30": 9930
   },
   "superplanehq/superplane": {
     "2026-11-30": 10247
@@ -420,31 +429,31 @@
     "2026-11-30": 9271
   },
   "sybil-solutions/skill-distill": {
-    "2026-11-30": 1071
+    "2026-11-30": 1073
   },
   "t3dotgg/tstack": {
-    "2026-11-30": 4462
+    "2026-11-30": 4463
   },
   "tals/corgi": {
     "2026-11-30": 215
   },
   "tashfeenahmed/freellmapi": {
-    "2026-11-30": 60349
+    "2026-11-30": 60367
   },
   "tester-army/e2e": {
-    "2026-11-30": 14511
+    "2026-11-30": 14513
   },
   "the-pr-agent/pr-agent": {
     "2026-11-30": 16763
   },
   "thedotmack/claude-mem": {
-    "2026-11-30": 120718
+    "2026-11-30": 120724
   },
   "tiann/hapi": {
-    "2026-11-30": 5472
+    "2026-11-30": 5473
   },
   "tobi/qmd": {
-    "2026-11-30": 31726
+    "2026-11-30": 31728
   },
   "tthanh2k6/turbo-browser-mcp": {
     "2026-11-30": 155
@@ -456,27 +465,27 @@
     "2026-11-30": 65672
   },
   "vercel-labs/agent-browser": {
-    "2026-11-30": 54697
+    "2026-11-30": 54706
   },
   "vercel-labs/agent-desktop": {
-    "2026-11-30": 27448
+    "2026-11-30": 27456
   },
   "vercel-labs/skills": {
-    "2026-11-30": 41425
+    "2026-11-30": 41428
   },
   "withcoral/coral": {
     "2026-11-30": 5031
   },
   "wshobson/agents": {
-    "2026-11-30": 43079
+    "2026-11-30": 43080
   },
   "xerj-org/xerj": {
-    "2026-11-30": 22813
+    "2026-11-30": 22818
   },
   "xingkongliang/skills-manager": {
     "2026-11-30": 7855
   },
   "zichuanlan/agent-purge": {
-    "2026-11-30": 2245
+    "2026-11-30": 2247
   }
 }
