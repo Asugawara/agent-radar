@@ -245,7 +245,12 @@ th[aria-sort="ascending"] .sort, th[aria-sort="descending"] .sort { color: var(-
 .gain.zero { color: var(--muted); font-weight: 400; }
 .spark { display: block; width: 60px; height: 18px; flex: none; }
 .spark polyline { fill: none; stroke: var(--up); stroke-width: 1.5; stroke-linejoin: round; stroke-linecap: round; }
-.wk { display: inline-flex; align-items: center; justify-content: flex-end; gap: 8px; }
+/* "This week" cell: the number on top, the line under it, so the column stays narrow. */
+.wk { display: inline-flex; flex-direction: column-reverse; align-items: flex-end; gap: 2px; }
+.col-gain .spark { width: 48px; height: 14px; }
+@media (min-width: 640px) {
+  th.col-gain, td.col-gain { padding-left: 6px; padding-right: 6px; }
+}
 .rising { margin-bottom: 16px; }
 .rising-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin-bottom: 8px; }
 .rising-head h2 { font-size: 1rem; margin: 0; }
