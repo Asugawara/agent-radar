@@ -71,5 +71,5 @@ see_all = "See all {n}"
 
 [rising]
 heading = "Rising this week"
-range = "Stars gained {from} → {to}"
+range = "{from} → {to}"
 see_all = "See all"
