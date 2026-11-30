@@ -1,0 +1,10 @@
+name = "Ratchet"
+url = "https://github.com/itsthecsguy/ratchet"
+repo = "itsthecsguy/ratchet"
+summary.en = "Turn CLAUDE.md, AGENTS.md and SKILL.md guardrails into deterministic rules that lint instantly and block tool calls through each agent's native hooks"
+summary.ja = "CLAUDE.md・AGENTS.md・SKILL.md のガードレールを決定的なルールに変え、即座に lint し、各エージェントのフックでツール呼び出しを止める"
+pricing = "free"
+open_source = true
+platforms = ["macos", "linux"]
+tags = ["skills-plugins", "cli", "works-with-claude-code", "works-with-codex", "works-with-gemini-cli", "works-with-cursor"]
+added = 2026-11-30
