@@ -8,6 +8,7 @@ pub mod icons;
 pub mod model;
 pub mod query;
 pub mod site;
+pub mod stars;
 pub mod validate;
 
 pub use model::*;

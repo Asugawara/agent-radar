@@ -2,7 +2,8 @@ name: Maintain
 
 # Every 6 hours: check links, propose data changes to main in a pull request
 # from the `bot/link-health` branch, record link health on the orphan
-# `bot-state` branch, then rebuild and deploy the site.
+# `bot-state` branch, record one star count per repo per UTC day there
+# (`stars.json`), then rebuild and deploy the site.
 #
 # main requires a pull request and CI, and GITHUB_TOKEN cannot bypass that.
 # Events made with GITHUB_TOKEN start no other workflow except
@@ -97,16 +98,32 @@ jobs:
           fi
           gh workflow run ci.yml --ref "$BOT_BRANCH"
 
-      - name: Save link health to bot-state
+      # Star history: one count per repo per UTC day in bot-state's stars.json
+      # (a later run on the same day overwrites). A failure here must not stop
+      # the link health from being saved.
+      - name: Fetch stars
+        id: fetch-stars
+        continue-on-error: true
+        run: cargo run --release -p radar-cli -- enrich --out "$RUNNER_TEMP/enrich.json"
+
+      - name: Record stars
+        if: steps.fetch-stars.outcome == 'success'
+        continue-on-error: true
+        run: cargo run --release -p radar-cli -- stars record --enrich "$RUNNER_TEMP/enrich.json" --history .bot-state/stars.json
+
+      - name: Save link health and star history to bot-state
         working-directory: .bot-state
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add health.json
+          if [ -f stars.json ]; then
+            git add stars.json
+          fi
           if git diff --cached --quiet; then
-            echo "health.json unchanged."
+            echo "bot-state unchanged."
           else
-            git commit -m "Update health.json ($(date -u +%Y-%m-%dT%H:%MZ))"
+            git commit -m "Update bot state ($(date -u +%Y-%m-%dT%H:%MZ))"
             git push origin bot-state
           fi
 
