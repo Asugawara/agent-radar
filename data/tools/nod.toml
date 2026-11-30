@@ -1,0 +1,10 @@
+name = "Nod"
+url = "https://nod.n8n.io"
+repo = "n8n-io/nod"
+summary.en = "Open source personal agent from n8n that works across Gmail, Calendar, Slack and the web on your machine and asks before it acts"
+summary.ja = "Gmail・カレンダー・Slack・Web をまたいで手元のマシンで仕事を進め、実行の前に確認を取る n8n 製のオープンソースの個人用エージェント"
+pricing = "free"
+open_source = true
+platforms = ["macos", "windows", "linux"]
+tags = ["agent-framework", "desktop", "mcp-support", "model-agnostic", "self-hostable"]
+added = 2026-11-30
