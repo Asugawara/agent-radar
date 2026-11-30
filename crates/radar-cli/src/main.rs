@@ -58,6 +58,9 @@ enum Command {
         /// Directory made by `radar favicons`; its icons go into the site
         #[arg(long)]
         favicons: Option<PathBuf>,
+        /// stars.json from `radar stars record`; adds the weekly gain, the rising box and the trend lines
+        #[arg(long)]
+        stars_history: Option<PathBuf>,
     },
     /// Fetch a favicon per tool into a directory (with manifest.json)
     Favicons {
@@ -155,12 +158,14 @@ fn run(cli: Cli) -> anyhow::Result<bool> {
             out,
             enrich,
             favicons,
+            stars_history,
         } => build::run(
             &cli.root,
             &out,
             base_url.as_deref(),
             enrich.as_deref(),
             favicons.as_deref(),
+            stars_history.as_deref(),
         ),
         Command::Favicons { out, max_age_days } => {
             radar_cli::favicons::run_cli(&cli.root, &out, max_age_days).map(|_| false)

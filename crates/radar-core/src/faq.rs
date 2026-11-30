@@ -87,7 +87,7 @@ fn query_problems(query: &str, tax: &Taxonomy) -> Vec<String> {
             }
             "sort" => {
                 let name = v.strip_prefix('-').unwrap_or(v.as_str());
-                if !["name", "stars", "updated", "added"].contains(&name) {
+                if !["name", "stars", "gain", "updated", "added"].contains(&name) {
                     out.push(format!("query: unknown sort \"{name}\""));
                 }
             }

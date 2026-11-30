@@ -16,6 +16,8 @@ pricing = "Pricing"
 platforms = "Platforms"
 works_with = "Works with"
 stars = "Stars"
+gain = "This week"
+trend = "star trend"
 added = "Added"
 updated = "Updated"
 empty = "No tools yet."
@@ -76,3 +78,8 @@ lead = "agent-radar is a free, open-source directory of {total} tools for buildi
 [faq]
 heading = "Frequently asked questions"
 see_all = "See all {n} →"
+
+[rising]
+heading = "Rising this week"
+range = "{from} → {to}"
+see_all = "See all"

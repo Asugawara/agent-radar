@@ -11,6 +11,7 @@
   --hover: #f6f8fa;
   --neg: #cf222e;
   --neg-bg: #ffebe9;
+  --up: #1a7f37;
 }
 :root[data-theme="light"] { color-scheme: light; }
 :root[data-theme="dark"] {
@@ -26,6 +27,7 @@
   --hover: #161b22;
   --neg: #ff7b72;
   --neg-bg: #3d1214;
+  --up: #3fb950;
 }
 /* Without JS (no data-theme) follow the OS setting. */
 @media (prefers-color-scheme: dark) {
@@ -41,6 +43,7 @@
     --hover: #161b22;
     --neg: #ff7b72;
     --neg-bg: #3d1214;
+    --up: #3fb950;
   }
 }
 * { box-sizing: border-box; }
@@ -112,7 +115,7 @@ a.mark:hover { border-color: var(--accent); }
 .repo-link:hover { color: var(--accent); }
 .repo-link .icon { width: 14px; height: 14px; }
 .summary { color: var(--muted); font-size: 0.85rem; line-height: 1.4; margin-top: 1px; max-width: 46rem; }
-.col-pricing, .col-updated, .col-stars { white-space: nowrap; }
+.col-pricing, .col-updated, .col-stars, .col-gain { white-space: nowrap; }
 .num { text-align: right; font-variant-numeric: tabular-nums; }
 .badge { display: inline-flex; align-items: center; gap: 4px; padding: 1px 8px; margin: 1px 2px 1px 0; border-radius: 999px; background: var(--badge); color: var(--fg); font-size: 0.8rem; white-space: nowrap; }
 .badge-category { background: var(--badge-cat); }
@@ -236,3 +239,31 @@ th[aria-sort="ascending"] .sort, th[aria-sort="descending"] .sort { color: var(-
 .faq-item summary { cursor: pointer; }
 .faq-item summary h3 { display: inline; font-size: inherit; font-weight: 600; margin: 0; }
 .faq-item p { margin: 8px 0 2px; line-height: 1.6; font-size: 0.9rem; }
+
+/* Weekly star gain: number, 30-day line and the "Rising this week" box. */
+.gain { color: var(--up); font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.gain.zero { color: var(--muted); font-weight: 400; }
+.spark { display: block; width: 60px; height: 18px; flex: none; }
+.spark polyline { fill: none; stroke: var(--up); stroke-width: 1.5; stroke-linejoin: round; stroke-linecap: round; }
+/* "This week" cell: the number on top, the line under it, so the column stays narrow. */
+.wk { display: inline-flex; flex-direction: column-reverse; align-items: flex-end; gap: 2px; }
+.col-gain .spark { width: 48px; height: 14px; }
+@media (min-width: 640px) {
+  th.col-gain, td.col-gain { padding-left: 6px; padding-right: 6px; }
+}
+.rising { margin-bottom: 16px; }
+.rising-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin-bottom: 8px; }
+.rising-head h2 { font-size: 1rem; margin: 0; }
+.rising-head .all { margin-left: auto; font-size: 0.85rem; }
+.rising-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr; gap: 6px; counter-reset: rank; }
+.rising-list li { display: flex; align-items: center; gap: 8px; padding: 6px 10px; border: 1px solid var(--border); border-radius: 6px; background: var(--bg); font-size: 0.9rem; counter-increment: rank; }
+.rising-list li::before { content: counter(rank); flex: none; width: 1.4em; color: var(--muted); font-variant-numeric: tabular-nums; text-align: right; }
+.rising-list .fav, .rising-list .fav img, .rising-list .fav-i { width: 22px; height: 22px; margin-top: 0; }
+.rising-list .fav-i { font-size: 0.75rem; }
+.rising-list .fav img { padding: 2px; border-radius: 4px; }
+.rising-list .nm { flex: 1; min-width: 0; overflow: hidden; font-weight: 600; text-overflow: ellipsis; white-space: nowrap; }
+.rising-list .tot { display: inline-flex; align-items: center; gap: 2px; color: var(--muted); font-size: 0.8rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.rising-list .tot .icon { width: 12px; height: 12px; }
+@media (max-width: 639px) {
+  .spark { display: none; }
+}

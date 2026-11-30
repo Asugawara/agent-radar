@@ -16,6 +16,8 @@ pricing = "Pricing"
 platforms = "Platforms"
 works_with = "Works with"
 stars = "Stars"
+gain = "This week"
+trend = "star trend"
 added = "Added"
 updated = "Updated"
 empty = "No tools yet."
@@ -66,3 +68,8 @@ lead = "Fixture lead for {total} tools, updated {date}."
 [faq]
 heading = "FAQ"
 see_all = "See all {n}"
+
+[rising]
+heading = "Rising this week"
+range = "{from} → {to}"
+see_all = "See all"

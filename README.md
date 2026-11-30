@@ -22,7 +22,8 @@ It is for developers choosing tools for Claude Code, Codex and other agents. Any
 
 - **Search.** Type a name, a summary or a tag to find a tool quickly.
 - **Filter.** Use the filter buttons on the Category and Pricing headers, or open Filters to narrow by the agent a tool works with (Claude Code, Codex, Gemini CLI, Cursor), interface (CLI, IDE extension, desktop app and more), capability and platform. The works-with and platforms columns show tiles of text in the same places on every row: a tile is filled when the tool's official pages name that agent or platform, and outlined and faded when they do not.
-- **Sort.** Click Name, Stars or Updated to sort the table.
+- **Sort.** Click Name, Stars, This week or Updated to sort the table.
+- **Rising this week.** Above the table, the 10 tools that gained the most stars in the last week, and a This week column with each tool's gain and a 30-day star line (hidden on phones). A tool's gain is the difference of two daily star records 7 days apart (or the nearest earlier record, up to 10 days); only the top 10 are in the box, and a tool with no record on both days shows "—". Lines are short until the records cover 30 days.
 - **FAQ.** Above the table, short answers to common questions (for example, the most-starred MCP servers). Each answer is built from the data: the top tools, the number that match and the date, and "See all" opens the table with that filter.
 - **Pages.** The list shows 25 tools per page; 50 or 100 can be chosen under the table. The page and the page size are kept in the address (`page=2`, `per_page=50`), so a link opens the same page; changing a filter, the search, the sort or the page size goes back to the first page.
 - **Two languages.** The site is in English at `/` and in Japanese at `/ja/`.

@@ -37,9 +37,16 @@ jobs:
           path: target/favicons
           key: favicons-${{ env.FAVICON_WEEK }}
           restore-keys: favicons-
+      - name: Check out bot-state (star history)
+        continue-on-error: true # forks may have no bot-state branch
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: bot-state
+          path: .bot-state
       - run: bash scripts/build-site.sh dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RADAR_STARS_HISTORY: .bot-state/stars.json
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           path: dist

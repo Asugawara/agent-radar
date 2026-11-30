@@ -748,6 +748,7 @@ fn start() {
                 <th class="col-platforms">{platforms_th_label}</th>
                 {pricing_th}
                 {sort_th(SortKey::Stars, "table.stars", "col-stars num")}
+                {sort_th(SortKey::Gain, "table.gain", "col-gain num")}
                 {sort_th(SortKey::Updated, "table.updated", "col-updated")}
             </tr>
         };
@@ -838,6 +839,8 @@ fn start() {
         let lang = lang_t.clone();
         let base = base.clone();
         let generated_at = generated_at.clone();
+        let gain_window = data.with_value(|d| d.gain_window.clone());
+        let trend_word = s_rows.t("table.trend");
         let rows = move || {
             let empty = s_rows.t("table.empty");
             let unread = s_rows.t("ui.unread");
@@ -848,7 +851,7 @@ fn start() {
                 } else {
                     s_rows.t("ui.no_match")
                 };
-                return view! { <tr><td colspan="7" class="muted">{msg}</td></tr> }.into_any();
+                return view! { <tr><td colspan="8" class="muted">{msg}</td></tr> }.into_any();
             }
             let (cur, _, _, size) = pages();
             let list: Vec<SiteTool> = all.into_iter().skip(cur * size).take(size).collect();
@@ -977,6 +980,41 @@ fn start() {
                         .into_any(),
                         None => view! { <td class="col-stars num muted">"—"</td> }.into_any(),
                     };
+                    let gain = match t.stars_gain {
+                        Some(g) => {
+                            let spark = radar_core::stars::sparkline_points(&t.stars_trend)
+                                .map(|points| {
+                                    view! {
+                                        <svg class="spark" viewBox="0 0 60 18" aria-hidden="true">
+                                            <polyline points=points></polyline>
+                                        </svg>
+                                    }
+                                });
+                            let title = gain_window
+                                .as_ref()
+                                .filter(|_| spark.is_some())
+                                .and_then(|w| {
+                                    let start = radar_core::stars::trend_start(&w.to, t.stars_trend.len())?;
+                                    Some(format!(
+                                        "{} → {} {}",
+                                        radar_core::stars::month_day(&start),
+                                        radar_core::stars::month_day(&w.to),
+                                        trend_word
+                                    ))
+                                });
+                            let class = if g <= 0 { "gain zero" } else { "gain" };
+                            view! {
+                                <td class="col-gain num" title=title>
+                                    <span class="wk">
+                                        {spark}
+                                        <span class=class>{radar_core::stars::format_gain(g)}</span>
+                                    </span>
+                                </td>
+                            }
+                            .into_any()
+                        }
+                        None => view! { <td class="col-gain num muted">"—"</td> }.into_any(),
+                    };
                     let updated = match t
                         .pushed_at
                         .as_deref()
@@ -1030,6 +1068,7 @@ fn start() {
                             {platforms_cell}
                             <td class="col-pricing">{s_rows.t(&format!("pricing.{}", t.pricing.as_str()))}</td>
                             {stars}
+                            {gain}
                             {updated}
                         </tr>
                     }
