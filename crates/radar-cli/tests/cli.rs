@@ -42,6 +42,72 @@ fn edit(path: &Path, f: impl Fn(&str) -> String) {
     fs::write(path, f(&s)).unwrap();
 }
 
+fn write_enrich(path: &Path, stars: u64) {
+    let text = format!(
+        r#"{{"Owner/Alpha": {{"stars": {stars}, "pushed_at": "2026-11-01T00:00:00Z", "archived": false}}}}"#
+    );
+    fs::write(path, text).unwrap();
+}
+
+fn stars_dir(name: &str) -> PathBuf {
+    let dir = Path::new(env!("CARGO_TARGET_TMPDIR")).join(name);
+    let _ = fs::remove_dir_all(&dir);
+    fs::create_dir_all(&dir).unwrap();
+    dir
+}
+
+fn record(dir: &Path, date: &str) -> Output {
+    radar(
+        dir,
+        &[
+            "stars",
+            "record",
+            "--enrich",
+            dir.join("enrich.json").to_str().unwrap(),
+            "--history",
+            dir.join("stars.json").to_str().unwrap(),
+            "--date",
+            date,
+        ],
+    )
+}
+
+#[test]
+fn stars_record_keeps_one_count_per_day() {
+    let dir = stars_dir("stars-record");
+    write_enrich(&dir.join("enrich.json"), 10);
+    let o = record(&dir, "2026-12-01");
+    assert!(o.status.success(), "{}", stdout(&o));
+
+    write_enrich(&dir.join("enrich.json"), 12);
+    let o = record(&dir, "2026-12-01");
+    assert!(o.status.success(), "{}", stdout(&o));
+
+    write_enrich(&dir.join("enrich.json"), 15);
+    let o = record(&dir, "2026-12-02");
+    assert!(o.status.success(), "{}", stdout(&o));
+
+    let history: serde_json::Value =
+        serde_json::from_str(&fs::read_to_string(dir.join("stars.json")).unwrap()).unwrap();
+    assert_eq!(
+        history,
+        serde_json::json!({"owner/alpha": {"2026-12-01": 12, "2026-12-02": 15}})
+    );
+}
+
+#[test]
+fn stars_record_rejects_bad_date() {
+    let dir = stars_dir("stars-bad-date");
+    write_enrich(&dir.join("enrich.json"), 10);
+    let o = record(&dir, "2026-13-01");
+    assert!(!o.status.success());
+    assert!(
+        String::from_utf8_lossy(&o.stderr).contains("invalid --date"),
+        "{}",
+        String::from_utf8_lossy(&o.stderr)
+    );
+}
+
 #[test]
 fn valid_fixture_passes() {
     let root = fixture("valid");

@@ -92,7 +92,7 @@ Run everything by hand with `pre-commit run --all-files` (add `--hook-stage pre-
 To publish your own copy (for example a fork) on GitHub Pages:
 
 1. Settings → Pages → Source: **GitHub Actions**.
-2. `deploy.yml` publishes on every push to `main`. `maintain.yml` runs every 6 hours: it checks links, opens a pull request from the `bot/link-health` branch with any data changes (and starts CI on it), stores link health on the `bot-state` branch and then calls `deploy.yml`. Data changes go live when that pull request is merged.
+2. `deploy.yml` publishes on every push to `main`. `maintain.yml` runs every 6 hours: it checks links, opens a pull request from the `bot/link-health` branch with any data changes (and starts CI on it), stores link health on the `bot-state` branch and records each repository's star count once per UTC day in `stars.json` on the same branch (a later run on the same day overwrites) and then calls `deploy.yml`. Data changes go live when that pull request is merged.
 3. Search Console: for a URL-prefix property, set `google_site_verification` in `site.toml` to the content value of the "HTML tag" method (letters, digits, `-` or `_`, 10 to 100 characters). The build then adds the `google-site-verification` meta tag. The build also writes `sitemap.xml` with the two language roots.
 
 ## License

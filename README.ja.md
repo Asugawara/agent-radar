@@ -92,7 +92,7 @@ python3 -m http.server 8765 -d dist   # http://localhost:8765/ を開く
 自分のコピー（フォークなど）を GitHub Pages で公開するには:
 
 1. Settings → Pages → Source で **GitHub Actions** を選びます。
-2. `deploy.yml` は `main` への push のたびに公開します。`maintain.yml` は 6 時間ごとに実行され、リンクを確認し、データの変更があれば `bot/link-health` ブランチから PR を作って CI を起動し、リンクの状態を `bot-state` ブランチに保存してから、`deploy.yml` を呼び出します。データの変更はその PR をマージすると公開されます。
+2. `deploy.yml` は `main` への push のたびに公開します。`maintain.yml` は 6 時間ごとに実行され、リンクを確認し、データの変更があれば `bot/link-health` ブランチから PR を作って CI を起動し、リンクの状態を `bot-state` ブランチに保存し、各リポジトリのスター数を UTC の 1 日 1 件ずつ同じブランチの `stars.json` に記録（同じ日の 2 回目は上書き）してから、`deploy.yml` を呼び出します。データの変更はその PR をマージすると公開されます。
 3. Search Console: URL プレフィックス形式のプロパティでは、`site.toml` の `google_site_verification` に「HTML タグ」方式の content の値を入れます（英数字・`-`・`_` のみ、10〜100 文字）。ビルドはこの値を `google-site-verification` の meta タグとして出力します。ビルドは、両言語のトップを載せた `sitemap.xml` も出力します。
 
 ## ライセンス

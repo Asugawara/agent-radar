@@ -5,4 +5,5 @@ pub mod favicons;
 pub mod github;
 pub mod health;
 pub mod project;
+pub mod stars;
 pub mod tool_file;

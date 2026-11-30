@@ -41,6 +41,9 @@ enum Command {
     /// Tag maintenance
     #[command(subcommand)]
     Tags(TagsCommand),
+    /// Star history (bot-state stars.json)
+    #[command(subcommand)]
+    Stars(StarsCommand),
     /// Generate the static site
     Build {
         /// URL prefix for all links (default: base_url of site.toml)
@@ -95,6 +98,22 @@ enum TagsCommand {
     Merge { from: String, into: String },
 }
 
+#[derive(Subcommand)]
+enum StarsCommand {
+    /// Record one star count per repo for a UTC day (a later run on the same day overwrites)
+    Record {
+        /// JSON file from `radar enrich`
+        #[arg(long)]
+        enrich: PathBuf,
+        /// stars.json to update (created when missing)
+        #[arg(long)]
+        history: PathBuf,
+        /// UTC day as YYYY-MM-DD (default: today in UTC)
+        #[arg(long)]
+        date: Option<String>,
+    },
+}
+
 fn run(cli: Cli) -> anyhow::Result<bool> {
     use radar_cli::{build, commands};
     match cli.command {
@@ -126,6 +145,11 @@ fn run(cli: Cli) -> anyhow::Result<bool> {
             );
             Ok(false)
         }
+        Command::Stars(StarsCommand::Record {
+            enrich,
+            history,
+            date,
+        }) => radar_cli::stars::record_cli(&enrich, &history, date.as_deref()).map(|_| false),
         Command::Build {
             base_url,
             out,
