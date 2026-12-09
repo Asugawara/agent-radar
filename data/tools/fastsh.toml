@@ -1,0 +1,10 @@
+name = "fastsh"
+url = "https://github.com/QwinkleTee/fastsh"
+repo = "QwinkleTee/fastsh"
+summary.en = "Single-exe command runner and MCP server that keeps one shell running so coding agents on Windows skip per-command startup and pipe-hang stalls"
+summary.ja = "シェルを起動したままにして、Windows 上のコーディングエージェントのコマンドごとの起動待ちとパイプのハングをなくす、単体の exe のコマンドランナー兼 MCP サーバ"
+pricing = "free"
+open_source = true
+platforms = ["windows"]
+tags = ["mcp-server", "cli", "mcp-support"]
+added = 2026-12-09

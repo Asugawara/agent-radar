@@ -1,0 +1,10 @@
+name = "icm-architect"
+url = "https://github.com/RinDig/icm-architect"
+repo = "RinDig/icm-architect"
+summary.en = "Agent skill that designs a process or problem into an ICM workspace, using folder structure as the agent architecture, or restructures an existing folder into one"
+summary.ja = "プロセスや課題を、フォルダ構成そのものをエージェントの設計とする ICM ワークスペースに落とし込む、または既存のフォルダをその形に組み替えるエージェント向けスキル"
+pricing = "free"
+open_source = true
+platforms = ["unspecified"]
+tags = ["skills-plugins", "cli"]
+added = 2026-12-09

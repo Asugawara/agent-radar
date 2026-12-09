@@ -1,0 +1,10 @@
+name = "walle"
+url = "https://github.com/sidharthrajaram/walle"
+repo = "sidharthrajaram/walle"
+summary.en = "Menu bar app that uses your own Claude Code or Codex to clean up the snapshots, scratch clones and old worktrees coding agents leave behind"
+summary.ja = "自分の Claude Code や Codex を使って、コーディングエージェントが残したスナップショット・一時クローン・古い worktree を片付ける、メニューバー常駐のアプリ"
+pricing = "free"
+open_source = true
+platforms = ["macos"]
+tags = ["skills-plugins", "cli", "desktop", "works-with-claude-code", "works-with-codex"]
+added = 2026-12-09

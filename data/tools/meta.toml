@@ -1,0 +1,10 @@
+name = "meta"
+url = "https://gitkb.com/open-source/meta"
+repo = "gitkb/meta"
+summary.en = "Multi-repo workspace tool that runs commands across many repos and creates parallel git worktree sets, with an MCP server and skills for coding agents"
+summary.ja = "複数のリポジトリにまたがってコマンドを実行し、git worktree の組を並列に作る、マルチリポジトリ用ツール。コーディングエージェント向けの MCP サーバとスキルを備える"
+pricing = "free"
+open_source = true
+platforms = ["macos", "linux", "windows"]
+tags = ["skills-plugins", "cli", "git-worktree", "mcp-support", "works-with-claude-code"]
+added = 2026-12-09

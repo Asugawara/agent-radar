@@ -1,0 +1,10 @@
+name = "Draftmux"
+url = "https://draftmux.raine.dev/"
+repo = "raine/draftmux"
+summary.en = "Editor you hand a message to from Claude Code, pi, opencode or Antigravity to polish a PR description or Slack update next to a live preview before it goes out"
+summary.ja = "Claude Code・pi・opencode・Antigravity から渡した PR の説明や Slack の投稿を、送信先の見た目のプレビューを見ながら磨くエディタ"
+pricing = "free"
+open_source = true
+platforms = ["macos", "linux", "windows"]
+tags = ["skills-plugins", "desktop", "works-with-claude-code"]
+added = 2026-12-09

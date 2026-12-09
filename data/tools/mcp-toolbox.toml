@@ -1,0 +1,10 @@
+name = "MCP Toolbox for Databases"
+url = "https://github.com/googleapis/mcp-toolbox"
+repo = "googleapis/mcp-toolbox"
+summary.en = "Google's open source MCP server that connects agents and IDEs to enterprise databases, plus a framework for defining your own secure database tools"
+summary.ja = "エージェントや IDE を企業のデータベースにつなぐ Google 製のオープンソースの MCP サーバ。安全なデータベース用ツールを自作するためのフレームワークも備える"
+pricing = "free"
+open_source = true
+platforms = ["linux", "macos", "windows"]
+tags = ["mcp-server", "cli", "mcp-support", "self-hostable", "works-with-claude-code", "works-with-codex", "works-with-gemini-cli"]
+added = 2026-12-09

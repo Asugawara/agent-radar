@@ -1,0 +1,10 @@
+name = "rust-blender-mcp"
+url = "https://github.com/EL4CTEO/rust-blender-mcp"
+repo = "EL4CTEO/rust-blender-mcp"
+summary.en = "Blender MCP server in Rust with 21 typed tools for modeling, materials, rendering and export, where every change is a transaction with a diff and rollback"
+summary.ja = "モデリング・マテリアル・レンダリング・書き出しの 21 個の型付きツールを持つ Rust 製の Blender MCP サーバ。変更はすべてトランザクションで、差分の確認とロールバックができる"
+pricing = "free"
+open_source = true
+platforms = ["windows", "linux", "macos"]
+tags = ["mcp-server", "cli", "mcp-support", "works-with-claude-code"]
+added = 2026-12-09
