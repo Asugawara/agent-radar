@@ -1,0 +1,10 @@
+name = "opsh"
+url = "https://opsh.dev/"
+repo = "opsh-dev/opsh"
+summary.en = "Terminal AI assistant that plans an operational task, runs approved commands over SSH on the hosts you choose and shows per-host output"
+summary.ja = "運用作業の計画を立て、選んだホストに SSH で承認済みのコマンドを実行し、ホストごとの出力を表示するターミナルの AI アシスタント"
+pricing = "free"
+open_source = true
+platforms = ["linux", "macos", "windows"]
+tags = ["agent-framework", "cli", "tui"]
+added = 2026-12-09

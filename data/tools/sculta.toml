@@ -1,0 +1,10 @@
+name = "Sculta"
+url = "https://github.com/wrong-nebula/sculta"
+repo = "wrong-nebula/sculta"
+summary.en = "Pure-Rust headless 3D modeling engine for AI agents, a lightweight alternative to scripting headless Blender, with CLI, WASM and MCP server"
+summary.ja = "ヘッドレス Blender のスクリプトの代わりに AI エージェントが使える、Rust 製の軽量な 3D モデリングエンジン。CLI・WASM・MCP サーバとして使える"
+pricing = "free"
+open_source = true
+platforms = ["macos", "linux", "windows"]
+tags = ["mcp-server", "cli", "library", "mcp-support", "works-with-claude-code", "works-with-codex", "works-with-cursor"]
+added = 2026-12-09

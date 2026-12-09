@@ -1,0 +1,10 @@
+name = "hi harness"
+url = "https://hi-harness.github.io/"
+repo = "hi-harness/hi-harness"
+summary.en = "Desktop app that turns Codex, Pi or OpenClaw into a proactive assistant with goals, a separate decision model and memory that stays when you switch harnesses"
+summary.ja = "Codex・Pi・OpenClaw を、ゴールの管理・判断専用のモデル・ハーネスを替えても残るメモリを備えた、先回りして動く個人用アシスタントに変えるデスクトップアプリ"
+pricing = "free"
+open_source = true
+platforms = ["macos", "windows"]
+tags = ["agent-framework", "desktop", "works-with-codex"]
+added = 2026-12-09

@@ -1,0 +1,10 @@
+name = "CodexHost"
+url = "https://chost.dev/"
+repo = "BytePioneer-AI/codex-host"
+summary.en = "Desktop, web and mobile app that brings Codex, Claude Code and 20+ coding agents into one interface with cross-agent delegation and multi-agent group chats"
+summary.ja = "Codex・Claude Code など 20 以上のコーディングエージェントを 1 つの画面にまとめ、エージェント間の作業の委任やマルチエージェントのグループチャットができるデスクトップ・Web・モバイルアプリ"
+pricing = "free"
+open_source = true
+platforms = ["macos", "windows", "linux"]
+tags = ["orchestrator", "desktop", "web", "multi-agent", "parallel", "remote", "works-with-claude-code", "works-with-codex"]
+added = 2026-12-09

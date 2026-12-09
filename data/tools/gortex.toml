@@ -1,0 +1,10 @@
+name = "Gortex"
+url = "https://gortex.dev/"
+repo = "zzet/gortex"
+summary.en = "Code-intelligence engine that indexes code into a graph and serves it to AI agents and IDEs through a CLI, an MCP server and a web UI"
+summary.ja = "コードをグラフとして索引化し、CLI・MCP サーバ・Web UI を通じて AI エージェントや IDE に提供するコードインテリジェンスエンジン"
+pricing = "free"
+open_source = true
+platforms = ["macos", "linux", "windows"]
+tags = ["mcp-server", "cli", "web", "mcp-support", "works-with-claude-code", "works-with-codex", "works-with-gemini-cli", "works-with-cursor"]
+added = 2026-12-09

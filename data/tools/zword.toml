@@ -1,0 +1,10 @@
+name = "Zword"
+url = "https://zword.to/"
+repo = "sai2fast/zword"
+summary.en = "Reverse engineering engine for AI agents that decompiles whole binaries to typed C, with a CLI and an MCP server shared by many agents"
+summary.ja = "バイナリ全体を型付きの C に逆コンパイルする、AI エージェント向けのリバースエンジニアリングエンジン。CLI と、複数のエージェントで共有できる MCP サーバを備える"
+pricing = "free"
+open_source = true
+platforms = ["linux", "macos", "windows"]
+tags = ["mcp-server", "cli", "mcp-support", "works-with-claude-code", "works-with-cursor"]
+added = 2026-12-09

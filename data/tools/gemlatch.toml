@@ -1,0 +1,10 @@
+name = "GemLatch"
+url = "https://github.com/DicSeek/gemlatch"
+repo = "DicSeek/gemlatch"
+summary.en = "MCP gateway that lets Claude Code, Cursor or Antigravity delegate repo work to Gemini Web through Google's Developer Mode, or use Gemini Web as a local coding agent"
+summary.ja = "Google の Developer Mode を使い、Claude Code・Cursor・Antigravity からリポジトリの作業を Gemini Web に任せる、または Gemini Web をローカルのコーディングエージェントとして使うための MCP ゲートウェイ"
+pricing = "free"
+open_source = true
+platforms = ["linux", "macos", "windows"]
+tags = ["mcp-server", "cli", "mcp-support", "works-with-claude-code", "works-with-cursor"]
+added = 2026-12-09

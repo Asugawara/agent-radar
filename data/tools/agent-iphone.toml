@@ -1,0 +1,10 @@
+name = "agent-iphone"
+url = "https://github.com/minpeter/agent-iphone"
+repo = "minpeter/agent-iphone"
+summary.en = "CLI and MCP server that lets AI agents read the screen, tap and type on a physical iPhone or iPad from Linux, macOS or Windows over USB or Wi-Fi"
+summary.ja = "Linux・macOS・Windows から USB か Wi-Fi で実機の iPhone・iPad の画面を読み、タップや入力を AI エージェントにさせる CLI 兼 MCP サーバ"
+pricing = "free"
+open_source = false
+platforms = ["linux", "macos", "windows"]
+tags = ["mcp-server", "cli", "mcp-support", "works-with-claude-code", "works-with-codex", "works-with-cursor"]
+added = 2026-12-09

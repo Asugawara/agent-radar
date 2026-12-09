@@ -1,0 +1,10 @@
+name = "ibelick/skills"
+url = "https://github.com/ibelick/skills"
+repo = "ibelick/skills"
+summary.en = "Agent skills for UI work, from auditing and fixing interfaces to making product films and device mockups"
+summary.ja = "UI の監査・修正から、プロダクト動画やデバイスのモックアップづくりまでを任せるエージェント向けスキル集"
+pricing = "free"
+open_source = true
+platforms = ["unspecified"]
+tags = ["skills-plugins", "cli"]
+added = 2026-12-09

@@ -1,0 +1,10 @@
+name = "DesignTaste"
+url = "https://designtaste.wtf/"
+repo = "ethanplusai/designtaste"
+summary.en = "Design skill and library of 274+ hand-picked website inspirations, with an open MCP server, so Claude Code, Codex or Cursor design from real sites"
+summary.ja = "Claude Code・Codex・Cursor が実在のサイトを手本に設計できるようにする、デザインスキルと 274 件以上の厳選したサイトの参考集。公開の MCP サーバも備える"
+pricing = "free"
+open_source = true
+platforms = ["unspecified"]
+tags = ["skills-plugins", "cli", "mcp-support", "works-with-claude-code", "works-with-codex", "works-with-cursor"]
+added = 2026-12-09

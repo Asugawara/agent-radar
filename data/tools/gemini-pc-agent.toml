@@ -1,0 +1,10 @@
+name = "Gemini Web to PC Agent"
+url = "https://github.com/AmajinXLab/gemini-pc-agent"
+repo = "AmajinXLab/gemini-pc-agent"
+summary.en = "MCP server with a local admin dashboard that lets Gemini Web run shell commands, edit files and drive browsers on a Windows or Linux PC"
+summary.ja = "Gemini Web に Windows・Linux の PC でシェルコマンドの実行・ファイル編集・ブラウザ操作をさせる、ローカルの管理ダッシュボード付き MCP サーバ"
+pricing = "free"
+open_source = true
+platforms = ["windows", "linux"]
+tags = ["mcp-server", "web", "mcp-support", "self-hostable"]
+added = 2026-12-09

@@ -1,0 +1,10 @@
+name = "mcpfs"
+url = "https://github.com/openai/mcpfs"
+repo = "openai/mcpfs"
+summary.en = "OpenAI's developer demo that exposes MCP servers as a read-only filesystem so agents can open resources and run tools with plain Unix commands"
+summary.ja = "MCP サーバを読み取り専用のファイルシステムとして見せ、リソースを開く・ツールをシェルコマンドとして実行するための OpenAI 製の開発者向けデモ"
+pricing = "free"
+open_source = true
+platforms = ["linux"]
+tags = ["mcp-server", "cli", "mcp-support"]
+added = 2026-12-09
