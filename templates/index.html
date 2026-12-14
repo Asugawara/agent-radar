@@ -33,7 +33,13 @@
 <div id="tool-table" data-base="{{ page.data_base() }}">
 {% include "_table.html" %}
 </div>
-<script type="application/json" id="site-data">{{ site_json|safe }}</script>
+{% for b in browse %}<section class="browse" aria-labelledby="browse-{{ loop.index }}">
+<h2 id="browse-{{ loop.index }}">{{ b.heading }}</h2>
+<ul class="link-list">
+{% for i in b.items %}<li><a href="{{ i.href }}">{{ i.label }}</a> <span class="count">{{ i.count }}</span></li>
+{% endfor %}</ul>
+</section>
+{% endfor %}<script type="application/json" id="site-data">{{ site_json|safe }}</script>
 <script type="application/json" id="ui-strings">{{ page.ui_strings_json()|safe }}</script>
 {{ page.wasm_script()|safe }}
 {% endblock %}

@@ -267,3 +267,20 @@ th[aria-sort="ascending"] .sort, th[aria-sort="descending"] .sort { color: var(-
 @media (max-width: 639px) {
   .spark { display: none; }
 }
+
+/* Static landing pages: breadcrumb, fact list, related links, similar tools. */
+.breadcrumb { padding-top: 16px; font-size: 0.85rem; color: var(--muted); }
+.breadcrumb ol { display: flex; flex-wrap: wrap; gap: 4px; margin: 0; padding: 0; list-style: none; }
+.breadcrumb li + li::before { content: "›"; margin-right: 4px; }
+.breadcrumb a { color: var(--muted); }
+.breadcrumb + .intro { padding-top: 8px; }
+.facts h2, .ext-links h2, .similar h2, .related h2, .browse h2 { font-size: 1rem; margin: 16px 0 8px; }
+.fact-list { display: grid; grid-template-columns: max-content 1fr; gap: 6px 16px; margin: 0 0 16px; font-size: 0.9rem; }
+.fact-list dt { color: var(--muted); }
+.fact-list dd { margin: 0; }
+.link-list { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 0 0 16px; padding: 0; list-style: none; font-size: 0.9rem; }
+.link-list .count { color: var(--muted); font-size: 0.8rem; }
+.similar-list { margin: 0 0 16px; padding: 0; list-style: none; font-size: 0.9rem; }
+.similar-list li { padding: 6px 0; border-bottom: 1px solid var(--border); }
+.similar-list .summary { display: block; color: var(--muted); font-size: 0.85rem; }
+.see-all { margin: 16px 0; font-size: 0.9rem; }

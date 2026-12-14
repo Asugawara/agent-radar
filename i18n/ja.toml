@@ -83,3 +83,60 @@ see_all = "{n} 件をすべて見る →"
 heading = "今週の急上昇"
 range = "{from} → {to}"
 see_all = "すべて見る"
+
+[tag]
+title = "{heading} {n} 件の比較 - agent-radar"
+combo_title = "{agent} 向けの{plural} {n} 件の比較 - agent-radar"
+combo_h1 = "{agent} 向けの{plural}"
+lead = "{description}。{top3} など {n} 件を、料金・対応 OS・GitHub スター数で比較できます（{date} 更新）。"
+related = "関連ページ"
+
+[tag.heading]
+coding-agent = "AI コーディングエージェント"
+orchestrator = "コーディングエージェントのオーケストレータ"
+agent-framework = "AI エージェントフレームワーク"
+mcp-server = "MCP サーバ"
+sandbox = "AI エージェント用サンドボックス"
+browser-automation = "AI エージェントのブラウザ自動化ツール"
+memory = "AI エージェントのメモリツール"
+observability = "AI エージェントのオブザーバビリティツール"
+gateway = "LLM ゲートウェイ"
+skills-plugins = "エージェントのスキル・プラグイン"
+remote-control = "コーディングエージェントのリモート操作ツール"
+works-with-claude-code = "Claude Code と使えるツール"
+works-with-codex = "Codex と使えるツール"
+works-with-gemini-cli = "Gemini CLI と使えるツール"
+works-with-cursor = "Cursor と使えるツール"
+model-agnostic = "モデルに依存しない AI エージェントツール"
+
+[tag.plural]
+coding-agent = "コーディングエージェント"
+orchestrator = "オーケストレータ"
+agent-framework = "エージェントフレームワーク"
+mcp-server = "MCP サーバ"
+sandbox = "サンドボックス"
+browser-automation = "ブラウザ自動化ツール"
+memory = "メモリツール"
+observability = "オブザーバビリティツール"
+gateway = "ゲートウェイ"
+skills-plugins = "スキル・プラグイン"
+remote-control = "リモート操作ツール"
+
+[tool]
+title = "{name} の機能・料金・代替ツール - agent-radar"
+similar = "似ているツール・代替ツール"
+facts = "基本情報"
+links = "リンク"
+open_source = "オープンソース"
+yes = "はい"
+no = "いいえ"
+
+[tool.link]
+official = "公式サイト"
+github = "GitHub"
+hn = "Hacker News の議論"
+
+[home]
+by_category = "カテゴリから探す"
+by_agent = "対応エージェントから探す"
+see_all = "全 {total} 件を見る"

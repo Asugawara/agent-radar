@@ -73,3 +73,29 @@ see_all = "See all {n}"
 heading = "Rising this week"
 range = "{from} → {to}"
 see_all = "See all"
+
+[tag]
+title = "{heading}: {n} tools compared - agent-radar"
+combo_title = "{plural} for {agent}: {n} compared - agent-radar"
+combo_h1 = "{plural} for {agent}"
+lead = "{description}. {n} tools including {top3}, with pricing, platforms and GitHub stars. Updated {date}."
+related = "Related pages"
+
+[tool]
+title = "{name}: features, pricing and alternatives - agent-radar"
+similar = "Similar tools and alternatives"
+facts = "Details"
+links = "Links"
+open_source = "Open source"
+yes = "Yes"
+no = "No"
+
+[tool.link]
+official = "Official site"
+github = "GitHub"
+hn = "Hacker News discussion"
+
+[home]
+by_category = "Browse by category"
+by_agent = "Browse by agent"
+see_all = "See all {total} tools"

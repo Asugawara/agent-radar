@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block head %}<script type="application/ld+json">{{ ld_json|safe }}</script>{% endblock %}
+{% block content %}
+<nav class="breadcrumb" aria-label="Breadcrumb"><ol>
+{% for c in crumbs %}<li>{% if let Some(href) = c.href %}<a href="{{ href }}">{{ c.label }}</a>{% else %}<span aria-current="page">{{ c.label }}</span>{% endif %}</li>
+{% endfor %}</ol></nav>
+<section class="intro">
+<h1>{{ name }}</h1>
+<p class="lead">{{ summary }}</p>
+</section>
+<section class="facts">
+<h2>{{ page.t("tool.facts") }}</h2>
+<dl class="fact-list">
+{% for f in facts %}<dt>{{ f.label }}</dt><dd>{% for i in f.items %}{% if !loop.first %}, {% endif %}{% if let Some(href) = i.href %}<a href="{{ href }}">{{ i.text }}</a>{% else %}{{ i.text }}{% endif %}{% endfor %}</dd>
+{% endfor %}</dl>
+</section>
+<section class="ext-links">
+<h2>{{ page.t("tool.links") }}</h2>
+<ul class="link-list">
+{% for l in links %}<li><a href="{{ l.href }}" target="_blank" rel="noopener">{{ l.label }}</a></li>
+{% endfor %}</ul>
+</section>
+{% if !similar.is_empty() %}
+<section class="similar">
+<h2>{{ page.t("tool.similar") }}</h2>
+<ul class="similar-list">
+{% for s in similar %}<li><a href="{{ s.href }}">{{ s.name }}</a><span class="summary">{{ s.summary }}</span></li>
+{% endfor %}</ul>
+</section>
+{% endif %}
+<p class="see-all"><a href="{{ all_href }}">{{ all_label }} →</a></p>
+{% endblock %}

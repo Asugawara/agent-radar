@@ -295,13 +295,20 @@ fn build_renders_both_languages() {
         assert!(html.contains("a.href = a.dataset.base + location.search + location.hash;"));
         assert!(html.contains("localStorage.setItem('lang', a.hreflang)"));
     }
-    // Only the list pages are built: no per-tool or per-tag pages, no third-party scripts.
+    // No third-party scripts; the table's own links stay on the list (`?tag=`), and the
+    // tag pages are linked only from the "Browse by" lists below the table.
     assert!(!en.contains("googletagmanager"));
-    for gone in ["tools", "tags", "ja/tools", "ja/tags"] {
-        assert!(!out.join(gone).exists(), "{gone} should not be built");
-    }
+    assert!(!en.contains("script src=\"https://") && !en.contains("/tools/"));
+    let table = &en[en.find("<div id=\"tool-table\"").unwrap()..en.find("</table>").unwrap()];
+    assert!(!table.contains("/tags/"), "{table}");
+    let browse = &en[en.find("</table>").unwrap()..];
     assert!(
-        !en.contains("script src=\"https://") && !en.contains("/tools/") && !en.contains("/tags/")
+        browse.contains("Browse by category") && browse.contains("href=\"/x/tags/coding-agent/\""),
+        "{browse}"
+    );
+    assert!(
+        !browse.contains("Browse by agent"),
+        "no works-with facet in the fixture"
     );
     // Name -> official site; category badge -> filter link in the page language.
     assert!(en.contains("<a class=\"tool-name\" href=\"https://alpha.example\" target=\"_blank\" rel=\"noopener\">Alpha</a>"), "{en}");
@@ -855,4 +862,406 @@ fn build_emits_site_verification_meta() {
             o
         );
     }
+}
+
+/// The `basic` fixture plus a works-with facet, an empty category and more tools:
+/// claude-code x coding-agent has 3 visible tools (plus a hidden one), claude-code x sandbox 2.
+fn landing_fixture(name: &str) -> PathBuf {
+    let root = fixture(name);
+    // A category tag nobody uses: it gets no page.
+    edit(&root.join("data/tags.toml"), |s| {
+        s.replace(
+            "[[facet]]\nid = \"interface\"",
+            "  [[facet.tag]]\n  id = \"observability\"\n  label = { en = \"Observability\", ja = \"オブザーバビリティ\" }\n  description = { en = \"Observability d\", ja = \"オブザーバビリティ 説明\" }\n\n[[facet]]\nid = \"interface\"",
+        )
+    });
+    edit(&root.join("data/tags.toml"), |s| {
+        s.to_owned()
+            + "\n[[facet]]\nid = \"works-with\"\nlabel = { en = \"Works with\", ja = \"対応エージェント\" }\nmin = 0\n\n\
+               [[facet.tag]]\nid = \"works-with-claude-code\"\nlabel = { en = \"Claude Code\", ja = \"Claude Code\" }\n\
+               description = { en = \"Claude Code d\", ja = \"Claude Code 説明\" }\n\n\
+               [[facet.tag]]\nid = \"works-with-codex\"\nlabel = { en = \"Codex\", ja = \"Codex\" }\n\
+               description = { en = \"Codex d\", ja = \"Codex 説明\" }\n"
+    });
+    let tool = |id: &str, name: &str, tags: &str, extra: &str| {
+        fs::write(
+            root.join(format!("data/tools/{id}.toml")),
+            format!(
+                "name = \"{name}\"\nurl = \"https://{id}.example\"\nrepo = \"o/{id}\"\nsummary.en = \"{name} in English\"\nsummary.ja = \"{name} の日本語説明\"\n\
+                 pricing = \"free\"\nopen_source = true\nplatforms = [\"linux\"]\ntags = [{tags}]\nadded = 2026-11-02\n{extra}"
+            ),
+        )
+        .unwrap();
+    };
+    let wc = "\"works-with-claude-code\"";
+    tool(
+        "alpha",
+        "Alpha",
+        &format!("\"coding-agent\", \"sandbox\", \"cli\", {wc}"),
+        "[links]\nhn = \"https://news.ycombinator.com/item?id=1\"\n",
+    );
+    tool(
+        "gamma",
+        "Gamma",
+        &format!("\"coding-agent\", \"sandbox\", \"cli\", {wc}"),
+        "",
+    );
+    tool(
+        "delta",
+        "Delta",
+        &format!("\"coding-agent\", \"cli\", {wc}"),
+        "",
+    );
+    tool(
+        "eps",
+        "Eps",
+        "\"coding-agent\", \"memory\", \"cli\", \"works-with-codex\"",
+        "",
+    );
+    tool(
+        "zeta",
+        "Zeta",
+        &format!("\"coding-agent\", \"cli\", {wc}"),
+        "status = \"hidden\"\nhidden_reason = \"url: 404\"\nhidden_since = 2026-11-05\n",
+    );
+    fs::write(
+        root.join("enrich.json"),
+        r#"{"o/alpha": {"stars": 50, "pushed_at": "2026-11-01T00:00:00Z", "archived": false},
+            "o/gamma": {"stars": 900, "pushed_at": "2026-11-01T00:00:00Z", "archived": false},
+            "o/delta": {"stars": 7, "pushed_at": "2026-11-01T00:00:00Z", "archived": false},
+            "o/eps": {"stars": 300, "pushed_at": "2026-11-01T00:00:00Z", "archived": false}}"#,
+    )
+    .unwrap();
+    root
+}
+
+fn build_landing(name: &str) -> PathBuf {
+    let root = landing_fixture(name);
+    let out = root.join("out");
+    let o = radar(
+        &root,
+        &[
+            "build",
+            "--base-url",
+            "/x/",
+            "--out",
+            out.to_str().unwrap(),
+            "--enrich",
+            root.join("enrich.json").to_str().unwrap(),
+        ],
+    );
+    assert!(
+        o.status.success(),
+        "{} {}",
+        stdout(&o),
+        String::from_utf8_lossy(&o.stderr)
+    );
+    out
+}
+
+fn read(out: &Path, rel: &str) -> String {
+    fs::read_to_string(out.join(rel)).unwrap_or_else(|e| panic!("{rel}: {e}"))
+}
+
+#[test]
+fn build_writes_tag_pages_only_for_tags_with_visible_tools() {
+    let out = build_landing("landing_tags");
+    for p in [
+        "tags/coding-agent/index.html",
+        "ja/tags/coding-agent/index.html",
+        "tags/works-with-claude-code/index.html",
+        "ja/tags/works-with-codex/index.html",
+        "tags/sandbox/index.html",
+    ] {
+        assert!(out.join(p).exists(), "missing {p}");
+    }
+    // Defined but without a tool; gateway/interface/capability tags are not page tags.
+    for p in [
+        "tags/observability",
+        "ja/tags/observability",
+        "tags/cli",
+        "tags/parallel",
+    ] {
+        assert!(!out.join(p).exists(), "{p} should not be built");
+    }
+    let en = read(&out, "tags/coding-agent/index.html");
+    let ja = read(&out, "ja/tags/coding-agent/index.html");
+    // No i18n key for the fixture's tags: the label is the heading, never `[[key]]`.
+    assert!(en.contains("<h1>Coding agent</h1>"), "{en}");
+    assert!(
+        en.contains("Coding agent: 4 tools compared - agent-radar"),
+        "{en}"
+    );
+    assert!(
+        ja.contains("コーディングエージェント 4 件の比較 - agent-radar"),
+        "{ja}"
+    );
+    assert!(
+        en.contains("Coding agent d. 4 tools including Gamma, Eps and Alpha, with pricing, platforms and GitHub stars. Updated "),
+        "{en}"
+    );
+    assert!(
+        ja.contains("コーディングエージェント 説明。Gamma、Eps、Alpha など 4 件を"),
+        "{ja}"
+    );
+    // Most stars first; the hidden tool is not listed.
+    let order: Vec<usize> = ["Gamma", "Eps", "Alpha", "Delta"]
+        .iter()
+        .map(|n| {
+            en.find(&format!(">{n}</a>"))
+                .unwrap_or_else(|| panic!("{n}"))
+        })
+        .collect();
+    assert!(order.windows(2).all(|w| w[0] < w[1]), "{order:?}");
+    assert!(!en.contains("Zeta"));
+    assert_eq!(en.matches("<tr data-id").count(), 4);
+    // Static table: no sort controls; names link to the tool page; badges to the tag pages.
+    assert!(
+        en.contains("<a class=\"tool-name\" href=\"/x/tools/gamma/\">Gamma</a>"),
+        "{en}"
+    );
+    assert!(
+        en.contains("class=\"badge badge-category\" href=\"/x/tags/sandbox/\""),
+        "{en}"
+    );
+    assert!(
+        en.contains("class=\"mark\" href=\"/x/tags/works-with-claude-code/\""),
+        "{en}"
+    );
+    assert!(en.contains("href=\"/x/?platform=linux\""), "{en}");
+    assert!(!en.contains("aria-sort") && !en.contains("colfilter"));
+    assert!(
+        en.contains("class=\"repo-link\" href=\"https://github.com/o/gamma\""),
+        "{en}"
+    );
+    assert!(
+        en.contains("Breadcrumb") && en.contains("href=\"/x/\">agent-radar</a>"),
+        "{en}"
+    );
+    assert!(en.contains("See all 5 tools"), "{en}");
+    assert!(
+        ja.contains("全 5 件を見る") && ja.contains("href=\"/x/ja/tools/gamma/\""),
+        "{ja}"
+    );
+    assert!(!en.contains("[[") && !ja.contains("[["));
+}
+
+#[test]
+fn build_writes_combination_pages_only_with_three_tools() {
+    let out = build_landing("landing_combo");
+    let en = read(&out, "tags/works-with-claude-code/coding-agent/index.html");
+    let ja = read(
+        &out,
+        "ja/tags/works-with-claude-code/coding-agent/index.html",
+    );
+    assert!(en.contains("<h1>Coding agent for Claude Code</h1>"), "{en}");
+    assert!(
+        en.contains("Coding agent for Claude Code: 3 compared - agent-radar"),
+        "{en}"
+    );
+    assert!(
+        ja.contains("<h1>Claude Code 向けのコーディングエージェント</h1>"),
+        "{ja}"
+    );
+    assert!(
+        ja.contains("Claude Code 向けのコーディングエージェント 3 件の比較 - agent-radar"),
+        "{ja}"
+    );
+    assert_eq!(en.matches("<tr data-id").count(), 3);
+    // 2 tools (claude-code x sandbox), a different agent (codex x coding-agent: 1) -> no page.
+    for p in [
+        "tags/works-with-claude-code/sandbox",
+        "ja/tags/works-with-claude-code/sandbox",
+        "tags/works-with-codex/coding-agent",
+    ] {
+        assert!(!out.join(p).exists(), "{p} should not be built");
+    }
+    // Both parents link to the combination page.
+    for p in [
+        "tags/works-with-claude-code/index.html",
+        "tags/coding-agent/index.html",
+    ] {
+        let html = read(&out, p);
+        assert!(
+            html.contains("href=\"/x/tags/works-with-claude-code/coding-agent/\"")
+                && html.contains("Coding agent for Claude Code"),
+            "{p}"
+        );
+    }
+    assert!(
+        !read(&out, "tags/sandbox/index.html").contains("/x/tags/works-with-claude-code/sandbox/")
+    );
+}
+
+#[test]
+fn build_writes_tool_pages_with_ranked_similar_tools() {
+    let out = build_landing("landing_tools");
+    for p in [
+        "tools/alpha/index.html",
+        "ja/tools/alpha/index.html",
+        "tools/eps/index.html",
+    ] {
+        assert!(out.join(p).exists(), "missing {p}");
+    }
+    assert!(!out.join("tools/zeta").exists() && !out.join("ja/tools/zeta").exists());
+    let en = read(&out, "tools/alpha/index.html");
+    assert!(
+        en.contains("<h1>Alpha</h1>") && en.contains("Alpha in English"),
+        "{en}"
+    );
+    assert!(en.contains("<title>Alpha: features, pricing and alternatives - agent-radar</title>"));
+    assert!(
+        en.contains("href=\"https://alpha.example\"")
+            && en.contains("href=\"https://github.com/o/alpha\"")
+    );
+    assert!(en.contains("href=\"https://news.ycombinator.com/item?id=1\""));
+    assert!(
+        en.contains("<dt>Stars</dt><dd>50</dd>")
+            && en.contains("<dt>Added</dt><dd>2026-11-02</dd>"),
+        "{en}"
+    );
+    assert!(
+        en.contains("href=\"/x/tags/works-with-claude-code/\""),
+        "{en}"
+    );
+    assert!(en.contains("Similar tools and alternatives"));
+    // Alpha has coding-agent + sandbox. Gamma shares both (2) and ranks first; then one shared
+    // category: Delta and Eps share only coding-agent, Delta also works with Claude Code
+    // (works-with tie-break) so it precedes Eps, which has more stars.
+    let similar = &en[en.find("class=\"similar-list\"").unwrap()..];
+    let order: Vec<usize> = ["Gamma", "Delta", "Eps"]
+        .iter()
+        .map(|n| {
+            similar
+                .find(&format!("\">{n}</a>"))
+                .unwrap_or_else(|| panic!("{n}"))
+        })
+        .collect();
+    assert!(order.windows(2).all(|w| w[0] < w[1]), "{similar}");
+    assert!(similar.contains("href=\"/x/tools/gamma/\"") && similar.contains("Gamma in English"));
+    assert!(!similar.contains("Zeta") && !similar.contains(">Alpha<"));
+    // Beta (memory/gateway) shares no category with Alpha.
+    assert!(!similar.contains("Beta in English"));
+    let ja = read(&out, "ja/tools/alpha/index.html");
+    assert!(
+        ja.contains("<title>Alpha の機能・料金・代替ツール - agent-radar</title>"),
+        "{ja}"
+    );
+    assert!(
+        ja.contains("似ているツール・代替ツール") && ja.contains("href=\"/x/ja/tools/gamma/\"")
+    );
+    // Eps has no HN link. Beta shares its `memory` category; with no stars it comes last.
+    let eps = read(&out, "tools/eps/index.html");
+    assert!(!eps.contains("Hacker News"));
+    let similar = &eps[eps.find("class=\"similar-list\"").unwrap()..];
+    assert!(
+        similar.find("Gamma").unwrap() < similar.find("Beta").unwrap(),
+        "{similar}"
+    );
+    assert!(
+        similar.rfind("Beta").unwrap() > similar.rfind("Delta").unwrap(),
+        "{similar}"
+    );
+}
+
+#[test]
+fn landing_pages_are_static_and_have_their_own_head() {
+    let out = build_landing("landing_head");
+    let pages = [
+        ("tags/coding-agent/", "TAG"),
+        ("tags/works-with-claude-code/coding-agent/", "TAG"),
+        ("tools/alpha/", "TOOL"),
+    ];
+    for (path, kind) in pages {
+        for (lang, prefix) in [("en", ""), ("ja", "ja/")] {
+            let html = read(&out, &format!("{prefix}{path}index.html"));
+            // No table UI and no embedded data.
+            assert!(
+                !html.contains("site-data")
+                    && !html.contains("radar_web")
+                    && !html.contains("type=\"module\""),
+                "{prefix}{path} is not static"
+            );
+            let en_url = format!("https://asugawara.github.io/x/{path}");
+            let ja_url = format!("https://asugawara.github.io/x/ja/{path}");
+            let own = if lang == "ja" { &ja_url } else { &en_url };
+            assert!(
+                html.contains(&format!("rel=\"canonical\" href=\"{own}\"")),
+                "{prefix}{path}"
+            );
+            assert!(
+                html.contains(&format!("hreflang=\"en\" href=\"{en_url}\"")),
+                "{prefix}{path}"
+            );
+            assert!(
+                html.contains(&format!("hreflang=\"ja\" href=\"{ja_url}\"")),
+                "{prefix}{path}"
+            );
+            assert!(
+                html.contains(&format!("property=\"og:url\" content=\"{own}\"")),
+                "{prefix}{path}"
+            );
+            // JSON-LD: breadcrumb always; item list or software application, never ratings.
+            let ld = &html[html.find("application/ld+json").unwrap()..];
+            let ld = &ld[ld.find('>').unwrap() + 1..ld.find("</script>").unwrap()];
+            let json: serde_json::Value = serde_json::from_str(ld).unwrap();
+            let graph = json["@graph"].as_array().unwrap();
+            assert_eq!(graph[0]["@type"], "BreadcrumbList");
+            if kind == "TAG" {
+                assert_eq!(graph[1]["@type"], "ItemList");
+                let first = graph[1]["itemListElement"][0]["url"].as_str().unwrap();
+                assert!(first.contains("/x/") && first.contains("tools/"), "{first}");
+            } else {
+                assert_eq!(graph[1]["@type"], "SoftwareApplication");
+                assert_eq!(graph[1]["applicationCategory"], "DeveloperApplication");
+                assert_eq!(graph[1]["operatingSystem"], "Linux");
+            }
+            assert!(!html.contains("aggregateRating") && !html.contains("\"review\""));
+        }
+    }
+}
+
+#[test]
+fn sitemap_lists_every_landing_page_in_both_languages() {
+    let out = build_landing("landing_sitemap");
+    let sitemap = read(&out, "sitemap.xml");
+    let base = "https://asugawara.github.io/x/";
+    for path in [
+        "",
+        "ja/",
+        "tags/coding-agent/",
+        "ja/tags/coding-agent/",
+        "tags/works-with-claude-code/coding-agent/",
+        "ja/tags/works-with-claude-code/coding-agent/",
+        "tools/alpha/",
+        "ja/tools/eps/",
+    ] {
+        assert!(
+            sitemap.contains(&format!("<loc>{base}{path}</loc>")),
+            "missing {path}"
+        );
+    }
+    // Not the removed page, not hidden tools, not pages that are not built.
+    for path in [
+        "removed/",
+        "tools/zeta/",
+        "tags/observability/",
+        "tags/works-with-claude-code/sandbox/",
+    ] {
+        assert!(
+            !sitemap.contains(&format!("{base}{path}")),
+            "{path} should not be listed"
+        );
+    }
+    // Every URL in the sitemap exists as a file.
+    let mut n = 0;
+    for loc in sitemap.split("<loc>").skip(1) {
+        let url = loc.split("</loc>").next().unwrap();
+        let rel = url.strip_prefix(base).unwrap();
+        assert!(out.join(rel).join("index.html").exists(), "{rel}");
+        n += 1;
+    }
+    // 2 roots + 6 tags + 1 combination + 5 tools (hidden Zeta left out)... in 2 languages.
+    assert_eq!(n, 2 * (1 + 6 + 1 + 5), "{sitemap}");
+    assert_eq!(sitemap.matches("<lastmod>").count(), n);
 }
