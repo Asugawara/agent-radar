@@ -7,6 +7,3 @@ open_source = true
 platforms = ["macos"]
 tags = ["skills-plugins", "mcp-server", "desktop", "cli", "works-with-claude-code", "works-with-codex", "works-with-cursor", "model-agnostic"]
 added = 2026-11-26
-status = "hidden"
-hidden_reason = "url: 404 (since 2026-12-10)"
-hidden_since = 2026-12-12
