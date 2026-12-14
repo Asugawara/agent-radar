@@ -1,0 +1,10 @@
+name = "Future AGI"
+url = "https://github.com/future-agi/future-agi"
+repo = "future-agi/future-agi"
+summary.en = "Open source, self-hostable platform that traces and evaluates agent runs, simulates users against them, and routes live traffic through a gateway with guardrails"
+summary.ja = "エージェントの実行のトレースと評価、模擬ユーザーによるテスト、ガードレール付きゲートウェイでの本番トラフィックの中継までを行う、セルフホストできるオープンソースのプラットフォーム"
+pricing = "freemium"
+open_source = true
+platforms = ["web"]
+tags = ["observability", "gateway", "web", "self-hostable", "mcp-support"]
+added = 2026-12-15

@@ -1,0 +1,10 @@
+name = "Microsoft Agent Framework"
+url = "https://github.com/microsoft/agent-framework"
+repo = "microsoft/agent-framework"
+summary.en = "Microsoft's open source framework for building, orchestrating and operating AI agents and multi-agent workflows in Python and .NET"
+summary.ja = "AI エージェントとマルチエージェントのワークフローを Python と .NET で組み立て、連携させ、運用するための Microsoft 製オープンソースのフレームワーク"
+pricing = "free"
+open_source = true
+platforms = ["unspecified"]
+tags = ["agent-framework", "library", "multi-agent"]
+added = 2026-12-15

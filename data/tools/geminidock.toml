@@ -1,0 +1,10 @@
+name = "GeminiDock"
+url = "https://github.com/hejingzhouai/geminidock"
+repo = "hejingzhouai/geminidock"
+summary.en = "CLI and MCP server that lets Claude Code, Codex, Cursor or Antigravity hand tasks to the Gemini macOS app in the background and collect the result"
+summary.ja = "Claude Code・Codex・Cursor・Antigravity から、macOS 版 Gemini アプリへ作業をバックグラウンドで任せ、結果を受け取るための CLI 兼 MCP サーバ"
+pricing = "free"
+open_source = true
+platforms = ["macos"]
+tags = ["mcp-server", "cli", "mcp-support", "works-with-claude-code", "works-with-codex", "works-with-cursor"]
+added = 2026-12-15

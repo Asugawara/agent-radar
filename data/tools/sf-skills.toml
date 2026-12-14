@@ -1,0 +1,10 @@
+name = "Salesforce Skills and Plugins Library"
+url = "https://github.com/forcedotcom/sf-skills"
+repo = "forcedotcom/sf-skills"
+summary.en = "Salesforce's agent skills and plugins for building Salesforce apps with Agentforce, Lightning, Flow, Apex and more from Agentforce Vibes, Claude Code, Codex or Cursor"
+summary.ja = "Agentforce・Lightning・Flow・Apex などの Salesforce アプリを、Agentforce Vibes・Claude Code・Codex・Cursor から作るための Salesforce 製のスキルとプラグイン"
+pricing = "free"
+open_source = true
+platforms = ["unspecified"]
+tags = ["skills-plugins", "cli", "works-with-claude-code", "works-with-codex", "works-with-cursor"]
+added = 2026-12-15

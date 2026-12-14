@@ -1,0 +1,10 @@
+name = "Archify"
+url = "https://github.com/tt-a1i/archify"
+repo = "tt-a1i/archify"
+summary.en = "Skill that has your coding agent turn an idea, plan, codebase or PR into an interactive architecture diagram, for Claude Code, Codex, Cursor and OpenCode"
+summary.ja = "アイデア・計画・コードベース・PR を、コーディングエージェントがインタラクティブな構成図にするスキル。Claude Code・Codex・Cursor・OpenCode で使える"
+pricing = "free"
+open_source = true
+platforms = ["unspecified"]
+tags = ["skills-plugins", "cli", "works-with-claude-code", "works-with-codex", "works-with-cursor"]
+added = 2026-12-15

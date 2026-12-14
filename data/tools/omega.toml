@@ -1,0 +1,10 @@
+name = "Omega"
+url = "https://github.com/future-agi/omega"
+repo = "future-agi/omega"
+summary.en = "Open source TypeScript framework for long-running agent teams that wake on schedules and webhooks, with built-in memory, sandboxed execution and a terminal chat UI"
+summary.ja = "スケジュールや webhook で動き出す長時間稼働のエージェントチームを作る、オープンソースの TypeScript フレームワーク。メモリ・サンドボックス実行・ターミナルのチャット UI を備える"
+pricing = "free"
+open_source = true
+platforms = ["unspecified"]
+tags = ["agent-framework", "tui", "cli", "library", "multi-agent", "self-hostable", "mcp-support"]
+added = 2026-12-15

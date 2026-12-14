@@ -1,0 +1,10 @@
+name = "muse-xkit"
+url = "https://github.com/Jonnyhlkw/muse-xkit"
+repo = "Jonnyhlkw/muse-xkit"
+summary.en = "Skill, CLI and MCP server that give an agent read-only access to X posts, comments, timelines and search without an API key or login, falling back across several public sources"
+summary.ja = "API キーもログインもなしで、X の投稿・コメント・タイムライン・検索を読み取り専用でエージェントに使わせるスキル・CLI・MCP サーバ。複数の公開ソースを順にたどる"
+pricing = "free"
+open_source = true
+platforms = ["unspecified"]
+tags = ["skills-plugins", "mcp-server", "cli", "mcp-support", "works-with-claude-code", "works-with-codex", "works-with-cursor"]
+added = 2026-12-15

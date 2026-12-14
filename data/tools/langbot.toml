@@ -1,0 +1,10 @@
+name = "LangBot"
+url = "https://github.com/langbot-app/LangBot"
+repo = "langbot-app/LangBot"
+summary.en = "Platform that runs AI agents inside chat apps such as Discord, Slack, Telegram and WeCom, with knowledge bases, workflows, plugins and MCP"
+summary.ja = "Discord・Slack・Telegram・WeCom などのチャットアプリの中で AI エージェントを動かすプラットフォーム。ナレッジベース・ワークフロー・プラグイン・MCP を備える"
+pricing = "freemium"
+open_source = true
+platforms = ["macos", "linux", "windows"]
+tags = ["agent-framework", "web", "desktop", "self-hostable", "mcp-support"]
+added = 2026-12-15

@@ -1,0 +1,10 @@
+name = "Crush"
+url = "https://github.com/charmbracelet/crush"
+repo = "charmbracelet/crush"
+summary.en = "Charm's terminal coding agent that works with many LLMs, keeps separate sessions per project, uses LSPs for context and extends through MCP servers"
+summary.ja = "多くの LLM を使い分けられ、プロジェクトごとにセッションを保ち、LSP から文脈を得て、MCP サーバで拡張できる Charm 製のターミナル向けコーディングエージェント"
+pricing = "free"
+open_source = false
+platforms = ["macos", "linux", "windows", "android"]
+tags = ["coding-agent", "tui", "cli", "mcp-support", "model-agnostic"]
+added = 2026-12-15
