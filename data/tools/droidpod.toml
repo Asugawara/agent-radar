@@ -1,0 +1,10 @@
+name = "DroidPod"
+url = "https://github.com/HyunSeob/droidpod"
+repo = "HyunSeob/droidpod"
+summary.en = "Android app that turns a spare phone into a remote MCP server, so your agent can open apps, read the screen and reply to notifications without a PC or root"
+summary.ja = "余ったスマホを遠隔の MCP サーバに変える Android アプリ。PC も root もなしで、エージェントがアプリを開き、画面を読み、通知に返信できる"
+pricing = "free"
+open_source = true
+platforms = ["android"]
+tags = ["mcp-server", "api", "mcp-support"]
+added = 2026-12-15

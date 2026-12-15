@@ -1,0 +1,10 @@
+name = "i-have-adhd"
+url = "https://github.com/ayghri/i-have-adhd"
+repo = "ayghri/i-have-adhd"
+summary.en = "Skill that keeps your coding agent from burying the answer: action first, numbered steps and no filler, installable as a plugin in Claude Code and Codex"
+summary.ja = "コーディングエージェントが答えを埋もれさせないようにするスキル。結論を先に、手順は番号付きで、前置きなしで返させる。Claude Code と Codex にプラグインとして入れられる"
+pricing = "free"
+open_source = true
+platforms = ["unspecified"]
+tags = ["skills-plugins", "cli", "works-with-claude-code", "works-with-codex"]
+added = 2026-12-15

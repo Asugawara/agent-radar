@@ -1,0 +1,10 @@
+name = "No Slop UI"
+url = "https://no-slop-ui.dev/"
+repo = "LeoStehlik/no-slop-ui"
+summary.en = "Frontend design and UI review skill that makes coding agents fix generic AI-looking interfaces, for Claude Code, Codex, Cursor and OpenClaw"
+summary.ja = "ありがちな AI 製の UI をコーディングエージェントに直させる、フロントエンドの設計・レビュー用スキル。Claude Code・Codex・Cursor・OpenClaw で使える"
+pricing = "free"
+open_source = true
+platforms = ["unspecified"]
+tags = ["skills-plugins", "cli", "works-with-claude-code", "works-with-codex", "works-with-cursor"]
+added = 2026-12-15

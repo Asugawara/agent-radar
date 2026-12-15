@@ -1,0 +1,10 @@
+name = "Khazix Skills"
+url = "https://github.com/KKKKhazix/khazix-skills"
+repo = "KKKKhazix/khazix-skills"
+summary.en = "Open source collection of agent skills, including agent-cast, which lets your agent call other AI CLIs on your machine to plan, review and do work, and leader, which turns a vague idea into a goal"
+summary.ja = "手元の別の AI の CLI を呼んで計画・レビュー・作業をさせる agent-cast や、曖昧な考えを目標にまとめる leader などを収めた、オープンソースのエージェントスキル集"
+pricing = "free"
+open_source = true
+platforms = ["macos", "linux", "windows"]
+tags = ["skills-plugins", "cli", "multi-agent", "works-with-claude-code", "works-with-codex", "works-with-cursor"]
+added = 2026-12-15

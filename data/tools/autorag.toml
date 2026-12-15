@@ -1,0 +1,10 @@
+name = "AutoRAG Agent"
+url = "https://github.com/Marker-Inc-Korea/AutoRAG"
+repo = "Marker-Inc-Korea/AutoRAG"
+summary.en = "Local-first agentic RAG harness that finds, reads and cites files, mail and chats on your computer, usable as a CLI, MCP server or TypeScript SDK and as the Dazzi desktop app"
+summary.ja = "手元のファイル・メール・チャットを探して読み、出典つきで答える、ローカル優先のエージェント型 RAG ハーネス。CLI・MCP サーバ・TypeScript SDK として、また Dazzi デスクトップアプリとして使える"
+pricing = "free"
+open_source = true
+platforms = ["macos", "windows"]
+tags = ["memory", "mcp-server", "cli", "desktop", "library", "mcp-support", "works-with-claude-code", "works-with-codex", "works-with-cursor"]
+added = 2026-12-15
