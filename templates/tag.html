@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block head %}<script type="application/ld+json">{{ ld_json|safe }}</script>{% endblock %}
+{% block content %}
+<nav class="breadcrumb" aria-label="Breadcrumb"><ol>
+{% for c in crumbs %}<li>{% if let Some(href) = c.href %}<a href="{{ href }}">{{ c.label }}</a>{% else %}<span aria-current="page">{{ c.label }}</span>{% endif %}</li>
+{% endfor %}</ol></nav>
+<section class="intro">
+<h1>{{ h1 }}</h1>
+<p class="lead">{{ lead }}</p>
+</section>
+<div id="tool-table">
+{% include "_table.html" %}
+</div>
+{% if !related.is_empty() %}
+<section class="related">
+<h2>{{ page.t("tag.related") }}</h2>
+<ul class="link-list">
+{% for r in related %}<li><a href="{{ r.href }}">{{ r.label }}</a> <span class="count">{{ r.count }}</span></li>
+{% endfor %}</ul>
+</section>
+{% endif %}
+<p class="see-all"><a href="{{ all_href }}">{{ all_label }} →</a></p>
+{% endblock %}

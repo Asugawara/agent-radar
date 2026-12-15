@@ -15,6 +15,8 @@ use time::format_description::well_known::Rfc3339;
 
 use crate::project::{Sources, load_site_config};
 
+mod landing;
+
 const CSS: &str = include_str!("../../../static/style.css");
 /// Brand images copied to `static/brand/`; `icon-256.png` is also the `og:image`.
 const BRAND: &[(&str, &[u8])] = &[
@@ -49,6 +51,9 @@ impl I18n {
             .cloned()
             .unwrap_or_else(|| format!("[[{key}]]"))
     }
+    fn get(&self, key: &str) -> Option<&str> {
+        self.0.get(key).map(String::as_str)
+    }
 }
 
 /// Everything a page needs to know about where and in which language it is.
@@ -77,6 +82,18 @@ impl Page {
         self.i18n
             .t("ui.filter_by")
             .replace("{col}", &self.i18n.t(column_key))
+    }
+    /// The text of `key`, or `None` when the language file has no such key.
+    pub fn t_opt(&self, key: &str) -> Option<&str> {
+        self.i18n.get(key)
+    }
+    /// Absolute URL of `path` below this page's language root.
+    pub fn abs_url(&self, path: &str) -> String {
+        format!(
+            "{}{}",
+            self.site.origin.trim_end_matches('/'),
+            self.url(path)
+        )
     }
     pub fn site_title(&self) -> &str {
         &self.site.title
@@ -114,6 +131,10 @@ impl Page {
     /// Absolute URL of this very page.
     pub fn canonical(&self) -> String {
         self.abs_url_for(&self.lang)
+    }
+    /// `https://origin`, without a trailing slash.
+    pub fn origin(&self) -> String {
+        self.site.origin.trim_end_matches('/').to_string()
     }
     /// `https://origin/base/`, the site root in every language.
     pub fn abs_base(&self) -> String {
@@ -296,6 +317,8 @@ pub struct Mark {
 
 pub struct Row {
     pub id: String,
+    /// Path of the tool's own page below the language root (`tools/<id>/`).
+    pub page_path: String,
     /// Path of the favicon (with base URL), if one was fetched.
     pub favicon: Option<String>,
     pub name: String,
@@ -363,6 +386,8 @@ struct IndexPage<'a> {
     rising_range: String,
     /// JSON-LD (`<` escaped), for the `head` block.
     ld_json: String,
+    /// "Browse by category" / "Browse by agent": links to the tag pages, below the table.
+    browse: Vec<landing::BrowseList>,
 }
 
 #[derive(Template)]
@@ -510,6 +535,7 @@ pub fn run(
     write(out, "tools.json", &serde_json::to_string_pretty(&data)?)?;
 
     let tag_guide = radar_core::guide::tag_guide(&project.taxonomy);
+    let plan = landing::Plan::new(&data, &project.taxonomy);
     let en = i18n_keys(&sources.en.text)?;
     let ja = i18n_keys(&sources.ja.text)?;
     for lang in LANGS {
@@ -603,6 +629,7 @@ pub fn run(
             rising,
             rising_range,
             ld_json,
+            browse: landing::browse_lists(&page, &ctx, &plan),
         }
         .render()?;
         write(out, &format!("{prefix}index.html"), &html)?;
@@ -630,18 +657,25 @@ pub fn run(
             .collect();
         let html = RemovedPage { page: &page, items }.render()?;
         write(out, &format!("{prefix}removed/index.html"), &html)?;
+
+        landing::write_pages(out, &make_page, &ctx, &plan, &total)?;
     }
 
     // Both language roots; the same absolute URLs as `Page::abs_url_for`.
     let origin = site.origin.trim_end_matches('/');
     let today = date_part(&generated_at);
-    let sitemap = format!(
+    let mut sitemap = String::from(
         "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n\
-         <urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n\
-         <url><loc>{origin}{base}</loc><lastmod>{today}</lastmod></url>\n\
-         <url><loc>{origin}{base}ja/</loc><lastmod>{today}</lastmod></url>\n\
-         </urlset>\n"
+         <urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n",
     );
+    for path in std::iter::once(String::new()).chain(plan.paths()) {
+        for prefix in ["", "ja/"] {
+            sitemap.push_str(&format!(
+                "<url><loc>{origin}{base}{prefix}{path}</loc><lastmod>{today}</lastmod></url>\n"
+            ));
+        }
+    }
+    sitemap.push_str("</urlset>\n");
     write(out, "sitemap.xml", sitemap)?;
 
     println!(
@@ -759,6 +793,19 @@ impl Ctx<'_> {
     }
 
     fn row(&self, page: &Page, t: &SiteTool) -> Row {
+        self.row_with(page, t, false)
+    }
+
+    /// `static_pages`: the category badges and "works with" tiles link to the tag pages
+    /// (`tags/<id>/`) instead of the list's `?tag=` filter.
+    fn row_with(&self, page: &Page, t: &SiteTool, static_pages: bool) -> Row {
+        let tag_path = |id: &str| {
+            if static_pages {
+                format!("tags/{id}/")
+            } else {
+                format!("?tag={id}")
+            }
+        };
         let category_ids: Vec<&str> = self
             .data
             .facets
@@ -768,7 +815,7 @@ impl Ctx<'_> {
             .collect();
         let badge = |id: &String| Badge {
             label: self.tag_label(id).get(self.lang).to_string(),
-            path: format!("?tag={id}"),
+            path: tag_path(id),
             icon: self.tag_icon(id),
         };
         let categories = t
@@ -786,7 +833,7 @@ impl Ctx<'_> {
                 let label = tag.label.get(self.lang).to_string();
                 Mark {
                     text: tag.short.get(self.lang).to_string(),
-                    path: format!("?tag={}", tag.id),
+                    path: tag_path(&tag.id),
                     title: if on {
                         label
                     } else {
@@ -818,6 +865,7 @@ impl Ctx<'_> {
         let platforms = cells.iter().any(|c| c.on).then_some(cells);
         Row {
             id: t.id.clone(),
+            page_path: format!("tools/{}/", t.id),
             favicon: t.favicon.clone(),
             name: t.name.clone(),
             url: t.url.clone(),

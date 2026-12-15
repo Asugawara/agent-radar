@@ -73,3 +73,29 @@ see_all = "{n} 件を見る"
 heading = "今週の急上昇"
 range = "{from} → {to}"
 see_all = "すべて見る"
+
+[tag]
+title = "{heading} {n} 件の比較 - agent-radar"
+combo_title = "{agent} 向けの{plural} {n} 件の比較 - agent-radar"
+combo_h1 = "{agent} 向けの{plural}"
+lead = "{description}。{top3} など {n} 件を、料金・対応 OS・GitHub スター数で比較できます（{date} 更新）。"
+related = "関連ページ"
+
+[tool]
+title = "{name} の機能・料金・代替ツール - agent-radar"
+similar = "似ているツール・代替ツール"
+facts = "基本情報"
+links = "リンク"
+open_source = "オープンソース"
+yes = "はい"
+no = "いいえ"
+
+[tool.link]
+official = "公式サイト"
+github = "GitHub"
+hn = "Hacker News の議論"
+
+[home]
+by_category = "カテゴリから探す"
+by_agent = "対応エージェントから探す"
+see_all = "全 {total} 件を見る"
