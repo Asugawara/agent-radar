@@ -1,9 +1,9 @@
 name: Maintain
 
-# Every 6 hours: check links, propose data changes to main in a pull request
-# from the `bot/link-health` branch, record link health on the orphan
-# `bot-state` branch, record one star count per repo per UTC day there
-# (`stars.json`), then rebuild and deploy the site.
+# Every 6 hours: record one star count per repo per UTC day on the orphan
+# `bot-state` branch (`stars.json`), check links, propose data changes to main
+# in a pull request from the `bot/link-health` branch, record link health on
+# `bot-state`, then rebuild and deploy the site.
 #
 # main requires a pull request and CI, and GITHUB_TOKEN cannot bypass that.
 # Events made with GITHUB_TOKEN start no other workflow except
@@ -57,6 +57,22 @@ jobs:
             git -C .bot-state rm -rf --quiet . || true
           fi
 
+      # Star history: one count per repo per UTC day in bot-state's stars.json
+      # (a later run on the same day overwrites). Counted on main's data, before
+      # the link-health branch and Check links change data/: that branch starts
+      # from main as it was when its pull request opened, so it lacks tools
+      # added since. A failure here must not stop the link health from being
+      # saved.
+      - name: Fetch stars
+        id: fetch-stars
+        continue-on-error: true
+        run: cargo run --release -p radar-cli -- enrich --out "$RUNNER_TEMP/enrich.json"
+
+      - name: Record stars
+        if: steps.fetch-stars.outcome == 'success'
+        continue-on-error: true
+        run: cargo run --release -p radar-cli -- stars record --enrich "$RUNNER_TEMP/enrich.json" --history .bot-state/stars.json
+
       - name: Continue the open link-health pull request
         run: |
           open_pr=$(gh pr list --head "$BOT_BRANCH" --base main --state open --json number --jq '.[0].number // empty')
@@ -97,19 +113,6 @@ jobs:
             gh pr create --base main --head "$BOT_BRANCH" --title "Update link health" --body-file "$RUNNER_TEMP/commit-message.txt"
           fi
           gh workflow run ci.yml --ref "$BOT_BRANCH"
-
-      # Star history: one count per repo per UTC day in bot-state's stars.json
-      # (a later run on the same day overwrites). A failure here must not stop
-      # the link health from being saved.
-      - name: Fetch stars
-        id: fetch-stars
-        continue-on-error: true
-        run: cargo run --release -p radar-cli -- enrich --out "$RUNNER_TEMP/enrich.json"
-
-      - name: Record stars
-        if: steps.fetch-stars.outcome == 'success'
-        continue-on-error: true
-        run: cargo run --release -p radar-cli -- stars record --enrich "$RUNNER_TEMP/enrich.json" --history .bot-state/stars.json
 
       - name: Save link health and star history to bot-state
         working-directory: .bot-state
