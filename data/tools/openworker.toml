@@ -8,3 +8,6 @@ open_source = true
 platforms = ["macos", "windows", "linux"]
 tags = ["agent-framework", "desktop", "cli", "library", "mcp-support", "model-agnostic"]
 added = 2026-11-26
+status = "hidden"
+hidden_reason = "url: dns (since 2026-12-20)"
+hidden_since = 2026-12-22
