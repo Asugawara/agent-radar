@@ -8,3 +8,6 @@ open_source = true
 platforms = ["web"]
 tags = ["gateway", "api", "cli", "self-hostable", "model-agnostic"]
 added = 2026-11-02
+status = "hidden"
+hidden_reason = "url: 404 (since 2026-12-23)"
+hidden_since = 2026-12-24
