@@ -488,6 +488,74 @@ fn build_with_enrich_and_hidden() {
 }
 
 #[test]
+fn build_marks_outdated_tools() {
+    // Dates are fixed (2020 and 2099), so the result does not depend on the day of the run.
+    let root = fixture("outdated");
+    edit(&root.join("data/tools/alpha.toml"), |s| {
+        format!("{s}repo = \"o/alpha\"\n")
+    });
+    edit(&root.join("data/tools/beta.toml"), |s| {
+        format!("{s}repo = \"o/beta\"\n")
+    });
+    fs::write(
+        root.join("enrich.json"),
+        r#"{"o/alpha": {"stars": 10, "pushed_at": "2020-01-01T00:00:00Z", "archived": false, "license": "MIT"}, "o/beta": {"stars": 20, "pushed_at": "2099-01-01T00:00:00Z", "archived": false, "license": "MIT"}}"#,
+    )
+    .unwrap();
+    let out = root.join("out");
+    let o = radar(
+        &root,
+        &[
+            "build",
+            "--out",
+            out.to_str().unwrap(),
+            "--enrich",
+            root.join("enrich.json").to_str().unwrap(),
+        ],
+    );
+    assert!(
+        o.status.success(),
+        "{} {}",
+        stdout(&o),
+        String::from_utf8_lossy(&o.stderr)
+    );
+    for (list, tool_page) in [
+        ("index.html", "tools/alpha/index.html"),
+        ("ja/index.html", "ja/tools/alpha/index.html"),
+    ] {
+        let html = fs::read_to_string(out.join(list)).unwrap();
+        assert_eq!(
+            html.matches("badge badge-warn badge-outdated").count(),
+            1,
+            "{list}"
+        );
+        let row = |id: &str| {
+            html.split(&format!("<tr data-id=\"{id}\">"))
+                .nth(1)
+                .unwrap()
+                .split("</tr>")
+                .next()
+                .unwrap()
+                .to_string()
+        };
+        let alpha = row("alpha");
+        assert!(
+            alpha.contains("badge badge-warn badge-outdated") && alpha.contains("2020-01-01"),
+            "{alpha}"
+        );
+        assert!(!row("beta").contains("badge-outdated"));
+        let page = fs::read_to_string(out.join(tool_page)).unwrap();
+        assert!(page.contains("<p class=\"outdated-note\">") && page.contains("2020-01-01"));
+        let beta_page = tool_page.replace("alpha", "beta");
+        assert!(
+            !fs::read_to_string(out.join(&beta_page))
+                .unwrap()
+                .contains("outdated-note")
+        );
+    }
+}
+
+#[test]
 fn build_with_star_history_shows_gain_and_rising_box() {
     let root = fixture("stars-view");
     edit(&root.join("data/tools/alpha.toml"), |s| {

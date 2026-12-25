@@ -120,6 +120,9 @@ a.mark:hover { border-color: var(--accent); }
 .badge { display: inline-flex; align-items: center; gap: 4px; padding: 1px 8px; margin: 1px 2px 1px 0; border-radius: 999px; background: var(--badge); color: var(--fg); font-size: 0.8rem; white-space: nowrap; }
 .badge-category { background: var(--badge-cat); }
 .badge-warn { background: var(--warn); }
+.badge-outdated { margin-left: 6px; vertical-align: middle; font-size: 0.75rem; }
+.outdated-note { color: var(--muted); }
+.outdated-note .badge-outdated { margin-left: 0; }
 .muted { color: var(--muted); }
 .site-footer { display: flex; flex-wrap: wrap; gap: 16px; padding-top: 12px; padding-bottom: 24px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; }
 /* icons */

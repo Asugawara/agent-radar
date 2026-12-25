@@ -58,6 +58,8 @@ clear = "Clear"
 filter_by = "Filter by {col}"
 no_match = "No tools match the filters."
 not_listed = "{name} (not listed)"
+outdated = "Outdated"
+outdated_title = "No updates for {days} days or more, or archived on GitHub (last update: {date})"
 
 [seo]
 title = "agent-radar fixture"

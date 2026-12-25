@@ -343,6 +343,8 @@ pub struct Row {
     pub updated: String,
     /// `YYYY-MM-DD`; empty when unknown.
     pub updated_title: String,
+    /// The note of the "Outdated" badge; empty when the tool is not Outdated.
+    pub outdated_title: String,
     /// `+1,210` / `0` / `-3`; empty when the tool has no weekly gain.
     pub gain: String,
     /// Gain of 0 or less: shown muted.
@@ -888,6 +890,7 @@ impl Ctx<'_> {
                 })
                 .unwrap_or_default(),
             updated_title: t.pushed_at.as_deref().map(date_part).unwrap_or_default(),
+            outdated_title: t.outdated_title(&page.t("ui.outdated_title"), &self.data.generated_at),
             gain: t
                 .stars_gain
                 .map(radar_core::stars::format_gain)

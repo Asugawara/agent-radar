@@ -7,7 +7,7 @@ agent-radar lists a tool only if it meets every rule below. A suggestion that do
 ## Required
 
 1. **In scope.** A tool for building, running, extending or operating AI agents. A tool that lets agents drive a specific app (for example an MCP server for Blender) is in scope. A service for one industry or its data (for example data-center site selection) is not.
-2. **Usable now.** The official site or repository is public and works. It is not waitlist-only or demo-only. If it has a repository, the repository is not archived and was updated within the last 12 months.
+2. **Usable now.** The official site or repository is public and works. It is not waitlist-only or demo-only. If it has a repository, the repository is not archived and was updated within the last 12 months. A tool with no updates for 90 days or more stays listed, marked "Outdated", until 12 months.
 3. **Follows AI providers' terms.** The tool does not use an AI provider's subscription in a way the provider forbids. Anthropic ([terms](https://code.claude.com/docs/en/legal-and-compliance)) and Google for Gemini CLI ([terms](https://geminicli.com/docs/resources/tos-privacy/)) forbid third-party tools from doing any of the following. This rule covers the tool's official plugins too.
    - Offering its own sign-in to a Claude or Gemini CLI subscription.
    - Collecting, storing or relaying subscription tokens.
