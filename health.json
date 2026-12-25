@@ -4,7 +4,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://aaskills.tech/": {
@@ -12,7 +12,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://ag-ui.com": {
@@ -20,7 +20,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://agent-browser.dev": {
@@ -28,7 +28,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://agent-browser.dev/desktop": {
@@ -36,7 +36,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://agentfield.ai/codeaf": {
@@ -44,7 +44,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://agentgateway.dev": {
@@ -52,7 +52,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://agenticresourceregistry.io": {
@@ -60,7 +60,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://agentrun.ai": {
@@ -68,7 +68,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://aider.chat": {
@@ -76,7 +76,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://arize.com/docs/phoenix": {
@@ -84,7 +84,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://astrbot.app": {
@@ -92,7 +92,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://ate.dev/": {
@@ -100,7 +100,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://awslabs.github.io/aidlc-workflows/": {
@@ -108,7 +108,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://balanov.pro/uncut/": {
@@ -116,15 +116,15 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
-    "last_result": "ok"
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
+    "last_result": "undecided: timeout"
   },
   "https://beacon.sh": {
     "state": "active",
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://beads.gascity.com": {
@@ -132,7 +132,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://bento.threedots.tech": {
@@ -140,7 +140,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://browser-use.com": {
@@ -148,7 +148,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://browser.lexmount.com": {
@@ -156,7 +156,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://cherryai.com": {
@@ -164,7 +164,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://chost.dev/": {
@@ -172,7 +172,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://claude-mem.ai": {
@@ -180,7 +180,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://claude.com/product/claude-code": {
@@ -188,7 +188,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://clianything.cc": {
@@ -196,7 +196,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://cline.bot": {
@@ -204,7 +204,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://code.claude.com/docs/en/agent-sdk/overview": {
@@ -212,7 +212,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://code.claude.com/docs/en/overview": {
@@ -220,7 +220,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://context7.com": {
@@ -228,7 +228,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://contextmode.ai": {
@@ -236,7 +236,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://corgi.computer": {
@@ -244,7 +244,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://crewai.com": {
@@ -252,7 +252,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://designtaste.wtf/": {
@@ -260,7 +260,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://deskdive.dev/": {
@@ -268,7 +268,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://developer.chrome.com/docs/devtools/agents": {
@@ -276,7 +276,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://developers.openai.com/codex/security": {
@@ -284,7 +284,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://dive.makeup": {
@@ -292,7 +292,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://docker.github.io/docker-agent/": {
@@ -300,7 +300,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://docs.langchain.com/oss/python/langgraph/overview": {
@@ -308,7 +308,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://docs.letta.com/": {
@@ -316,7 +316,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://docs.litellm.ai": {
@@ -324,7 +324,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://docs.microsandbox.dev/getting-started/introduction": {
@@ -332,7 +332,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://docs.nvidia.com/openshell/latest/": {
@@ -340,7 +340,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://docs.nvidia.com/skills/scanning-agent-skills": {
@@ -348,7 +348,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://docs.omnara.com/introduction": {
@@ -356,7 +356,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://docs.uji.sh": {
@@ -364,7 +364,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://draftmux.raine.dev/": {
@@ -372,7 +372,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://dsh.r2049.cn/": {
@@ -380,7 +380,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://e2b.dev": {
@@ -388,7 +388,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://e2b.dev/open-source.md": {
@@ -396,7 +396,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://e2e.com": {
@@ -404,7 +404,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://ecc.tools": {
@@ -412,7 +412,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://egm.dev": {
@@ -420,7 +420,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://ego-lite.apposters.com": {
@@ -428,7 +428,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://emdash.com": {
@@ -436,7 +436,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://freefall.run": {
@@ -444,7 +444,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://freellmapi.co": {
@@ -452,7 +452,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://future-agi.github.io/trajectdb/": {
@@ -460,7 +460,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://geminicli.com": {
@@ -468,7 +468,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://getconcord.ai": {
@@ -476,7 +476,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/Alishahryar1/free-claude-code": {
@@ -484,7 +484,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/AmajinXLab/gemini-pc-agent": {
@@ -492,7 +492,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/Bndrwe/bob": {
@@ -500,7 +500,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/Coverage-Cat/consumer-agent-testing-tool": {
@@ -508,7 +508,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/DIYgod/pinky": {
@@ -516,7 +516,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/Developing-Gamer/agent-sim": {
@@ -524,7 +524,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/DicSeek/gemlatch": {
@@ -532,7 +532,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/Donchitos/Claude-Code-Game-Studios": {
@@ -540,7 +540,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/EL4CTEO/rust-blender-mcp": {
@@ -548,7 +548,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/HyunSeob/droidpod": {
@@ -556,7 +556,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/INK-Q/agy-fast": {
@@ -564,7 +564,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/JimLiu/open-artifact": {
@@ -572,7 +572,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok",
     "last_dead_reason": "404"
   },
@@ -581,7 +581,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/KKKKhazix/agent-autoloop": {
@@ -589,7 +589,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/KKKKhazix/khazix-skills": {
@@ -597,7 +597,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/Marker-Inc-Korea/AutoRAG": {
@@ -605,7 +605,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/MiniMax-AI/mcode-stack": {
@@ -613,7 +613,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/Panniantong/Agent-Reach": {
@@ -621,7 +621,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/Portkey-AI/gateway": {
@@ -629,7 +629,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/QwinkleTee/fastsh": {
@@ -637,7 +637,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/RinDig/icm-architect": {
@@ -645,7 +645,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/RustXNG/RustXNG": {
@@ -653,7 +653,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/Tthanh2k6/turbo-browser-mcp": {
@@ -661,7 +661,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/XHToken/spark-ace-harness": {
@@ -669,7 +669,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/ZiChuanLan/agent-purge": {
@@ -677,7 +677,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/akitaonrails/ai-memory": {
@@ -685,7 +685,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/alexeyw/lot-map": {
@@ -693,7 +693,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/andrewboldi/tmux-restore": {
@@ -701,7 +701,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/andrewyng/openworker": {
@@ -709,7 +709,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/anthropics/claude-plugins-official": {
@@ -717,7 +717,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/anthropics/knowledge-work-plugins": {
@@ -725,7 +725,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/anthropics/sandbox-runtime": {
@@ -733,7 +733,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/anthropics/skills": {
@@ -741,7 +741,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/ayghri/i-have-adhd": {
@@ -749,7 +749,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/benjitaylor/skills": {
@@ -757,7 +757,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/block/buzz": {
@@ -765,7 +765,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/byenzyme/enzyme": {
@@ -773,7 +773,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/caru-ini/stack-diagram": {
@@ -781,7 +781,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/ccch1mneyyy/dsh-go": {
@@ -789,7 +789,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok",
     "last_dead_reason": "404"
   },
@@ -798,7 +798,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/cloudflare/security-audit-skill": {
@@ -806,7 +806,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/cursor/plugins": {
@@ -814,7 +814,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/daveebbelaar/bama": {
@@ -822,7 +822,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/deepseek-ai/dsh-superagent-prototype": {
@@ -830,7 +830,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/elayadesign/ai-design-skills": {
@@ -838,7 +838,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/emanuele-em/kanzo": {
@@ -846,7 +846,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/flufy3d/MemKernel": {
@@ -854,7 +854,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/forcedotcom/sf-skills": {
@@ -862,7 +862,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/future-agi/future-agi": {
@@ -870,7 +870,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/future-agi/omega": {
@@ -878,7 +878,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/garrytan/gbrain": {
@@ -886,7 +886,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/garrytan/gstack": {
@@ -894,7 +894,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/github/github-mcp-server": {
@@ -902,7 +902,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/gojko/lights-on-software-factory": {
@@ -910,7 +910,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/google-gemini/gemini-skills": {
@@ -918,7 +918,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/google/skills": {
@@ -926,7 +926,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/googleapis/mcp-toolbox": {
@@ -934,7 +934,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/hatchet-dev/brickie": {
@@ -942,7 +942,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/haydenschmitty/floorplan": {
@@ -950,7 +950,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/hejingzhouai/geminidock": {
@@ -958,7 +958,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/heydamir/unslop": {
@@ -966,7 +966,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/ibelick/skills": {
@@ -974,7 +974,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/itsthecsguy/ratchet": {
@@ -982,7 +982,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/jd-opensource/AnyDive": {
@@ -990,7 +990,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/langbot-app/LangBot": {
@@ -998,7 +998,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/manurueda/dardo": {
@@ -1006,7 +1006,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/michael-denyer/pstack-claude": {
@@ -1014,7 +1014,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/microsoft/Agensh": {
@@ -1022,7 +1022,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/microsoft/agent-framework": {
@@ -1030,7 +1030,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/microsoft/playwright-mcp": {
@@ -1038,7 +1038,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/minpeter/agent-iphone": {
@@ -1046,7 +1046,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/mvanhorn/last30days-skill": {
@@ -1054,7 +1054,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/obra/superpowers": {
@@ -1062,7 +1062,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/obsidianmd/obsidian-skills": {
@@ -1070,7 +1070,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/openai/mcpfs": {
@@ -1078,7 +1078,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/openai/plugins": {
@@ -1086,7 +1086,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/paul-nameless/agweb": {
@@ -1094,7 +1094,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/ranxianglei/billion-context": {
@@ -1102,7 +1102,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/rbartoli/agent-usage-guard": {
@@ -1110,7 +1110,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/ruvnet/ruflo": {
@@ -1118,7 +1118,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/sidharthrajaram/walle": {
@@ -1126,7 +1126,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/songjianyang/xss-audit": {
@@ -1134,7 +1134,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/sybil-solutions/skill-distill": {
@@ -1142,7 +1142,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/t3dotgg/tstack": {
@@ -1150,7 +1150,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/tiann/hapi/tree/main/docs/guide": {
@@ -1158,7 +1158,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/tobi/qmd": {
@@ -1166,7 +1166,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/tt-a1i/archify": {
@@ -1174,7 +1174,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/wrong-nebula/sculta": {
@@ -1182,7 +1182,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.com/wshobson/agents": {
@@ -1190,7 +1190,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://github.github.com/spec-kit/": {
@@ -1198,7 +1198,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://gitkb.com/open-source/meta": {
@@ -1206,7 +1206,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://goo.gle/modern-web-guidance": {
@@ -1214,7 +1214,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://goose-docs.ai": {
@@ -1222,7 +1222,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://gortex.dev/": {
@@ -1230,7 +1230,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://gowaoss.dev": {
@@ -1238,7 +1238,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://hapi.run": {
@@ -1246,7 +1246,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://herdr.dev": {
@@ -1254,7 +1254,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://herdr.dev/download/": {
@@ -1262,7 +1262,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://herdr.dev/tui/docs/": {
@@ -1270,7 +1270,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://hi-harness.github.io/": {
@@ -1278,7 +1278,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://homeassistant-ai.github.io/ha-mcp/": {
@@ -1286,7 +1286,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://impeccable.style": {
@@ -1294,7 +1294,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://jakub.kr/skills": {
@@ -1302,7 +1302,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://kagent.dev": {
@@ -1310,7 +1310,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://langfuse.com": {
@@ -1318,7 +1318,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://learn.chatgpt.com/docs/codex/cli": {
@@ -1326,7 +1326,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://localdive.info": {
@@ -1334,7 +1334,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://mastra.ai": {
@@ -1342,7 +1342,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://mem0.ai": {
@@ -1350,7 +1350,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://mempalaceofficial.com": {
@@ -1358,7 +1358,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://multica.ai": {
@@ -1366,7 +1366,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://news.ycombinator.com/item?id=46571992": {
@@ -1374,7 +1374,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://news.ycombinator.com/item?id=47140322": {
@@ -1382,7 +1382,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://news.ycombinator.com/item?id=50153011": {
@@ -1390,7 +1390,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://news.ycombinator.com/item?id=50160198": {
@@ -1398,7 +1398,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://news.ycombinator.com/item?id=50163896": {
@@ -1406,7 +1406,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://news.ycombinator.com/item?id=50183892": {
@@ -1414,7 +1414,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://news.ycombinator.com/item?id=50192585": {
@@ -1422,7 +1422,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://news.ycombinator.com/item?id=50198936": {
@@ -1430,7 +1430,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://news.ycombinator.com/item?id=50201860": {
@@ -1438,7 +1438,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://news.ycombinator.com/item?id=50214373": {
@@ -1446,7 +1446,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://news.ycombinator.com/item?id=50221066": {
@@ -1454,71 +1454,71 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
-    "last_result": "undecided: 503"
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
+    "last_result": "ok"
   },
   "https://news.ycombinator.com/item?id=50223759": {
     "state": "active",
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
-    "last_result": "undecided: 503"
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
+    "last_result": "ok"
   },
   "https://news.ycombinator.com/item?id=50260571": {
     "state": "active",
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
-    "last_result": "undecided: 503"
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
+    "last_result": "ok"
   },
   "https://news.ycombinator.com/item?id=50284996": {
     "state": "active",
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
-    "last_result": "undecided: 503"
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
+    "last_result": "ok"
   },
   "https://news.ycombinator.com/item?id=50293361": {
     "state": "active",
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
-    "last_result": "undecided: 503"
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
+    "last_result": "ok"
   },
   "https://news.ycombinator.com/item?id=50303291": {
     "state": "active",
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
-    "last_result": "undecided: 503"
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
+    "last_result": "ok"
   },
   "https://news.ycombinator.com/item?id=50310055": {
     "state": "active",
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
-    "last_result": "undecided: 503"
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
+    "last_result": "ok"
   },
   "https://news.ycombinator.com/item?id=50355009": {
     "state": "active",
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
-    "last_result": "undecided: 503"
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
+    "last_result": "ok"
   },
   "https://news.ycombinator.com/item?id=50380704": {
     "state": "active",
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "undecided: 503"
   },
   "https://news.ycombinator.com/item?id=50443812": {
@@ -1526,7 +1526,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "undecided: 503"
   },
   "https://news.ycombinator.com/item?id=50471650": {
@@ -1534,47 +1534,47 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
-    "last_result": "ok"
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
+    "last_result": "undecided: 503"
   },
   "https://news.ycombinator.com/item?id=50497147": {
     "state": "active",
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
-    "last_result": "ok"
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
+    "last_result": "undecided: 503"
   },
   "https://news.ycombinator.com/item?id=50503930": {
     "state": "active",
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
-    "last_result": "ok"
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
+    "last_result": "undecided: 503"
   },
   "https://news.ycombinator.com/item?id=50517803": {
     "state": "active",
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
-    "last_result": "ok"
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
+    "last_result": "undecided: 503"
   },
   "https://news.ycombinator.com/item?id=50629936": {
     "state": "active",
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
-    "last_result": "ok"
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
+    "last_result": "undecided: 503"
   },
   "https://news.ycombinator.com/item?id=50905062": {
     "state": "active",
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "undecided: 503"
   },
   "https://news.ycombinator.com/item?id=50941287": {
@@ -1582,7 +1582,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "undecided: 503"
   },
   "https://news.ycombinator.com/item?id=51011192": {
@@ -1590,7 +1590,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "undecided: 503"
   },
   "https://news.ycombinator.com/item?id=51012583": {
@@ -1598,7 +1598,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "undecided: 503"
   },
   "https://no-slop-ui.dev/": {
@@ -1606,7 +1606,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://nod.n8n.io": {
@@ -1614,7 +1614,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://open-sandbox.ai": {
@@ -1622,7 +1622,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://openai.github.io/openai-agents-python/": {
@@ -1630,7 +1630,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://openbot.run": {
@@ -1638,7 +1638,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://opencode.ai": {
@@ -1646,7 +1646,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://openrig.dev": {
@@ -1654,7 +1654,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://openrouter.ai": {
@@ -1662,7 +1662,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://openrouter.ai/docs": {
@@ -1670,7 +1670,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://opsh.dev/": {
@@ -1678,7 +1678,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://oraios.github.io/serena/": {
@@ -1686,7 +1686,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://os.cloudflare.app": {
@@ -1694,7 +1694,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://paperclip.ing": {
@@ -1702,7 +1702,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://pcp.cx/": {
@@ -1710,7 +1710,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://phpclaw.ai": {
@@ -1718,7 +1718,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://qwenlm.github.io/qwen-code-docs/en/users/overview": {
@@ -1726,7 +1726,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://rea.tools": {
@@ -1734,7 +1734,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://reverseapi.dev": {
@@ -1742,7 +1742,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://saadkamal.github.io/opensky/": {
@@ -1750,7 +1750,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://sharkode.cn/": {
@@ -1758,7 +1758,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://skills.addy.ie": {
@@ -1766,7 +1766,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://skills.sh": {
@@ -1774,7 +1774,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://skillshare.runkids.cc": {
@@ -1782,7 +1782,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://skillsmanager.dev": {
@@ -1790,7 +1790,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://skyfallmac.github.io/": {
@@ -1798,7 +1798,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://skyphone.dev": {
@@ -1806,7 +1806,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://smtg-ai.github.io/claude-squad/": {
@@ -1814,7 +1814,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://spec-first.dev": {
@@ -1822,7 +1822,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://spotnote-weld.vercel.app": {
@@ -1830,7 +1830,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://stitch.withgoogle.com/docs/mcp/setup": {
@@ -1838,7 +1838,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://stroq.dev": {
@@ -1846,7 +1846,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://superplane.com": {
@@ -1854,7 +1854,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://t3.codes": {
@@ -1862,7 +1862,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://tasteskill.dev": {
@@ -1870,7 +1870,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://thinkrail.ai": {
@@ -1878,7 +1878,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://treg.to": {
@@ -1886,7 +1886,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://trypalomino.com": {
@@ -1894,7 +1894,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://tuios.dev": {
@@ -1902,7 +1902,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://uji.sh": {
@@ -1910,7 +1910,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://usebenson.com": {
@@ -1918,7 +1918,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://valen-team.github.io/open-skydive/": {
@@ -1926,7 +1926,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://whiteboard.build": {
@@ -1934,7 +1934,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://withcoral.com": {
@@ -1942,7 +1942,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://worktrunk.dev": {
@@ -1950,7 +1950,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://www.aihero.dev/skills": {
@@ -1958,7 +1958,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://www.aitmpl.com": {
@@ -1966,7 +1966,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://www.beautifulrust.dev": {
@@ -1974,7 +1974,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://www.codync.dev": {
@@ -1982,7 +1982,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://www.graphify.com": {
@@ -1990,7 +1990,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://www.letta.com": {
@@ -1998,7 +1998,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://www.mcp-for-blender.com/": {
@@ -2006,7 +2006,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://www.memodockai.com/": {
@@ -2014,7 +2014,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://www.memvid.com": {
@@ -2022,7 +2022,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://www.nasiko.com": {
@@ -2030,7 +2030,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://www.npmjs.com/package/@concord-ai/concord-mcp": {
@@ -2038,7 +2038,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "undecided: 403"
   },
   "https://www.npmjs.com/package/@playwright/mcp": {
@@ -2046,7 +2046,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "undecided: 403"
   },
   "https://www.npmjs.com/package/@tobilu/qmd": {
@@ -2054,7 +2054,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "undecided: 403"
   },
   "https://www.omnara.com": {
@@ -2062,7 +2062,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://www.onorca.dev": {
@@ -2070,7 +2070,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://www.openhands.dev": {
@@ -2078,7 +2078,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://www.pr-agent.ai": {
@@ -2086,7 +2086,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://www.reticle.sh": {
@@ -2094,7 +2094,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://www.stagehand.dev": {
@@ -2102,7 +2102,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://www.testmuai.com/embody/": {
@@ -2110,7 +2110,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://www.usehallmark.com": {
@@ -2118,7 +2118,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://www.vibekanban.com": {
@@ -2126,7 +2126,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://xerj.org": {
@@ -2134,7 +2134,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "https://zword.to/": {
@@ -2142,7 +2142,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:AGGIB/Stroq": {
@@ -2150,7 +2150,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:Agent-Field/CodeAF": {
@@ -2158,7 +2158,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:AgenticResourceRegistry/AgenticResourceRegistry": {
@@ -2166,7 +2166,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:Aider-AI/aider": {
@@ -2174,7 +2174,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:Alishahryar1/free-claude-code": {
@@ -2182,7 +2182,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:AmajinXLab/gemini-pc-agent": {
@@ -2190,7 +2190,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:Arize-ai/phoenix": {
@@ -2198,7 +2198,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:AstrBotDevs/AstrBot": {
@@ -2206,7 +2206,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:Asymptote-Labs/agent-beacon": {
@@ -2214,7 +2214,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:Balanov/uncut": {
@@ -2222,7 +2222,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:BerriAI/litellm": {
@@ -2230,7 +2230,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:BloopAI/vibe-kanban": {
@@ -2238,7 +2238,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:Bndrwe/bob": {
@@ -2246,7 +2246,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:BytePioneer-AI/codex-host": {
@@ -2254,7 +2254,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:CherryHQ/cherry-studio": {
@@ -2262,7 +2262,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:ChromeDevTools/chrome-devtools-mcp": {
@@ -2270,7 +2270,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:Coverage-Cat/consumer-agent-testing-tool": {
@@ -2278,7 +2278,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:DIYgod/pinky": {
@@ -2286,7 +2286,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:Developing-Gamer/agent-sim": {
@@ -2294,7 +2294,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:DicSeek/gemlatch": {
@@ -2302,7 +2302,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:Donchitos/Claude-Code-Game-Studios": {
@@ -2310,7 +2310,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:EL4CTEO/rust-blender-mcp": {
@@ -2318,7 +2318,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:EschatiaLabs/localdive": {
@@ -2326,7 +2326,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:Evvvvvvvan/MemoDock": {
@@ -2334,7 +2334,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:Gaurav-Gosain/tuios": {
@@ -2342,7 +2342,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:Get-Concord-AI/concord-mcp": {
@@ -2350,7 +2350,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:GoogleChrome/modern-web-guidance": {
@@ -2358,7 +2358,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:Graphify-Labs/graphify": {
@@ -2366,7 +2366,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:HKUDS/CLI-Anything": {
@@ -2374,7 +2374,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:HyunSeob/droidpod": {
@@ -2382,7 +2382,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:INK-Q/agy-fast": {
@@ -2390,7 +2390,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:JetBrains/thinkrail": {
@@ -2398,7 +2398,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:JimLiu/open-artifact": {
@@ -2406,7 +2406,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:Jonnyhlkw/muse-xkit": {
@@ -2414,7 +2414,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:KKKKhazix/agent-autoloop": {
@@ -2422,7 +2422,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:KKKKhazix/khazix-skills": {
@@ -2430,7 +2430,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:LambdaTest/embody": {
@@ -2438,7 +2438,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:LeoStehlik/no-slop-ui": {
@@ -2446,7 +2446,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:Leonxlnx/taste-skill": {
@@ -2454,7 +2454,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:Marker-Inc-Korea/AutoRAG": {
@@ -2462,7 +2462,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:MemPalace/mempalace": {
@@ -2470,7 +2470,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:MiniMax-AI/mcode-stack": {
@@ -2478,7 +2478,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:NVIDIA/OpenShell": {
@@ -2486,7 +2486,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:NVIDIA/SkillSpector": {
@@ -2494,7 +2494,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:Nasiko-Labs/nasiko": {
@@ -2502,7 +2502,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:Nutlope/hallmark": {
@@ -2510,7 +2510,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:OpenHands/OpenHands": {
@@ -2518,7 +2518,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:Panniantong/Agent-Reach": {
@@ -2526,7 +2526,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:Parcha-ai/agentrun": {
@@ -2534,7 +2534,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:Portkey-AI/gateway": {
@@ -2542,7 +2542,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:PycKamil/skyfall": {
@@ -2550,7 +2550,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:QwenLM/qwen-code": {
@@ -2558,7 +2558,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:QwinkleTee/fastsh": {
@@ -2566,7 +2566,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:RinDig/icm-architect": {
@@ -2574,7 +2574,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:RustXNG/RustXNG": {
@@ -2582,7 +2582,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:The-PR-Agent/pr-agent": {
@@ -2590,7 +2590,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:ThreeDotsLabs/bento": {
@@ -2598,7 +2598,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:Tthanh2k6/turbo-browser-mcp": {
@@ -2606,7 +2606,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:Valen-Team/open-skydive": {
@@ -2614,7 +2614,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:XHToken/spark-ace-harness": {
@@ -2622,7 +2622,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:ZiChuanLan/agent-purge": {
@@ -2630,7 +2630,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:a2ui-project/a2ui": {
@@ -2638,7 +2638,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:aaif-goose/goose": {
@@ -2646,7 +2646,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:addyosmani/agent-skills": {
@@ -2654,7 +2654,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:affaan-m/ECC": {
@@ -2662,7 +2662,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:ag-ui-protocol/ag-ui": {
@@ -2670,7 +2670,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:agent-substrate/substrate": {
@@ -2678,7 +2678,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:agentgateway/agentgateway": {
@@ -2686,7 +2686,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:ahujasid/mcp-for-blender": {
@@ -2694,7 +2694,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:akitaonrails/ai-memory": {
@@ -2702,7 +2702,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:aldinokemal/go-whatsapp-web-multidevice": {
@@ -2710,7 +2710,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:alexeyw/lot-map": {
@@ -2718,7 +2718,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:andrewboldi/tmux-restore": {
@@ -2726,7 +2726,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:andrewyng/openworker": {
@@ -2734,7 +2734,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:anomalyco/opencode": {
@@ -2742,7 +2742,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:anthropics/claude-agent-sdk-python": {
@@ -2750,7 +2750,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:anthropics/claude-code": {
@@ -2758,7 +2758,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:anthropics/claude-plugins-official": {
@@ -2766,7 +2766,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:anthropics/knowledge-work-plugins": {
@@ -2774,7 +2774,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:anthropics/sandbox-runtime": {
@@ -2782,7 +2782,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:anthropics/skills": {
@@ -2790,7 +2790,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:awslabs/aidlc-workflows": {
@@ -2798,7 +2798,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:ayghri/i-have-adhd": {
@@ -2806,7 +2806,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:benjitaylor/skills": {
@@ -2814,7 +2814,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:block/buzz": {
@@ -2822,7 +2822,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:browser-use/browser-use": {
@@ -2830,7 +2830,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:browserbase/stagehand": {
@@ -2838,7 +2838,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:byenzyme/enzyme": {
@@ -2846,7 +2846,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:caru-ini/stack-diagram": {
@@ -2854,7 +2854,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:ccch1mneyyy/dsh-Go": {
@@ -2862,7 +2862,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok",
     "last_dead_reason": "repo 404"
   },
@@ -2871,7 +2871,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:charmbracelet/crush": {
@@ -2879,7 +2879,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:citrolabs/ego-lite": {
@@ -2887,7 +2887,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:cline/cline": {
@@ -2895,7 +2895,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:cloudflare/cloudflare-os": {
@@ -2903,7 +2903,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:cloudflare/security-audit-skill": {
@@ -2911,7 +2911,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:crewAIInc/crewAI": {
@@ -2919,7 +2919,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:cursor/plugins": {
@@ -2927,7 +2927,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:daveebbelaar/bama": {
@@ -2935,7 +2935,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:davila7/claude-code-templates": {
@@ -2943,7 +2943,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:deepseek-ai/dsh-superagent-prototype": {
@@ -2951,7 +2951,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:devdotfast/whiteboard": {
@@ -2959,7 +2959,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:docker/docker-agent": {
@@ -2967,7 +2967,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:e2b-dev/E2B": {
@@ -2975,7 +2975,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:elayadesign/ai-design-skills": {
@@ -2983,7 +2983,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:emanuele-em/kanzo": {
@@ -2991,7 +2991,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:ethanplusai/designtaste": {
@@ -2999,7 +2999,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:flufy3d/MemKernel": {
@@ -3007,7 +3007,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:forcedotcom/sf-skills": {
@@ -3015,7 +3015,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:future-agi/future-agi": {
@@ -3023,7 +3023,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:future-agi/omega": {
@@ -3031,7 +3031,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:future-agi/trajectdb": {
@@ -3039,7 +3039,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:garrytan/gbrain": {
@@ -3047,7 +3047,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:garrytan/gstack": {
@@ -3055,7 +3055,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:gastownhall/beads": {
@@ -3063,7 +3063,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:generalaction/emdash": {
@@ -3071,7 +3071,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:github/github-mcp-server": {
@@ -3079,7 +3079,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:github/spec-kit": {
@@ -3087,7 +3087,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:gitkb/meta": {
@@ -3095,7 +3095,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:gojko/lights-on-software-factory": {
@@ -3103,7 +3103,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:google-gemini/gemini-cli": {
@@ -3111,7 +3111,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:google-gemini/gemini-skills": {
@@ -3119,7 +3119,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:google-labs-code/stitch-skills": {
@@ -3127,7 +3127,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:google/elephant-goldfish-model": {
@@ -3135,7 +3135,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:google/skills": {
@@ -3143,7 +3143,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:googleapis/mcp-toolbox": {
@@ -3151,7 +3151,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:harukikuri/spotnote": {
@@ -3159,7 +3159,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:hatchet-dev/brickie": {
@@ -3167,7 +3167,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:haydenschmitty/floorplan": {
@@ -3175,7 +3175,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:hejingzhouai/geminidock": {
@@ -3183,7 +3183,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:herdrdev/herdr": {
@@ -3191,7 +3191,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:herdrdev/herdr-app": {
@@ -3199,7 +3199,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:heydamir/unslop": {
@@ -3207,7 +3207,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:hi-harness/hi-harness": {
@@ -3215,7 +3215,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:holgerleichsenring/specification-first-agentic-development": {
@@ -3223,7 +3223,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:homeassistant-ai/ha-mcp": {
@@ -3231,7 +3231,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:ibelick/skills": {
@@ -3239,7 +3239,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:itsthecsguy/ratchet": {
@@ -3247,7 +3247,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:jakubkrehel/skills": {
@@ -3255,7 +3255,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:jd-opensource/AnyDive": {
@@ -3263,7 +3263,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:kagent-dev/kagent": {
@@ -3271,7 +3271,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:kalil0321/reverse-api-engineer": {
@@ -3279,7 +3279,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:kenveroworks/benson": {
@@ -3287,7 +3287,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:langbot-app/LangBot": {
@@ -3295,7 +3295,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:langchain-ai/langgraph": {
@@ -3303,7 +3303,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:langfuse/langfuse": {
@@ -3311,7 +3311,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:leepokai/Codync": {
@@ -3319,7 +3319,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:letta-ai/letta": {
@@ -3327,7 +3327,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:lexmount/moli": {
@@ -3335,7 +3335,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:liguobao/ds-harness-remote": {
@@ -3343,7 +3343,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:lymvista/DeskDive": {
@@ -3351,7 +3351,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:manurueda/dardo": {
@@ -3359,7 +3359,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:mastra-ai/mastra": {
@@ -3367,7 +3367,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:mattpocock/skills": {
@@ -3375,7 +3375,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:max-sixty/worktrunk": {
@@ -3383,7 +3383,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:mem0ai/mem0": {
@@ -3391,7 +3391,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:memvid/memvid": {
@@ -3399,7 +3399,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:michael-denyer/pstack-claude": {
@@ -3407,7 +3407,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:microsoft/Agensh": {
@@ -3415,7 +3415,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:microsoft/agent-framework": {
@@ -3423,7 +3423,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:microsoft/playwright-mcp": {
@@ -3431,7 +3431,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:minpeter/agent-iphone": {
@@ -3439,7 +3439,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:mksglu/context-mode": {
@@ -3447,7 +3447,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:morganlinton/BeautifulRust": {
@@ -3455,7 +3455,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:morluto/rea": {
@@ -3463,7 +3463,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:multica-ai/multica": {
@@ -3471,7 +3471,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:mvanhorn/last30days-skill": {
@@ -3479,7 +3479,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:mvschwarz/openrig": {
@@ -3487,7 +3487,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:n8n-io/nod": {
@@ -3495,7 +3495,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:nightly-labs/openbot": {
@@ -3503,7 +3503,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:obra/superpowers": {
@@ -3511,7 +3511,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:obsidianmd/obsidian-skills": {
@@ -3519,7 +3519,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:omnara-ai/omnara": {
@@ -3527,7 +3527,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:openai/codex": {
@@ -3535,7 +3535,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:openai/codex-security": {
@@ -3543,7 +3543,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:openai/mcpfs": {
@@ -3551,7 +3551,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:openai/openai-agents-python": {
@@ -3559,7 +3559,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:openai/plugins": {
@@ -3567,7 +3567,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:opensandbox-group/OpenSandbox": {
@@ -3575,7 +3575,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:opsh-dev/opsh": {
@@ -3583,7 +3583,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:oraios/serena": {
@@ -3591,7 +3591,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:paperclipai/paperclip": {
@@ -3599,7 +3599,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:paul-nameless/agweb": {
@@ -3607,7 +3607,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:pbakaus/impeccable": {
@@ -3615,7 +3615,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:phpclaw-php/phpclaw-monorepo": {
@@ -3623,7 +3623,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:pingdotgg/t3code": {
@@ -3631,7 +3631,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:qybaihe/skyphone": {
@@ -3639,7 +3639,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:raine/draftmux": {
@@ -3647,7 +3647,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:ranxianglei/billion-context": {
@@ -3655,7 +3655,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:rbartoli/agent-usage-guard": {
@@ -3663,7 +3663,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:reticlehq/reticle": {
@@ -3671,7 +3671,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:runkids/skillshare": {
@@ -3679,7 +3679,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:ruvnet/ruflo": {
@@ -3687,7 +3687,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:saadkamal/opensky": {
@@ -3695,7 +3695,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:sai2fast/zword": {
@@ -3703,7 +3703,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:sickn33/agentic-awesome-skills": {
@@ -3711,7 +3711,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:sidharthrajaram/walle": {
@@ -3719,7 +3719,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:smtg-ai/claude-squad": {
@@ -3727,7 +3727,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:songjianyang/xss-audit": {
@@ -3735,7 +3735,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:stablyai/orca": {
@@ -3743,7 +3743,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:superdesigndev/treg": {
@@ -3751,7 +3751,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:superplanehq/superplane": {
@@ -3759,7 +3759,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:superradcompany/microsandbox": {
@@ -3767,7 +3767,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:sybil-solutions/skill-distill": {
@@ -3775,7 +3775,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:t3dotgg/tstack": {
@@ -3783,7 +3783,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:tals/corgi": {
@@ -3791,7 +3791,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:tashfeenahmed/freellmapi": {
@@ -3799,7 +3799,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:tester-army/e2e": {
@@ -3807,7 +3807,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:thedotmack/claude-mem": {
@@ -3815,7 +3815,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:thom-heinrich/piratecontextprotocol": {
@@ -3823,7 +3823,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:tiann/hapi": {
@@ -3831,7 +3831,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:tobi/qmd": {
@@ -3839,7 +3839,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:tt-a1i/archify": {
@@ -3847,7 +3847,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:uji-labs/uji": {
@@ -3855,7 +3855,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:upstash/context7": {
@@ -3863,7 +3863,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:vercel-labs/agent-browser": {
@@ -3871,7 +3871,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:vercel-labs/agent-desktop": {
@@ -3879,7 +3879,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:vercel-labs/skills": {
@@ -3887,7 +3887,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:walidboulanouar/freefall": {
@@ -3895,7 +3895,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:web-casa/divemakeup": {
@@ -3903,7 +3903,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:withcoral/coral": {
@@ -3911,7 +3911,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:wrong-nebula/sculta": {
@@ -3919,7 +3919,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:wshobson/agents": {
@@ -3927,7 +3927,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:xerj-org/xerj": {
@@ -3935,7 +3935,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:xingkongliang/skills-manager": {
@@ -3943,7 +3943,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   },
   "repo:zzet/gortex": {
@@ -3951,7 +3951,7 @@
     "consecutive_dead": 0,
     "consecutive_ok": 0,
     "first_dead_at": null,
-    "last_checked_at": "2026-12-25T13:58:05.495934001Z",
+    "last_checked_at": "2026-12-25T23:00:48.725584197Z",
     "last_result": "ok"
   }
 }
