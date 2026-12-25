@@ -1,6 +1,6 @@
 name = "RustXNG"
-url = "https://github.com/sahenjp/RustXNG"
-repo = "sahenjp/RustXNG"
+url = "https://github.com/RustXNG/RustXNG"
+repo = "RustXNG/RustXNG"
 summary.en = "Self-hosted metasearch and page-extraction server written in Rust that gives agents search, read_page and scrape_page tools over HTTP and MCP"
 summary.ja = "Rust 製のセルフホスト型メタ検索・ページ抽出サーバ。HTTP と MCP で、エージェントに search・read_page・scrape_page を提供する"
 pricing = "free"

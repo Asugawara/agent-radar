@@ -1,5 +1,5 @@
 name = "OpenWorker"
-url = "https://openworker.com"
+url = "https://github.com/andrewyng/openworker"
 repo = "andrewyng/openworker"
 summary.en = "Desktop app and harness SDK for AI coworker agents that run on your own model keys or local models"
 summary.ja = "手元のモデルキーやローカルモデルで動く AI コワーカーのデスクトップアプリと、自作のエージェントアプリを組むためのハーネス SDK"
