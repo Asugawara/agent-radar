@@ -1,0 +1,13 @@
+name = "Whiteboard"
+url = "https://whiteboard.build"
+repo = "devdotfast/whiteboard"
+summary.en = "Desktop canvas where coding agents explain their changes with diagrams linked to the code, so people can review large pull requests"
+summary.ja = "コーディングエージェントが変更内容をコードにリンクした図で説明し、大きなプルリクエストを人がレビューできるデスクトップのキャンバス"
+pricing = "freemium"
+open_source = true
+platforms = ["macos", "windows", "linux"]
+tags = ["skills-plugins", "desktop", "cli", "works-with-claude-code", "works-with-codex"]
+added = 2026-12-25
+
+[links]
+hn = "https://news.ycombinator.com/item?id=50941287"

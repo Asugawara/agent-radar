@@ -1,0 +1,10 @@
+name = "Bento"
+url = "https://bento.threedots.tech"
+repo = "ThreeDotsLabs/bento"
+summary.en = "Native app from Three Dots Labs that runs Claude Code, Codex and OpenCode in parallel beside an editor, diff viewer and terminals, with sandboxes and remote servers"
+summary.ja = "Claude Code・Codex・OpenCode を、エディタ・差分ビューア・ターミナルと並べて並列に動かせる Three Dots Labs のネイティブアプリ。サンドボックスとリモートサーバに対応"
+pricing = "free"
+open_source = true
+platforms = ["macos", "linux"]
+tags = ["orchestrator", "desktop", "parallel", "git-worktree", "sandbox", "remote", "works-with-claude-code", "works-with-codex"]
+added = 2026-12-25

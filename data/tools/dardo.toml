@@ -1,0 +1,13 @@
+name = "Dardo"
+url = "https://github.com/manurueda/dardo"
+repo = "manurueda/dardo"
+summary.en = "Voice agent for Mac that reads the screen, clicks, types and checks the result, thinking with your Claude or ChatGPT plan, an API key or your own model"
+summary.ja = "画面を読んでクリックや入力をし、結果を確かめる Mac 向けの音声エージェント。Claude か ChatGPT のプラン、API キー、手元のモデルで動く"
+pricing = "free"
+open_source = true
+platforms = ["macos"]
+tags = ["agent-framework", "desktop", "model-agnostic", "works-with-claude-code", "works-with-codex"]
+added = 2026-12-25
+
+[links]
+hn = "https://news.ycombinator.com/item?id=51011192"

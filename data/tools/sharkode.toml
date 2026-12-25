@@ -1,0 +1,10 @@
+name = "Sharkode"
+url = "https://sharkode.cn/"
+repo = "challmy/Sharkode"
+summary.en = "Watch, approve and steer Codex and Claude Code sessions on a Mac or Windows PC from a phone or iPad"
+summary.ja = "Mac や Windows PC の Codex・Claude Code のセッションを、スマホや iPad から確認・承認・操作できるアプリ"
+pricing = "free"
+open_source = false
+platforms = ["macos", "windows", "ios", "android"]
+tags = ["remote-control", "desktop", "remote", "works-with-claude-code", "works-with-codex", "works-with-cursor"]
+added = 2026-12-25

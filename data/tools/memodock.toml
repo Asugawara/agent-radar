@@ -1,0 +1,10 @@
+name = "MemoDock"
+url = "https://www.memodockai.com/"
+repo = "Evvvvvvvan/MemoDock"
+summary.en = "Local app that archives chats from AI web apps and coding agents, searches them, moves threads between clients and shares project memory over MCP"
+summary.ja = "AI の Web アプリやコーディングエージェントの会話を手元に保存して検索し、別のクライアントへ引き継ぎ、MCP でプロジェクトの記憶を共有できるアプリ"
+pricing = "free"
+open_source = true
+platforms = ["macos", "windows"]
+tags = ["memory", "desktop", "mcp-support", "works-with-claude-code", "works-with-codex", "works-with-gemini-cli", "works-with-cursor"]
+added = 2026-12-25

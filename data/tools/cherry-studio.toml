@@ -1,0 +1,10 @@
+name = "Cherry Studio"
+url = "https://cherryai.com"
+repo = "CherryHQ/cherry-studio"
+summary.en = "Desktop AI workspace for chatting with many models and running agents that work with files, tools and multi-step tasks, with knowledge bases"
+summary.ja = "複数のモデルと会話し、ファイルやツールを使って複数ステップの作業をするエージェントを動かせる、ナレッジベース付きのデスクトップ AI ワークスペース"
+pricing = "freemium"
+open_source = true
+platforms = ["windows", "macos", "linux"]
+tags = ["agent-framework", "desktop", "mcp-support", "model-agnostic"]
+added = 2026-12-25

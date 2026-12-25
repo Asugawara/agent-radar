@@ -1,0 +1,10 @@
+name = "TrajectDB"
+url = "https://future-agi.github.io/trajectdb/"
+repo = "future-agi/trajectdb"
+summary.en = "Single-binary database for agent trajectories, with SQL extensions to inspect call trees, replay runs and search spans"
+summary.ja = "エージェントの実行軌跡を保存し、SQL の拡張で呼び出しの木の確認・再生・検索ができる単一バイナリのデータベース"
+pricing = "free"
+open_source = true
+platforms = ["linux", "macos"]
+tags = ["observability", "api", "cli", "library", "self-hostable"]
+added = 2026-12-25

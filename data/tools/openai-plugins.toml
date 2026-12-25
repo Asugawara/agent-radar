@@ -1,0 +1,10 @@
+name = "OpenAI Plugins"
+url = "https://github.com/openai/plugins"
+repo = "openai/plugins"
+summary.en = "OpenAI's curated collection of Codex plugin examples that bundle skills, apps, MCP servers, agents and hooks"
+summary.ja = "スキル・アプリ・MCP サーバ・エージェント・フックをまとめた、OpenAI 公式の Codex プラグインのサンプル集"
+pricing = "free"
+open_source = false
+platforms = ["unspecified"]
+tags = ["skills-plugins", "cli", "mcp-support", "works-with-codex"]
+added = 2026-12-25

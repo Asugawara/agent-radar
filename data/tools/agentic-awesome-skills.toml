@@ -1,0 +1,10 @@
+name = "Agentic Awesome Skills"
+url = "https://aaskills.tech/"
+repo = "sickn33/agentic-awesome-skills"
+summary.en = "Library of thousands of installable SKILL.md skills for coding agents, with a catalog to search and compare them"
+summary.ja = "コーディングエージェントに導入できる数千の SKILL.md スキルと、それを検索・比較するカタログを持つライブラリ"
+pricing = "free"
+open_source = true
+platforms = ["unspecified"]
+tags = ["skills-plugins", "cli", "web", "works-with-claude-code", "works-with-codex", "works-with-gemini-cli", "works-with-cursor"]
+added = 2026-12-25

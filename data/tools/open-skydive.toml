@@ -1,0 +1,10 @@
+name = "Open Skydive"
+url = "https://valen-team.github.io/open-skydive/"
+repo = "Valen-Team/open-skydive"
+summary.en = "Desktop assistant that follows spoken or typed instructions to find information, click and fill forms across apps, with an MCP server for coding agents"
+summary.ja = "音声や文字の指示で、アプリをまたいで情報を探し、クリックやフォーム入力をするデスクトップアシスタント。コーディングエージェント向けの MCP サーバ付き"
+pricing = "free"
+open_source = true
+platforms = ["macos", "windows", "linux"]
+tags = ["agent-framework", "mcp-server", "desktop", "works-with-claude-code", "works-with-codex", "works-with-cursor"]
+added = 2026-12-25

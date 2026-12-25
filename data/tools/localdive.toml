@@ -1,0 +1,10 @@
+name = "localdive"
+url = "https://localdive.info"
+repo = "EschatiaLabs/localdive"
+summary.en = "Voice agent that answers, points and clicks with models running on your own machine, also usable as an MCP server or CLI"
+summary.ja = "手元のマシンで動くモデルを使い、音声に答えて画面を指し示し、クリックするエージェント。MCP サーバや CLI としても使える"
+pricing = "free"
+open_source = true
+platforms = ["macos", "windows", "linux"]
+tags = ["agent-framework", "mcp-server", "cli", "works-with-claude-code", "works-with-codex", "works-with-cursor"]
+added = 2026-12-25

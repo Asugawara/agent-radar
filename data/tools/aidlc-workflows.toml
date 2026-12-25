@@ -1,0 +1,10 @@
+name = "AI-DLC Workflows"
+url = "https://awslabs.github.io/aidlc-workflows/"
+repo = "awslabs/aidlc-workflows"
+summary.en = "AWS Labs workflows that guide coding agents through structured, verifiable software delivery, running in Claude Code, Codex CLI, Cursor, Kiro, opencode and GitHub Copilot"
+summary.ja = "コーディングエージェントを段階的で検証できるソフトウェア開発の手順に沿って動かす、AWS Labs のワークフロー。Claude Code・Codex CLI・Cursor・Kiro・opencode・GitHub Copilot で動く"
+pricing = "free"
+open_source = true
+platforms = ["macos", "linux", "windows"]
+tags = ["skills-plugins", "cli", "works-with-claude-code", "works-with-codex", "works-with-cursor"]
+added = 2026-12-25

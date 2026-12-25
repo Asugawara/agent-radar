@@ -1,0 +1,10 @@
+name = "Reverse API Engineer"
+url = "https://reverseapi.dev"
+repo = "kalil0321/reverse-api-engineer"
+summary.en = "CLI that captures a website's network traffic, by hand or with a browser agent, and has a coding agent write a typed API client from it"
+summary.ja = "Web サイトの通信を手動またはブラウザエージェントで記録し、コーディングエージェントに型付きの API クライアントを書かせる CLI"
+pricing = "free"
+open_source = true
+platforms = ["linux", "macos", "windows"]
+tags = ["skills-plugins", "browser-automation", "cli", "tui", "works-with-claude-code", "works-with-codex", "works-with-cursor"]
+added = 2026-12-25

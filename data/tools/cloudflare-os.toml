@@ -1,0 +1,10 @@
+name = "Cloudflare OS"
+url = "https://os.cloudflare.app"
+repo = "cloudflare/cloudflare-os"
+summary.en = "Cloudflare's agent workspace on Workers, with an agent chat, sandboxed apps that agents build, and guardrails called Gatekeepers"
+summary.ja = "エージェントとのチャット、エージェントが作るサンドボックス内のアプリ、Gatekeepers というガードレールを備えた、Cloudflare Workers 上のエージェント用ワークスペース"
+pricing = "free"
+open_source = true
+platforms = ["unspecified"]
+tags = ["agent-framework", "sandbox", "web", "self-hostable"]
+added = 2026-12-25

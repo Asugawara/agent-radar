@@ -1,0 +1,10 @@
+name = "Opensky"
+url = "https://saadkamal.github.io/opensky/"
+repo = "saadkamal/opensky"
+summary.en = "Desktop agent you control by voice or text that opens apps, clicks, scrolls and types, using a ChatGPT sign-in, an API key or a local model"
+summary.ja = "音声や文字で指示すると、アプリを開いてクリック・スクロール・入力をするデスクトップエージェント。ChatGPT のサインイン、API キー、ローカルモデルで使える"
+pricing = "free"
+open_source = true
+platforms = ["macos", "windows", "linux"]
+tags = ["agent-framework", "desktop", "model-agnostic"]
+added = 2026-12-25
