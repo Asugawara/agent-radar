@@ -1,5 +1,5 @@
 name = "Portkey AI Gateway"
-url = "https://portkey.ai/features/ai-gateway"
+url = "https://github.com/Portkey-AI/gateway"
 repo = "Portkey-AI/gateway"
 summary.en = "Open-source gateway that routes to 200+ LLMs with fallbacks and load balancing"
 summary.ja = "200 以上の LLM へフォールバックや負荷分散つきで振り分けるオープンソースのゲートウェイ"
