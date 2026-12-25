@@ -9,6 +9,7 @@ use crate::stars::{GainWindow, StarHistory};
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct RepoMeta {
     pub stars: u64,
+    /// Last commit on the default branch (GitHub's pushedAt when there is none): pushedAt also moves when a branch is deleted.
     pub pushed_at: String,
     pub archived: bool,
     #[serde(default)]

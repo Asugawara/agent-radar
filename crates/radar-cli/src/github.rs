@@ -31,7 +31,8 @@ fn graphql_query(n: usize) -> String {
         .map(|i| {
             format!(
                 "r{i}: repository(owner: $o{i}, name: $n{i}) \
-                 {{ stargazerCount pushedAt isArchived licenseInfo {{ spdxId }} }}"
+                 {{ stargazerCount pushedAt isArchived licenseInfo {{ spdxId }} \
+                 defaultBranchRef {{ target {{ ... on Commit {{ committedDate }} }} }} }}"
             )
         })
         .collect();
@@ -70,9 +71,15 @@ pub fn parse_graphql(
                     .get("stargazerCount")
                     .and_then(Value::as_u64)
                     .with_context(|| format!("{repo}: stargazerCount missing"))?;
-                let pushed_at = o
-                    .get("pushedAt")
-                    .and_then(Value::as_str)
+                // The last commit on the default branch. `pushedAt` also moves when a branch
+                // is deleted or pushed elsewhere, so it is only the fallback (empty repos).
+                let committed = o
+                    .get("defaultBranchRef")
+                    .and_then(|r| r.get("target"))
+                    .and_then(|t| t.get("committedDate"))
+                    .and_then(Value::as_str);
+                let pushed_at = committed
+                    .or_else(|| o.get("pushedAt").and_then(Value::as_str))
                     .unwrap_or_default()
                     .to_string();
                 let archived = o
@@ -181,10 +188,11 @@ mod tests {
         "r0": {"stargazerCount": 1234, "pushedAt": "2026-10-30T12:00:00Z", "isArchived": false,
                "licenseInfo": {"spdxId": "Apache-2.0"}},
         "r1": {"stargazerCount": 5, "pushedAt": "2020-01-01T00:00:00Z", "isArchived": true,
-               "licenseInfo": null},
+               "licenseInfo": null,
+               "defaultBranchRef": {"target": {"committedDate": "2019-06-01T00:00:00Z"}}},
         "r2": null,
         "r3": {"stargazerCount": 7, "pushedAt": "2026-01-01T00:00:00Z", "isArchived": false,
-               "licenseInfo": {"spdxId": "NOASSERTION"}}
+               "licenseInfo": {"spdxId": "NOASSERTION"}, "defaultBranchRef": null}
       },
       "errors": [{"type": "NOT_FOUND", "path": ["r2"], "message": "Could not resolve"}]
     }"#;
@@ -201,6 +209,10 @@ mod tests {
         assert!(meta["b/two"].archived);
         assert_eq!(meta["b/two"].license, None);
         assert_eq!(meta["d/four"].license, None);
+        // default branch's last commit wins over pushedAt; without it pushedAt is used
+        assert_eq!(meta["b/two"].pushed_at, "2019-06-01T00:00:00Z");
+        assert_eq!(meta["d/four"].pushed_at, "2026-01-01T00:00:00Z");
+        assert_eq!(meta["a/one"].pushed_at, "2026-10-30T12:00:00Z");
     }
 
     #[test]
@@ -224,6 +236,8 @@ mod tests {
         let q = req["query"].as_str().unwrap();
         assert!(q.contains("r0: repository(owner: $o0, name: $n0)"));
         assert!(q.contains("r1: repository(owner: $o1, name: $n1)"));
+        assert!(q.contains("defaultBranchRef { target { ... on Commit { committedDate } } }"));
+        assert!(q.contains("pushedAt"));
         assert_eq!(req["variables"]["o1"], "c");
         assert_eq!(req["variables"]["n1"], "d");
         assert!(graphql_request(&["nonsense"]).is_err());
