@@ -220,6 +220,8 @@ struct ToolPage<'a> {
     page: &'a Page,
     name: &'a str,
     summary: &'a str,
+    /// The note of the "Outdated" badge; empty when the tool is not Outdated.
+    outdated_title: String,
     crumbs: Vec<Crumb>,
     facts: Vec<Fact>,
     links: Vec<ExtLink>,
@@ -462,6 +464,7 @@ pub fn write_pages(
             page: &page,
             name: &tool.name,
             summary: &summary,
+            outdated_title: tool.outdated_title(&page.t("ui.outdated_title"), &data.generated_at),
             crumbs,
             facts,
             links,

@@ -7,7 +7,8 @@
 <section class="intro">
 <h1>{{ name }}</h1>
 <p class="lead">{{ summary }}</p>
-</section>
+{% if !outdated_title.is_empty() %}<p class="outdated-note"><span class="badge badge-warn badge-outdated">{{ page.t("ui.outdated") }}</span> {{ outdated_title }}</p>
+{% endif %}</section>
 <section class="facts">
 <h2>{{ page.t("tool.facts") }}</h2>
 <dl class="fact-list">

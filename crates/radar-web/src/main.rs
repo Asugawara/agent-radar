@@ -1034,6 +1034,12 @@ fn start() {
                             </a>
                         }
                     });
+                    let outdated_title = t.outdated_title(&s_rows.t("ui.outdated_title"), &generated_at);
+                    let outdated_badge = (!outdated_title.is_empty()).then(|| {
+                        view! {
+                            <span class="badge badge-warn badge-outdated" title=outdated_title>{s_rows.t("ui.outdated")}</span>
+                        }
+                    });
                     // Blue dot until the tool is opened (tracked, so it disappears on click).
                     let tid = t.id.clone();
                     let dot_label = unread.clone();
@@ -1058,6 +1064,7 @@ fn start() {
                                                 }
                                             }>{t.name.clone()}</a>
                                         {repo_link}
+                                        {outdated_badge}
                                         <div class="summary">{t.summary.get(&lang).to_string()}</div>
                                         {tool_cats}
                                     </div>

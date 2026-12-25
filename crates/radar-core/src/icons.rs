@@ -125,6 +125,12 @@ pub fn relative_time(then: &str, now: &str, lang: &str) -> Option<String> {
     Some(format!("{n}{}", if ja { jp } else { en }))
 }
 
+/// Whole days from `then` to `now` (both RFC 3339), rounded toward zero.
+/// `None` when either cannot be parsed.
+pub fn days_between(then: &str, now: &str) -> Option<i64> {
+    Some((epoch_seconds(now)? - epoch_seconds(then)?) / 86_400)
+}
+
 /// First letter or digit of a name, uppercased (`?` when there is none).
 pub fn initial(name: &str) -> String {
     name.chars()

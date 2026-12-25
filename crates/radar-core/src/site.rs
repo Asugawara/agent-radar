@@ -63,6 +63,39 @@ pub struct SiteTool {
     pub stars_trend: Vec<u64>,
 }
 
+/// A tool is Outdated when its last push is this many days or more before the build.
+pub const OUTDATED_DAYS: i64 = 90;
+
+impl SiteTool {
+    /// Outdated: archived on GitHub, or `pushed_at` is `OUTDATED_DAYS` or more before `now`.
+    /// Without a known `pushed_at` only an archived tool is Outdated.
+    pub fn is_outdated(&self, now: &str) -> bool {
+        self.archived
+            || self
+                .pushed_at
+                .as_deref()
+                .and_then(|p| crate::icons::days_between(p, now))
+                .is_some_and(|d| d >= OUTDATED_DAYS)
+    }
+
+    /// The note shown with the "Outdated" badge: `template` (`ui.outdated_title`) with
+    /// `{days}` and `{date}` (`YYYY-MM-DD` of `pushed_at`, `—` when unknown) filled in.
+    /// Empty when the tool is not Outdated.
+    pub fn outdated_title(&self, template: &str, now: &str) -> String {
+        if !self.is_outdated(now) {
+            return String::new();
+        }
+        let date = self
+            .pushed_at
+            .as_deref()
+            .map(|p| p.chars().take(10).collect::<String>())
+            .unwrap_or_else(|| "—".into());
+        template
+            .replace("{days}", &OUTDATED_DAYS.to_string())
+            .replace("{date}", &date)
+    }
+}
+
 /// What is embedded in the page (`#site-data`) and written to `tools.json`.
 /// Hidden tools are not part of it.
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
@@ -218,5 +251,62 @@ mod tests {
         assert_eq!(tags[0].short.ja, "Claude");
         assert_eq!(tags[0].label.en, "Claude Code");
         assert_eq!(tags[1].short, tags[1].label);
+    }
+
+    fn tool_pushed(pushed_at: Option<&str>, archived: bool) -> SiteTool {
+        SiteTool {
+            id: "t".into(),
+            name: "T".into(),
+            url: "https://example.com".into(),
+            repo: None,
+            summary: Lang {
+                en: String::new(),
+                ja: String::new(),
+            },
+            pricing: Pricing::Free,
+            open_source: false,
+            platforms: vec![],
+            tags: vec![],
+            added: "2026-01-01".into(),
+            links: BTreeMap::new(),
+            stars: None,
+            pushed_at: pushed_at.map(String::from),
+            archived,
+            favicon: None,
+            stars_gain: None,
+            stars_trend: vec![],
+        }
+    }
+
+    #[test]
+    fn outdated_after_ninety_days_without_push() {
+        let now = "2026-12-25T00:00:00Z";
+        // 89 days before
+        assert!(!tool_pushed(Some("2026-09-27T00:00:00Z"), false).is_outdated(now));
+        // exactly 90 days before
+        assert!(tool_pushed(Some("2026-09-26T00:00:00Z"), false).is_outdated(now));
+        // no known push date
+        assert!(!tool_pushed(None, false).is_outdated(now));
+        // archived wins, even when pushed yesterday
+        assert!(tool_pushed(Some("2026-12-24T00:00:00Z"), true).is_outdated(now));
+    }
+
+    #[test]
+    fn outdated_title_fills_days_and_date() {
+        let now = "2026-12-25T00:00:00Z";
+        let tpl = "{days} days, last update {date}";
+        let old = tool_pushed(Some("2026-05-22T09:30:00Z"), false);
+        assert_eq!(
+            old.outdated_title(tpl, now),
+            "90 days, last update 2026-05-22"
+        );
+        assert_eq!(
+            tool_pushed(Some("2026-12-24T00:00:00Z"), false).outdated_title(tpl, now),
+            ""
+        );
+        assert_eq!(
+            tool_pushed(None, true).outdated_title(tpl, now),
+            "90 days, last update —"
+        );
     }
 }
