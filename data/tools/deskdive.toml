@@ -1,0 +1,13 @@
+name = "DeskDive"
+url = "https://deskdive.dev/"
+repo = "lymvista/DeskDive"
+summary.en = "Desktop control binary that lets any AI model or coding agent see the screen and use the mouse and keyboard, with an MCP server and local confirmation"
+summary.ja = "任意の AI モデルやコーディングエージェントに画面を見せてマウス・キーボードを操作させる、MCP サーバと手元の確認機能を備えたデスクトップ操作ツール"
+pricing = "free"
+open_source = true
+platforms = ["macos", "windows", "linux"]
+tags = ["agent-framework", "mcp-server", "cli", "desktop", "model-agnostic", "works-with-claude-code", "works-with-codex", "works-with-cursor"]
+added = 2026-12-25
+
+[links]
+hn = "https://news.ycombinator.com/item?id=50905062"

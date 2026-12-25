@@ -1,0 +1,10 @@
+name = "MemKernel"
+url = "https://github.com/flufy3d/MemKernel"
+repo = "flufy3d/MemKernel"
+summary.en = "Fixed-size local memory written in C++ that gives a model only the parts of past conversations a question needs, to cut input tokens"
+summary.ja = "過去の会話のうち質問に必要な部分だけをモデルに渡して入力トークンを減らす、C++ 製の固定サイズのローカルメモリ"
+pricing = "free"
+open_source = true
+platforms = ["windows", "linux", "macos"]
+tags = ["memory", "library", "api", "cli", "self-hostable"]
+added = 2026-12-25

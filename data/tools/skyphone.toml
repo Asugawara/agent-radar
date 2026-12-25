@@ -1,0 +1,10 @@
+name = "skyphone"
+url = "https://skyphone.dev"
+repo = "qybaihe/skyphone"
+summary.en = "Controls an Android phone by voice with ChatGPT Skydive, from an app on the phone or a computer, and gives coding agents device tools over MCP"
+summary.ja = "ChatGPT の Skydive を使い、端末上のアプリや PC から音声で Android を操作する。コーディングエージェントには MCP で端末操作のツールを提供する"
+pricing = "free"
+open_source = true
+platforms = ["android", "macos", "windows", "linux"]
+tags = ["agent-framework", "mcp-server", "cli", "desktop", "works-with-claude-code", "works-with-codex"]
+added = 2026-12-25

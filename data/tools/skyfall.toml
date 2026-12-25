@@ -1,0 +1,10 @@
+name = "Skyfall"
+url = "https://skyfallmac.github.io/"
+repo = "PycKamil/skyfall"
+summary.en = "Local computer-use agent for macOS that plans on-device, asks before acting, and also lets MCP clients such as Claude Code work in apps"
+summary.ja = "計画を端末内で立て、実行の前に確認する macOS 向けのコンピュータ操作エージェント。Claude Code などの MCP クライアントからもアプリを操作できる"
+pricing = "free"
+open_source = true
+platforms = ["macos"]
+tags = ["agent-framework", "mcp-server", "desktop", "mcp-support", "works-with-claude-code", "works-with-codex", "works-with-cursor"]
+added = 2026-12-25

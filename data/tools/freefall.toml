@@ -1,0 +1,10 @@
+name = "Freefall"
+url = "https://freefall.run"
+repo = "walidboulanouar/freefall"
+summary.en = "Voice and screen agent for Mac, with Windows and Linux previews, that carries out spoken tasks by clicking and typing with the model you choose"
+summary.ja = "話しかけた作業を、選んだモデルでクリックや入力をして進める音声・画面操作エージェント。Mac 向けで、Windows・Linux はプレビュー版"
+pricing = "free"
+open_source = true
+platforms = ["macos", "windows", "linux"]
+tags = ["agent-framework", "desktop", "model-agnostic", "works-with-codex"]
+added = 2026-12-25

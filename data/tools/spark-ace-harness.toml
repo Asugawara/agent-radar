@@ -1,0 +1,10 @@
+name = "SparkACEHarness"
+url = "https://github.com/XHToken/spark-ace-harness"
+repo = "XHToken/spark-ace-harness"
+summary.en = "Agent harness for small local models on macOS and Windows, which uses a cloud model once to compile workflows into skills and then runs them on the device"
+summary.ja = "小さなローカルモデル向けのエージェントハーネス。クラウドのモデルで一度だけ業務手順をスキルにし、以降は端末上で実行する。macOS と Windows に対応"
+pricing = "free"
+open_source = true
+platforms = ["macos", "windows"]
+tags = ["agent-framework", "web"]
+added = 2026-12-25

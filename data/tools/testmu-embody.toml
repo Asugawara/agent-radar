@@ -1,0 +1,10 @@
+name = "TestMu Embody"
+url = "https://www.testmuai.com/embody/"
+repo = "LambdaTest/embody"
+summary.en = "Hosted sandboxes that give agents real iPhones and Android phones, emulators, macOS and Linux machines and cloud Chrome through MCP"
+summary.ja = "MCP を通じて、実機の iPhone・Android、エミュレータ、macOS・Linux のマシン、クラウドの Chrome をエージェントに使わせるホスト型サンドボックス"
+pricing = "freemium"
+open_source = true
+platforms = ["unspecified"]
+tags = ["sandbox", "mcp-server", "browser-automation", "api", "cli", "works-with-claude-code", "works-with-codex", "works-with-cursor", "works-with-gemini-cli"]
+added = 2026-12-25

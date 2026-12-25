@@ -1,0 +1,10 @@
+name = "Bob"
+url = "https://github.com/Bndrwe/bob"
+repo = "Bndrwe/bob"
+summary.en = "3D modeling and rendering engine built for AI agents: a single small binary with its own script language and checks the agent can read, also usable as an MCP server"
+summary.ja = "AI エージェント向けの 3D モデリング・レンダリングエンジン。独自のスクリプト言語と、エージェントが読める検査結果を持つ小さな単一バイナリで、MCP サーバとしても使える"
+pricing = "free"
+open_source = true
+platforms = ["linux", "macos", "windows"]
+tags = ["mcp-server", "cli", "works-with-claude-code", "works-with-codex", "works-with-cursor"]
+added = 2026-12-25

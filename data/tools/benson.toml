@@ -1,0 +1,10 @@
+name = "Benson"
+url = "https://usebenson.com"
+repo = "kenveroworks/benson"
+summary.en = "Desktop agent with local speech recognition that looks at the screen, clicks and types with your own API key, and that coding agents can use over MCP"
+summary.ja = "音声認識を手元で行い、自分の API キーで画面を見てクリックや入力をするデスクトップエージェント。コーディングエージェントから MCP で使うこともできる"
+pricing = "free"
+open_source = true
+platforms = ["macos", "windows", "linux"]
+tags = ["agent-framework", "mcp-server", "desktop", "works-with-claude-code", "works-with-codex", "works-with-cursor"]
+added = 2026-12-25

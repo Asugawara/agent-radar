@@ -1,0 +1,13 @@
+name = "Pirate Context Protocol"
+url = "https://pcp.cx/"
+repo = "thom-heinrich/piratecontextprotocol"
+summary.en = "Open protocol and server that let web agents read and change your data through permission-scoped HTTPS links, without plugins or SDKs"
+summary.ja = "権限を絞った HTTPS のリンクを通じて、プラグインや SDK なしで Web のエージェントに手元のデータを読み書きさせるオープンなプロトコルとサーバ"
+pricing = "free"
+open_source = true
+platforms = ["unspecified"]
+tags = ["skills-plugins", "api", "web", "self-hostable", "model-agnostic"]
+added = 2026-12-25
+
+[links]
+hn = "https://news.ycombinator.com/item?id=51012583"

@@ -1,0 +1,10 @@
+name = "AnyDive"
+url = "https://github.com/jd-opensource/AnyDive"
+repo = "jd-opensource/AnyDive"
+summary.en = "JD open source framework for interruptible voice control of computers and simulated robots, with a Mac app and a Windows preview"
+summary.ja = "コンピュータやシミュレーション上のロボットを、途中で割り込める音声で操作する JD のオープンソースのフレームワーク。Mac アプリと Windows プレビュー版がある"
+pricing = "free"
+open_source = true
+platforms = ["macos", "windows"]
+tags = ["agent-framework", "desktop"]
+added = 2026-12-25

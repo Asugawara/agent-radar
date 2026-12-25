@@ -1,0 +1,10 @@
+name = "GOWA"
+url = "https://gowaoss.dev"
+repo = "aldinokemal/go-whatsapp-web-multidevice"
+summary.en = "Self-hosted WhatsApp server with a REST API, webhooks, a web dashboard and an MCP server that lets agents send and read messages"
+summary.ja = "REST API・Webhook・Web ダッシュボードと、エージェントがメッセージを送受信できる MCP サーバを備えた、セルフホストの WhatsApp サーバ"
+pricing = "freemium"
+open_source = true
+platforms = ["linux", "macos", "windows"]
+tags = ["mcp-server", "api", "web", "self-hostable", "works-with-claude-code", "works-with-codex"]
+added = 2026-12-25
